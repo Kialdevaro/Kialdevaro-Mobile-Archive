@@ -1,0 +1,14 @@
+[
+  {
+    "id": "com.example.actiongame",
+    "title": "Contoh Game Mobile",
+    "developer": "Nama Studio Resmi",
+    "category": "Aksi",
+    "icon": "https://via.placeholder.com/128",
+    "youtube_id": "",
+    "screenshots": [],
+    "summary": "Ringkasan singkat gameplay dan fitur utama game mobile.",
+    "playstore_url": "https://play.google.com/store/apps/details?id=com.example.actiongame",
+    "appstore_url": ""
+  }
+]
