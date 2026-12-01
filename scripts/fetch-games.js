@@ -45,8 +45,10 @@ function mapCategory(genres = []) {
 
 function cleanSummary(text = "") {
   if (!text) return "Game resmi tersedia di Apple App Store.";
-  const cleaned = text.replace(/\s+/g, " ").trim();
-  return cleaned.length > 240 ? cleaned.slice(0, 237) + "..." : cleaned;
+  return text
+    .replace(/★/g, "• ")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 async function fetchAppStoreGames(term) {
@@ -86,7 +88,6 @@ function readJsonSafe(filePath, fallback) {
 function loadExistingGames() {
   const collected = [];
 
-  // Baca dari index.json jika sudah ada
   const indexData = readJsonSafe(INDEX_PATH, null);
   if (indexData && Array.isArray(indexData.shards)) {
     for (const shardFile of indexData.shards) {
@@ -96,7 +97,6 @@ function loadExistingGames() {
     }
   }
 
-  // Scan juga file games-<angka>.json di root jika ada
   const rootFiles = fs.readdirSync(ROOT_DIR);
   for (const fname of rootFiles) {
     if (/^games-\d+\.json$/.test(fname)) {
@@ -105,7 +105,6 @@ function loadExistingGames() {
     }
   }
 
-  // Kompatibilitas dengan games.json lama jika ada
   const legacyList = readJsonSafe(LEGACY_DATA_PATH, []);
   if (Array.isArray(legacyList)) collected.push(...legacyList);
 
@@ -137,7 +136,6 @@ function writeShards(allGames) {
     shardNames.push(shardName);
   }
 
-  // Hapus file shard berlebih jika jumlah shard berkurang
   for (const fname of fs.readdirSync(ROOT_DIR)) {
     if (/^games-\d+\.json$/.test(fname) && !shardNames.includes(fname)) {
       fs.unlinkSync(path.join(ROOT_DIR, fname));
@@ -173,6 +171,8 @@ async function run() {
   }
 
   let addedCount = 0;
+  let updatedCount = 0;
+
   for (const term of batchQueries) {
     try {
       const items = await fetchAppStoreGames(term);
@@ -184,6 +184,13 @@ async function run() {
           const old = mapById.get(game.id);
           if (old.category === "Terbaru" && game.category !== "Terbaru") {
             old.category = game.category;
+          }
+          if (game.summary && (!old.summary || game.summary.length > old.summary.length)) {
+            old.summary = game.summary;
+            updatedCount++;
+          }
+          if ((!old.screenshots || old.screenshots.length === 0) && Array.isArray(game.screenshots) && game.screenshots.length > 0) {
+            old.screenshots = game.screenshots;
           }
         }
       }
@@ -199,7 +206,7 @@ async function run() {
   const nextCursor = (cursor + BATCH_SIZE) % SEARCH_QUERIES.length;
   saveState(nextCursor);
 
-  console.log(`Selesai. Total: ${allGames.length}, Baru: ${addedCount}, Shards (${shardNames.join(", ")}), Cursor berikutnya: ${nextCursor}`);
+  console.log(`Selesai. Total: ${allGames.length}, Baru: ${addedCount}, Deskripsi diperbarui: ${updatedCount}, Shards (${shardNames.join(", ")}), Cursor berikutnya: ${nextCursor}`);
 }
 
 run();
