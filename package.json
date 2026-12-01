@@ -1,8 +1,0 @@
-{
-  "name": "kialdevaro-mobile-archive",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "update": "node scripts/fetch-games.js"
-  }
-}
