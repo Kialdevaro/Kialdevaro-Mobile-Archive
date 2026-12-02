@@ -43,12 +43,60 @@ function mapCategory(genres = []) {
   return "Terbaru";
 }
 
-function cleanSummary(text = "") {
-  if (!text) return "Game resmi tersedia di Apple App Store.";
-  return text
+function cleanParagraphText(text = "") {
+  return String(text || "")
+    .replace(/\r\n/g, "\n")
+    .replace(/\r/g, "\n")
     .replace(/★/g, "• ")
-    .replace(/\s+/g, " ")
+    .replace(/[ \t]+/g, " ")
+    .replace(/\n[ \t]+/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
     .trim();
+}
+
+function buildRichDescription(rawText = "", item = {}) {
+  const cleanedDesc = cleanParagraphText(rawText);
+  const cleanedReleaseNotes = cleanParagraphText(item.releaseNotes || "");
+  const title = item.trackName || "Game ini";
+  const dev = item.artistName || "developer resminya";
+  const genres = Array.isArray(item.genres) && item.genres.length > 0
+    ? item.genres.join(", ")
+    : (item.primaryGenreName || "App Store");
+
+  const sections = [];
+
+  if (cleanedDesc) {
+    sections.push(cleanedDesc);
+  } else {
+    sections.push(
+      `${title} adalah game resmi yang tersedia di Apple App Store yang dikembangkan atau diterbitkan oleh ${dev} dengan kategori ${genres}.`
+    );
+  }
+
+  if (cleanedReleaseNotes && cleanedReleaseNotes.length >= 20) {
+    sections.push(`Catatan Pembaruan Terbaru:\n${cleanedReleaseNotes}`);
+  }
+
+  return sections.join("\n\n").trim();
+}
+
+function formatPriceLabel(item = {}) {
+  if (typeof item.price === "number") {
+    if (item.price === 0) return "Gratis";
+    const curr = item.currency || "USD";
+    return `${curr} ${item.price}`;
+  }
+  return item.formattedPrice || "App Store";
+}
+
+function formatRatingLabel(item = {}) {
+  if (typeof item.averageUserRating === "number" && item.averageUserRating > 0) {
+    const count = typeof item.userRatingCount === "number"
+      ? ` (${item.userRatingCount.toLocaleString("en-US")} ulasan)`
+      : "";
+    return `${item.averageUserRating.toFixed(1)}/5${count}`;
+  }
+  return "";
 }
 
 async function fetchAppStoreGames(term) {
@@ -59,17 +107,24 @@ async function fetchAppStoreGames(term) {
 
   return (json.results || []).map((item) => {
     const genres = Array.isArray(item.genres) ? item.genres : [item.primaryGenreName || ""];
-    const screenshots = Array.isArray(item.screenshotUrls) ? item.screenshotUrls.slice(0, 3) : [];
+    const screenshots = Array.isArray(item.screenshotUrls) ? item.screenshotUrls.slice(0, 4) : [];
+    const richDescription = buildRichDescription(item.description, item);
 
     return {
       id: `ios-${item.trackId}`,
       title: item.trackName || "Tanpa Judul",
       developer: item.artistName || "Developer Resmi",
       category: mapCategory(genres),
+      genres,
+      version: item.version || "",
+      price: formatPriceLabel(item),
+      rating: formatRatingLabel(item),
+      release_notes: cleanParagraphText(item.releaseNotes || ""),
       icon: item.artworkUrl512 || item.artworkUrl100 || "",
       youtube_id: "",
       screenshots,
-      summary: cleanSummary(item.description),
+      summary: richDescription,
+      description: richDescription,
       playstore_url: "",
       appstore_url: item.trackViewUrl || ""
     };
@@ -182,16 +237,46 @@ async function run() {
           addedCount++;
         } else {
           const old = mapById.get(game.id);
+          let changed = false;
+
           if (old.category === "Terbaru" && game.category !== "Terbaru") {
             old.category = game.category;
+            changed = true;
           }
-          if (game.summary && (!old.summary || game.summary.length > old.summary.length)) {
-            old.summary = game.summary;
-            updatedCount++;
+
+          const oldDesc = old.description || old.summary || "";
+          const newDesc = game.description || game.summary || "";
+          if (newDesc && newDesc.length > oldDesc.length) {
+            old.summary = newDesc;
+            old.description = newDesc;
+            changed = true;
+          } else if (!old.description && old.summary) {
+            old.description = old.summary;
           }
+
+          if (game.version && game.version !== old.version) {
+            old.version = game.version;
+            changed = true;
+          }
+          if (game.price && game.price !== old.price) {
+            old.price = game.price;
+            changed = true;
+          }
+          if (game.rating && game.rating !== old.rating) {
+            old.rating = game.rating;
+            changed = true;
+          }
+          if (game.release_notes && (!old.release_notes || game.release_notes.length > old.release_notes.length)) {
+            old.release_notes = game.release_notes;
+            changed = true;
+          }
+
           if ((!old.screenshots || old.screenshots.length === 0) && Array.isArray(game.screenshots) && game.screenshots.length > 0) {
             old.screenshots = game.screenshots;
+            changed = true;
           }
+
+          if (changed) updatedCount++;
         }
       }
       await new Promise((r) => setTimeout(r, 350));
@@ -206,7 +291,7 @@ async function run() {
   const nextCursor = (cursor + BATCH_SIZE) % SEARCH_QUERIES.length;
   saveState(nextCursor);
 
-  console.log(`Selesai. Total: ${allGames.length}, Baru: ${addedCount}, Deskripsi diperbarui: ${updatedCount}, Shards (${shardNames.join(", ")}), Cursor berikutnya: ${nextCursor}`);
+  console.log(`Selesai. Total: ${allGames.length}, Baru: ${addedCount}, Diperbarui: ${updatedCount}, Shards (${shardNames.join(", ")}), Cursor berikutnya: ${nextCursor}`);
 }
 
 run();
