@@ -11,6 +11,11 @@ const SHARD_SIZE = 500;
 const BATCH_SIZE = 8;
 const MIN_DESCRIPTION_LENGTH = 80;
 
+// Batas aman agar workflow GitHub Actions cepat selesai & tidak membebani API
+const MAX_LOOKUP_PER_RUN = 40;
+const LOOKUP_CHUNK_SIZE = 20;
+const MAX_RUN_MS = 120000; // 2 menit
+
 const SEARCH_QUERIES = [
   // Aksi, Shooter & Pertarungan
   "action game", "shooter game", "fps sniper", "battle royale", "fighting game",
@@ -84,8 +89,8 @@ function cleanParagraphText(text = "") {
 function buildRichDescription(rawText = "", item = {}) {
   const cleanedDesc = cleanParagraphText(rawText);
   const cleanedReleaseNotes = cleanParagraphText(item.releaseNotes || "");
-  const title = item.trackName || "Game ini";
-  const dev = item.artistName || "developer resminya";
+  const title = item.trackName || item.title || "Game ini";
+  const dev = item.artistName || item.developer || "developer resminya";
   const genres = Array.isArray(item.genres) && item.genres.length > 0
     ? item.genres.join(", ")
     : (item.primaryGenreName || "App Store");
@@ -166,11 +171,86 @@ async function fetchAppStoreGames(term) {
       summary: richDescription,
       description: richDescription,
       playstore_url: "",
-      appstore_url: item.trackViewUrl || ""
+      appstore_url: item.trackViewUrl || "",
+      lookup_checked: false
     });
   }
 
   return mapped;
+}
+
+async function enrichWithLookup(mapById, startTimeMs) {
+  const candidates = [];
+
+  for (const game of mapById.values()) {
+    if (!game || !game.id || !game.id.startsWith("ios-")) continue;
+    if (game.lookup_checked) continue;
+
+    const currentDesc = game.description || game.summary || "";
+    const looksShortOrTruncated = currentDesc.length < 320 || currentDesc.endsWith("...");
+    if (looksShortOrTruncated) {
+      const numericId = game.id.replace("ios-", "");
+      if (/^\d+$/.test(numericId)) {
+        candidates.push({ game, numericId });
+      }
+    }
+
+    if (candidates.length >= MAX_LOOKUP_PER_RUN) break;
+  }
+
+  if (candidates.length === 0) return 0;
+
+  let enrichedCount = 0;
+
+  for (let i = 0; i < candidates.length; i += LOOKUP_CHUNK_SIZE) {
+    if (Date.now() - startTimeMs > MAX_RUN_MS) {
+      console.log("Batas waktu aman lookup tercapai, melanjutkan di putaran berikutnya.");
+      break;
+    }
+
+    const chunk = candidates.slice(i, i + LOOKUP_CHUNK_SIZE);
+    const idsParam = chunk.map((c) => c.numericId).join(",");
+    const url = `https://itunes.apple.com/lookup?id=${idsParam}`;
+
+    try {
+      const res = await fetch(url);
+      if (!res.ok) continue;
+      const json = await res.json();
+      const lookupMap = new Map();
+
+      for (const item of json.results || []) {
+        if (item && item.trackId) {
+          lookupMap.set(String(item.trackId), item);
+        }
+      }
+
+      for (const entry of chunk) {
+        entry.game.lookup_checked = true;
+        const found = lookupMap.get(entry.numericId);
+        if (!found || !found.description) continue;
+
+        const richDesc = buildRichDescription(found.description, found);
+        const oldDesc = entry.game.description || entry.game.summary || "";
+        if (richDesc && richDesc.length > oldDesc.length) {
+          entry.game.description = richDesc;
+          entry.game.summary = richDesc;
+          enrichedCount++;
+        }
+        if (found.releaseNotes && !entry.game.release_notes) {
+          entry.game.release_notes = cleanParagraphText(found.releaseNotes);
+        }
+        if (found.version && !entry.game.version) {
+          entry.game.version = found.version;
+        }
+      }
+
+      await new Promise((r) => setTimeout(r, 400));
+    } catch (err) {
+      console.error("Gagal lookup batch:", err.message);
+    }
+  }
+
+  return enrichedCount;
 }
 
 function readJsonSafe(filePath, fallback) {
@@ -251,6 +331,7 @@ function writeShards(allGames) {
 }
 
 async function run() {
+  const startTimeMs = Date.now();
   const existing = loadExistingGames();
   const mapById = new Map();
 
@@ -272,6 +353,11 @@ async function run() {
   let updatedCount = 0;
 
   for (const term of batchQueries) {
+    if (Date.now() - startTimeMs > MAX_RUN_MS) {
+      console.log("Batas waktu aman pencarian tercapai, menyimpan progres.");
+      break;
+    }
+
     try {
       const items = await fetchAppStoreGames(term);
       for (const game of items) {
@@ -289,7 +375,6 @@ async function run() {
 
           const oldDesc = old.description || old.summary || "";
           const newDesc = game.description || game.summary || "";
-          // Perbarui jika deskripsi baru lebih panjang atau versi lama belum terformat paragraf
           if (newDesc && (newDesc.length > oldDesc.length || (!oldDesc.includes("\n") && newDesc.includes("\n")))) {
             old.summary = newDesc;
             old.description = newDesc;
@@ -320,6 +405,10 @@ async function run() {
             changed = true;
           }
 
+          if (typeof old.lookup_checked !== "boolean") {
+            old.lookup_checked = false;
+          }
+
           if (changed) updatedCount++;
         }
       }
@@ -329,13 +418,17 @@ async function run() {
     }
   }
 
+  const enrichedCount = await enrichWithLookup(mapById, startTimeMs);
+
   const allGames = Array.from(mapById.values());
   const shardNames = writeShards(allGames);
 
   const nextCursor = (cursor + BATCH_SIZE) % uniqueQueries.length;
   saveState(nextCursor);
 
-  console.log(`Selesai. Total: ${allGames.length}, Baru: ${addedCount}, Diperbarui: ${updatedCount}, Shards (${shardNames.join(", ")}), Cursor berikutnya: ${nextCursor}`);
+  console.log(
+    `Selesai. Total: ${allGames.length}, Baru: ${addedCount}, Diperbarui: ${updatedCount}, Lookup diperkaya: ${enrichedCount}, Shards (${shardNames.join(", ")}), Cursor berikutnya: ${nextCursor}`
+  );
 }
 
 run();
