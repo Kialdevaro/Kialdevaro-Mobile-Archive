@@ -6,24 +6,51 @@ const INDEX_PATH = path.join(ROOT_DIR, "index.json");
 const LEGACY_DATA_PATH = path.join(ROOT_DIR, "games.json");
 const STATE_PATH = path.join(__dirname, "batch-state.json");
 
-// Kapasitas maksimal per file shard agar ukuran file tetap ringan
-const SHARD_SIZE = 1000;
+// Kapasitas maksimal per file shard agar ukuran file tetap ringan meski deskripsi panjang
+const SHARD_SIZE = 500;
 const BATCH_SIZE = 8;
+const MIN_DESCRIPTION_LENGTH = 80;
 
 const SEARCH_QUERIES = [
+  // Aksi, Shooter & Pertarungan
   "action game", "shooter game", "fps sniper", "battle royale", "fighting game",
   "arcade game", "zombie survival", "ninja samurai", "war combat", "hack and slash",
   "stickman game", "platformer game", "stealth action", "robot mech", "dungeon crawler",
+  "bullet hell", "twin stick shooter", "beat em up", "martial arts", "sniper shooter",
+  "tactical shooter", "alien shooter", "space shooter", "tank battle", "warship battle",
+  "air combat", "superhero action", "parkour action", "arena brawler", "boss rush",
+
+  // Balapan, Kendaraan & Olahraga
   "racing game", "car driving", "drift racing", "motorcycle bike", "truck simulator",
   "offroad 4x4", "flight simulator", "football soccer", "basketball game", "sports game",
   "skate parkour", "subway runner", "stunt driving", "formula race", "boat jet ski",
+  "rally racing", "kart racing", "drag racing", "street racing", "bus simulator",
+  "train simulator", "car tuning", "motocross", "bmx bike", "snowboard ski",
+  "tennis game", "golf game", "baseball game", "bowling game", "boxing mma",
+
+  // Strategi, RPG & Simulasi
   "strategy game", "role playing", "mmorpg", "anime rpg", "tower defense",
   "turn based rpg", "simulation game", "city builder", "tycoon game", "farming game",
   "life simulator", "idle clicker", "card battler", "rts strategy", "war strategy",
+  "jrpg game", "tactical rpg", "action rpg", "roguelike game", "deckbuilder",
+  "auto battler", "4x strategy", "kingdom builder", "medieval war", "naval strategy",
+  "base building", "colony survival", "space exploration", "management sim", "business tycoon",
+  "hospital tycoon", "airport simulator", "restaurant cooking", "hotel simulator", "aquarium zoo",
+
+  // Puzzle, Board & Kasual Berkualitas
   "puzzle game", "match 3 puzzle", "block puzzle", "word puzzle", "brain teaser",
-  "board game", "chess checkers", "card solitaire", "adventure game", "mystery escape",
-  "horror game", "open world", "sandbox game", "music rhythm", "fishing hunting",
-  "cooking restaurant", "pet virtual", "retro classic", "multiplayer pvp", "co-op game"
+  "board game", "chess checkers", "card solitaire", "jigsaw puzzle", "sudoku logic",
+  "physics puzzle", "escape room", "hidden object", "trivia quiz", "crossword",
+  "mahjong game", "merge puzzle", "tile match", "number puzzle", "maze labyrinth",
+  "pipe puzzle", "color sort", "memory game", "riddle detective", "spot the difference",
+
+  // Petualangan, Cerita, Horor & Tema Khusus
+  "adventure game", "mystery escape", "horror game", "open world", "sandbox game",
+  "music rhythm", "fishing hunting", "pet virtual", "retro classic", "multiplayer pvp",
+  "co-op game", "survival horror", "cyberpunk game", "steampunk game", "fantasy adventure",
+  "pirate adventure", "post apocalyptic", "pixel art game", "indie adventure", "visual novel",
+  "interactive story", "point and click", "crafting survival", "island survival", "cozy game",
+  "monster tamer", "dragon rpg", "mythology game", "western cowboy", "detective mystery"
 ];
 
 function mapCategory(genres = []) {
@@ -99,18 +126,31 @@ function formatRatingLabel(item = {}) {
   return "";
 }
 
+function isQualityGame(item, richDescription) {
+  if (!item || !item.trackId || !item.trackName) return false;
+  const genres = Array.isArray(item.genres) ? item.genres : [item.primaryGenreName || ""];
+  const isGameGenre = item.primaryGenreId === 6014 || genres.some((g) => String(g).toLowerCase().includes("game"));
+  if (!isGameGenre) return false;
+  if (!item.artworkUrl512 && !item.artworkUrl100) return false;
+  if (!richDescription || richDescription.length < MIN_DESCRIPTION_LENGTH) return false;
+  return true;
+}
+
 async function fetchAppStoreGames(term) {
   const url = `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&media=software&entity=software&genreId=6014&limit=100`;
   const res = await fetch(url);
   if (!res.ok) return [];
   const json = await res.json();
 
-  return (json.results || []).map((item) => {
+  const mapped = [];
+  for (const item of json.results || []) {
     const genres = Array.isArray(item.genres) ? item.genres : [item.primaryGenreName || ""];
-    const screenshots = Array.isArray(item.screenshotUrls) ? item.screenshotUrls.slice(0, 4) : [];
     const richDescription = buildRichDescription(item.description, item);
+    if (!isQualityGame(item, richDescription)) continue;
 
-    return {
+    const screenshots = Array.isArray(item.screenshotUrls) ? item.screenshotUrls.slice(0, 4) : [];
+
+    mapped.push({
       id: `ios-${item.trackId}`,
       title: item.trackName || "Tanpa Judul",
       developer: item.artistName || "Developer Resmi",
@@ -127,8 +167,10 @@ async function fetchAppStoreGames(term) {
       description: richDescription,
       playstore_url: "",
       appstore_url: item.trackViewUrl || ""
-    };
-  });
+    });
+  }
+
+  return mapped;
 }
 
 function readJsonSafe(filePath, fallback) {
@@ -219,10 +261,11 @@ async function run() {
     }
   }
 
-  const cursor = loadState() % SEARCH_QUERIES.length;
+  const uniqueQueries = Array.from(new Set(SEARCH_QUERIES));
+  const cursor = loadState() % uniqueQueries.length;
   const batchQueries = [];
   for (let i = 0; i < BATCH_SIZE; i++) {
-    batchQueries.push(SEARCH_QUERIES[(cursor + i) % SEARCH_QUERIES.length]);
+    batchQueries.push(uniqueQueries[(cursor + i) % uniqueQueries.length]);
   }
 
   let addedCount = 0;
@@ -246,7 +289,8 @@ async function run() {
 
           const oldDesc = old.description || old.summary || "";
           const newDesc = game.description || game.summary || "";
-          if (newDesc && newDesc.length > oldDesc.length) {
+          // Perbarui jika deskripsi baru lebih panjang atau versi lama belum terformat paragraf
+          if (newDesc && (newDesc.length > oldDesc.length || (!oldDesc.includes("\n") && newDesc.includes("\n")))) {
             old.summary = newDesc;
             old.description = newDesc;
             changed = true;
@@ -288,7 +332,7 @@ async function run() {
   const allGames = Array.from(mapById.values());
   const shardNames = writeShards(allGames);
 
-  const nextCursor = (cursor + BATCH_SIZE) % SEARCH_QUERIES.length;
+  const nextCursor = (cursor + BATCH_SIZE) % uniqueQueries.length;
   saveState(nextCursor);
 
   console.log(`Selesai. Total: ${allGames.length}, Baru: ${addedCount}, Diperbarui: ${updatedCount}, Shards (${shardNames.join(", ")}), Cursor berikutnya: ${nextCursor}`);
