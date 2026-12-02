@@ -33,6 +33,7 @@ jobs:
           fi
           if ! git diff --staged --quiet; then
             git commit -m "chore: auto update sharded mobile games catalog"
+            git pull --rebase --autostash origin main
             git push
           else
             echo "Tidak ada perubahan data baru"
