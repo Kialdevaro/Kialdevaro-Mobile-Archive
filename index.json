@@ -1,5 +1,5 @@
 {
-  "total_games": 4330,
+  "total_games": 4752,
   "shard_size": 500,
   "shards": [
     "games-1.json",
@@ -10,7 +10,8 @@
     "games-6.json",
     "games-7.json",
     "games-8.json",
-    "games-9.json"
+    "games-9.json",
+    "games-10.json"
   ],
-  "updated_at": "2026-12-03T14:19:55.203Z"
+  "updated_at": "2026-12-04T00:57:02.963Z"
 }
