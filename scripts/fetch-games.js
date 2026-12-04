@@ -143,7 +143,7 @@ function isQualityGame(item, richDescription) {
 
 async function fetchAppStoreGames(term) {
   const url = `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&media=software&entity=software&genreId=6014&limit=100`;
-  const res = await fetch(url);
+  const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
   if (!res.ok) return [];
   const json = await res.json();
 
@@ -158,7 +158,7 @@ async function fetchAppStoreGames(term) {
     mapped.push({
       id: `ios-${item.trackId}`,
       title: item.trackName || "Tanpa Judul",
-      developer: item.artistName || "Developer Resmi",
+      developer: item.artistName || "Developer Tercatat",
       category: mapCategory(genres),
       genres,
       version: item.version || "",
@@ -213,7 +213,7 @@ async function enrichWithLookup(mapById, startTimeMs) {
     const url = `https://itunes.apple.com/lookup?id=${idsParam}`;
 
     try {
-      const res = await fetch(url);
+      const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
       if (!res.ok) continue;
       const json = await res.json();
       const lookupMap = new Map();
@@ -234,13 +234,16 @@ async function enrichWithLookup(mapById, startTimeMs) {
         if (richDesc && richDesc.length > oldDesc.length) {
           entry.game.description = richDesc;
           entry.game.summary = richDesc;
+          entry.game.updated_at = new Date().toISOString();
           enrichedCount++;
         }
         if (found.releaseNotes && !entry.game.release_notes) {
           entry.game.release_notes = cleanParagraphText(found.releaseNotes);
+          entry.game.updated_at = new Date().toISOString();
         }
         if (found.version && !entry.game.version) {
           entry.game.version = found.version;
+          entry.game.updated_at = new Date().toISOString();
         }
       }
 
@@ -264,11 +267,14 @@ function readJsonSafe(filePath, fallback) {
 
 function loadExistingGames() {
   const collected = [];
+  const loadedFiles = new Set();
 
   const indexData = readJsonSafe(INDEX_PATH, null);
   if (indexData && Array.isArray(indexData.shards)) {
     for (const shardFile of indexData.shards) {
       const shardPath = path.join(ROOT_DIR, shardFile);
+      if (loadedFiles.has(shardPath)) continue;
+      loadedFiles.add(shardPath);
       const list = readJsonSafe(shardPath, []);
       if (Array.isArray(list)) collected.push(...list);
     }
@@ -277,7 +283,10 @@ function loadExistingGames() {
   const rootFiles = fs.readdirSync(ROOT_DIR);
   for (const fname of rootFiles) {
     if (/^games-\d+\.json$/.test(fname)) {
-      const list = readJsonSafe(path.join(ROOT_DIR, fname), []);
+      const shardPath = path.join(ROOT_DIR, fname);
+      if (loadedFiles.has(shardPath)) continue;
+      loadedFiles.add(shardPath);
+      const list = readJsonSafe(shardPath, []);
       if (Array.isArray(list)) collected.push(...list);
     }
   }
@@ -288,13 +297,28 @@ function loadExistingGames() {
   return collected;
 }
 
+function sortGamesNewestFirst(games) {
+  return [...games].sort((a, b) => {
+    const timeA = Date.parse((a && (a.updated_at || a.added_at)) || 0) || 0;
+    const timeB = Date.parse((b && (b.updated_at || b.added_at)) || 0) || 0;
+    if (timeB !== timeA) return timeB - timeA;
+    const numA = Number(String((a && a.id) || "").replace(/\D+/g, "")) || 0;
+    const numB = Number(String((b && b.id) || "").replace(/\D+/g, "")) || 0;
+    return numB - numA;
+  });
+}
+
 function loadState() {
   const parsed = readJsonSafe(STATE_PATH, { cursor: 0 });
   return typeof parsed.cursor === "number" ? parsed.cursor : 0;
 }
 
 function saveState(nextCursor) {
-  fs.writeFileSync(STATE_PATH, JSON.stringify({ cursor: nextCursor }, null, 2) + "\n", "utf8");
+  fs.writeFileSync(
+    STATE_PATH,
+    JSON.stringify({ cursor: nextCursor, last_run: new Date().toISOString() }, null, 2) + "\n",
+    "utf8"
+  );
 }
 
 function writeShards(allGames) {
@@ -335,12 +359,18 @@ async function run() {
   const existing = loadExistingGames();
   const mapById = new Map();
 
-  for (const item of existing) {
-    if (!item || !item.id) continue;
+  existing.forEach((item, index) => {
+    if (!item || !item.id) return;
     if (!mapById.has(item.id)) {
-      mapById.set(item.id, item);
+      const fallbackMs = Date.now() - ((existing.length - index) * 1000);
+      const fallbackIso = new Date(fallbackMs).toISOString();
+      mapById.set(item.id, {
+        added_at: fallbackIso,
+        updated_at: fallbackIso,
+        ...item
+      });
     }
-  }
+  });
 
   const uniqueQueries = Array.from(new Set(SEARCH_QUERIES));
   const cursor = loadState() % uniqueQueries.length;
@@ -361,8 +391,13 @@ async function run() {
     try {
       const items = await fetchAppStoreGames(term);
       for (const game of items) {
+        const nowIso = new Date().toISOString();
         if (!mapById.has(game.id)) {
-          mapById.set(game.id, game);
+          mapById.set(game.id, {
+            ...game,
+            added_at: nowIso,
+            updated_at: nowIso
+          });
           addedCount++;
         } else {
           const old = mapById.get(game.id);
@@ -409,7 +444,11 @@ async function run() {
             old.lookup_checked = false;
           }
 
-          if (changed) updatedCount++;
+          if (changed) {
+            old.added_at = old.added_at || nowIso;
+            old.updated_at = nowIso;
+            updatedCount++;
+          }
         }
       }
       await new Promise((r) => setTimeout(r, 350));
@@ -420,7 +459,7 @@ async function run() {
 
   const enrichedCount = await enrichWithLookup(mapById, startTimeMs);
 
-  const allGames = Array.from(mapById.values());
+  const allGames = sortGamesNewestFirst(Array.from(mapById.values()));
   const shardNames = writeShards(allGames);
 
   const nextCursor = (cursor + BATCH_SIZE) % uniqueQueries.length;
