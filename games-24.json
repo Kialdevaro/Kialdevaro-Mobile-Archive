@@ -1,5 +1,1290 @@
 [
   {
+    "added_at": "2026-12-04T00:23:00.670Z",
+    "updated_at": "2026-12-04T00:23:00.670Z",
+    "id": "ios-456157865",
+    "title": "지하철매니저",
+    "developer": "AJNH com.",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/08/ae/0508aed5-4b8f-182d-2b53-7542fa880ff6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/0c/d0/e90cd05b-296e-b79a-d549-124b454ac501/01_subway_map.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/f0/d1/49f0d148-3fb6-96b8-66de-d5ea2ce60391/02_station_timetable.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/fe/99/32fe99f4-abfa-d0b2-f2fa-6fd023d3f472/03_station_exits.png/320x480bb.jpg"
+    ],
+    "summary": "공지사항 - 부역명(병기역명) 관련 업데이트 관련 ========================================== 현재 지하철공사에서는 병기역명을 유상판매하고 있습니다. 기존의 구청, 시장등과 같은 공익적인 성격이 있는 부역명에서 회사명, 병원명등의 상업적인 부역명이 변경되고 있습니다. 때문에 지금으로써는 네이버, 다음 지도처럼 기업명, 단체명이 들어간 부역명은 업데이트를 하지 않고 있으며, 차후에 어떻게 할것인지는 결정하지 못하고 있습니다. 부역명에 관한 업데이트가 안되고 있는점은 이러한 점 때문이니 이해해 주시기를 부탁드립니다. ========================================== ================ 공지 =============== 1. 수도권 급행계산은 출발시간을 기준으로 도착시간이 급행이 빠르다면 급행으로, 일반열차가 빠르다면 일반열차로 보여주도록 기능을 변경하였습니다. 2. 첫차 막차 계산은 2호선의 경우 순환열차로 인해서 정상적으로 계산이 안될수도 있습니다. 3. 연계버스정보는 현재 수도권과 부산을 지원하고 있습니다. 현재 앱에 적용된 시간표는 각각의 메트로 사이트에 개제되어 있는 시간표에 맞추고 있습니다. 여러가지 요인으로 인하여 연착되는 경우 시간표와 열차 도착시간이 다를수도 있습니다. ===================================== 지하철매니저는 사용자들이 친숙하게 느낄수 있는 노선도 중심의 지하철앱입니다. 사용자위주의 UI로 쉽고 빠른게 지하철의 정보를 보여주는 것을 목표로 개발된 앱입니다. 지하철매니저의 큰 강점은 알람기능을 지원하는 것입니다. 지하철을 이용하다 보면 환승지나 도착지를 그냥 지나칠 때가 있습니다. 이젠 지하철매니저를 이용하여 환승 예정시간 및 도착예정시간에 알람을 설정하여 그냥 지나칠 수 있는 위험을 대비할 수 있습니다. 노선도에서 MENU MODE와 SREACH MODE를 한번의 클릭으로 변경하여 이용할 수 있습니다. MENU MODE는 원하시는 역을 한번의 클릭으로 간단히 도착예정 시간정보 및 화장실여부등의 부가정보를 쉽게 볼 수 있습니다. SREACH MODE를 만들어서 단 두번의 클릭으로 원하는 길찾기를 볼수 있습니다. 지하철매니저는 혼자서 모든 개발 및 테스트를 혼자서 진행고 있습니다. 최적화 및 계획했던 기능이 개발에 다소 시간이 걸리고 있습니다만 최고의 지하철앱을 만들기 위해서 앞으로도 꾸준히 노력하여 발전하는 모습을 보여드리겠습니다. 감사합니다. *참고 사항 처음 아이튠즈를 통해서 본 어플리케이션을 다운로드 받을때 결제비용이 $0.99 테스트 결제 됩니다. 실제 과금은 되지는 않습니다. 본 어플리케이션은 무료입니다. ====================================== Copyright AJNH Com. All rights reserved. ajnhcom@gmail.com ======================================",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/%EC%A7%80%ED%95%98%EC%B2%A0%EB%A7%A4%EB%8B%88%EC%A0%80/id456157865?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:22:58.670Z",
+    "updated_at": "2026-12-04T00:22:58.670Z",
+    "id": "ios-285668269",
+    "title": "KickMap NYC",
+    "developer": "KICK Design Inc",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/52/10/b95210c3-4db6-bded-f274-c1318edfa5aa/AppIcon-0-0-1x_U007emarketing-0-3-0-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a1/6b/24/a16b245d-e569-0142-61e0-6b29b2faac16/mzl.amubqjsi.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ef/ea/2c/efea2cdf-eb40-bb50-6ac1-e423944acce8/mzl.epmqgxey.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/8f/5a/1f/8f5a1fdf-3fad-1a98-4bc9-5777be475f09/mzl.qqcmuoje.png/392x696bb.png"
+    ],
+    "summary": "KickMap NYC. It’s an all-in-one app for stress-free rides to your destinations. Our user-friendly design and clear maps take the guesswork out of your commute, helping you get anywhere in the city quickly and confidently. Here's what makes KickMap NYC your go-to subway app: Effortless trip planning: Calculate routes between any two locations, including stations and street addresses. Know before you go: Get real-time service advisories with push notifications for delays and disruptions, to help plan your travel schedule. Day or night, no problem: Unlike most subway apps, the 24-hour KickMap NYC switches automatically to show which lines run during night hours, ensuring a confident journey at any time. Real-time station information : Tap and hold any station on the map to see live train arrival times and a detailed street map showing exits and entrances. Simple and clear: Our intuitive interface makes planning your trip a breeze, so you can spend less time navigating and more time exploring NYC! Download KickMap NYC today and experience the easiest way to ride the NYC subway! Features: NYC subway map and directions work underground without an internet connection. Directions without an internet connection displayed right on the map. Very easy to use - All lines and connections shown clearly. 24-hour Day/Night maps - Automatically switches maps at 11pm and 6 am. Pop-up street map - Press any station for 3 seconds to see station entrances and the local area. Built-in Compass - Keeps you oriented at street level. GPS Locator - Shows subway stations closest to you. Official MTA Transit Alerts - Customize push notifications of delays for the lines you choose. Identifies stations with no free cross-over to go in opposite direction. Shows over 350 NYC Neighborhoods and Parks and over 1000 points of interest. “One of the top ten New York City-based apps\" - Huffington Post “Easier to read\" - The New York Times “One of the best apps for navigating NYC’s subway lines\" - CNET “Easy, detailed, and clear\" - Apple Gazette “Navigating the NY subway has never been easier\" - Appolicious.com “Easier to see all the lines\" - Treehugger.com “You’ll know how to get where you’re going whether it’s 3PM or 3AM\" - SmarterTravel.com “Encourages people to take advantage of the subway\" - Transitmy.org",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/kickmap-nyc/id285668269?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:22:57.670Z",
+    "updated_at": "2026-12-04T00:22:57.670Z",
+    "id": "ios-913462470",
+    "title": "South Surfers:Aquapark Subway",
+    "developer": "MoonGames",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/ef/d2/3eefd203-15d3-3e17-a6de-338332d987d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/27/96/2b279637-cbf2-e09e-8f1d-4505a84d6cce/ee4eae40-cf84-44c6-b747-6d433caf6ddb_3900.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/b0/23/4bb02305-dd2b-4aa6-3be4-ce1e2f20333c/ab7b893f-65a7-496f-89ab-df8786d123f5_22600.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/48/0a/a8480a7f-64b0-3ccc-e141-9855f8f3121d/30052776-1f00-4293-9395-d47d2b00b0d1_3500.png/392x696bb.png"
+    ],
+    "summary": "Welcome to the Penguin Water Park! \nLet's dive and feel the real water! \nYou can't swim? No problem. It's the same for this penguin.\n\nYou can play a Water Slide,Adventure and Wild River attraction. \nAnd a 100 levels are waiting for you. \n\nEXTREME WATER SLIDE \n-Experience real water slide physics in 3D. \nSlide can reach to mach speed! Don't panic! \nDon't scary! penguin's life is up to your own control! \n\nWATER ADVENTURE \nRun and Jump! Do not fall in the water! \nBecause this penguin can't swim. \n\nWILD RIVER \n-Super rough and wild river flow! \nBe careful! Pigs will disturb you.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/south-surfers-aquapark-subway/id913462470?uo=4",
+    "description": "Welcome to the Penguin Water Park! \nLet's dive and feel the real water! \nYou can't swim? No problem. It's the same for this penguin.\n\nYou can play a Water Slide,Adventure and Wild River attraction. \nAnd a 100 levels are waiting for you. \n\nEXTREME WATER SLIDE \n-Experience real water slide physics in 3D. \nSlide can reach to mach speed! Don't panic! \nDon't scary! penguin's life is up to your own control! \n\nWATER ADVENTURE \nRun and Jump! Do not fall in the water! \nBecause this penguin can't swim. \n\nWILD RIVER \n-Super rough and wild river flow! \nBe careful! Pigs will disturb you.",
+    "version": "2.6.5",
+    "price": "Gratis",
+    "rating": "4.3/5 (790 ulasan)",
+    "release_notes": "Minor bug fixed",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:56.670Z",
+    "updated_at": "2026-12-04T00:22:56.670Z",
+    "id": "ios-1094664294",
+    "title": "Crazy Horse Subway Surf",
+    "developer": "Muhammad Razzak",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/ee/5b/5e/ee5b5e2e-58b7-1876-780e-7705cdfd6ef5/mzl.gefvvlbw.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/20/76/32/207632d0-eed9-0230-c294-88d67be22e89/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple49/v4/c2/de/2f/c2de2f26-1593-a59a-0bac-770c6916a8a8/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/13/e9/58/13e9585c-b6e0-bb44-f0d2-32f2f1a5d9f7/pr_source.jpg/392x696bb.jpg"
+    ],
+    "summary": "The most amazing Horse Rider & the craziest Horse surfer game is here!\nHorse Run 3D \n\nHOW far you can go on train track?\nDASH ! Horse Run fast as you can! \nDRAG left & right to COLLECT Coins In This Horse Simulation Game!\nDODGE & Avoid the oncoming subway obstacles!\nMAGNETS can help you collect more coins.\nCOME play this incredible adventure!\nJOIN the most daring chase!\n\nHELP Jockey no\nCool Subway themes with Different Environments!\nColorful HD graphics! \nMulti Colored paint powered jetpack Wings! \nLots of obstacle-dodging fun!\n\nHorse Simulator is a addictive fun game. Download it now and start your journey",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/crazy-horse-subway-surf/id1094664294?uo=4",
+    "description": "The most amazing Horse Rider & the craziest Horse surfer game is here!\nHorse Run 3D \n\nHOW far you can go on train track?\nDASH ! Horse Run fast as you can! \nDRAG left & right to COLLECT Coins In This Horse Simulation Game!\nDODGE & Avoid the oncoming subway obstacles!\nMAGNETS can help you collect more coins.\nCOME play this incredible adventure!\nJOIN the most daring chase!\n\nHELP Jockey no\nCool Subway themes with Different Environments!\nColorful HD graphics! \nMulti Colored paint powered jetpack Wings! \nLots of obstacle-dodging fun!\n\nHorse Simulator is a addictive fun game. Download it now and start your journey",
+    "version": "1.2",
+    "price": "Gratis",
+    "rating": "2.8/5 (4 ulasan)",
+    "release_notes": "bugs Fixed",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:55.670Z",
+    "updated_at": "2026-12-04T00:22:55.670Z",
+    "id": "ios-6450838413",
+    "title": "Subway Runner India Tour",
+    "developer": "GamesTurf",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/4d/aa/52/4daa5294-c9c3-01a9-c8be-f6ddc0ffbc7f/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/1d/c3/d4/1dc3d4a3-51ca-6351-eb08-95368dfb42a5/462dd643-c037-48e1-87d4-7ddc2ebe9607_IR_ss_2.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/b6/7a/36/b67a36d8-bb46-5b12-edc8-049894baaed5/d93c8f55-2ff0-4d34-807b-3c9ec18b6d4e_1242x2208-A.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/24/71/51/247151c6-959a-e586-bd91-a093f9caa2a2/be3e1ef6-0539-444d-9270-b2ac34311cf4_1242x2208-C.jpg/392x696bb.jpg"
+    ],
+    "summary": "Embark on an exhilarating journey with Raja in Subway Runner, where every sprint takes you through the diverse landscapes of India, from sweeping deserts to breezy seashores.\n\nGame Features:\n* Easy-to-master swipe-and-tap gameplay!\n* Engaging and challenging, suitable for all skill levels!\n* Boost Raja's runs with exciting power-ups!\n* Collect coins to smash high scores and unlock rewards!\n* Diverse, ever-changing obstacles for a fresh experience each time!\n* Explore different environments, including arid deserts and vibrant coastlines!\n* Discover the joy of endless running where the fun never fades!\n* Immerse yourself in the challenge and pace of arcade-style gameplay!\n\nHow to Play:\nSwipe to navigate through obstacles and keep the run alive. Jump over barriers and slide under hazards to conquer various terrains. Gather coins to improve your score and access new game features. Embrace the consistent pace for an adrenaline-filled run.\n\nSet off on a boundless adventure with Raja that captures the essence of India's dynamic settings. Whether you have a minute or an hour, your next high score is waiting in Subway Runner.\n\nDownload now! \nStep into a world of urban and natural wonders! #SubwayRunner #EndlessRun #AdventureAwaits\n\nCatatan Pembaruan Terbaru:\nEmbark on an exhilarating journey through the vibrant streets of Bangalore city in our latest Environment Update, capturing the city's dynamic charm and landmarks, providing a truly immersive gaming experience.\n\nUpgrade now and elevate your gaming journey! We're constantly working on improving your gaming experience!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-runner-india-tour/id6450838413?uo=4",
+    "description": "Embark on an exhilarating journey with Raja in Subway Runner, where every sprint takes you through the diverse landscapes of India, from sweeping deserts to breezy seashores.\n\nGame Features:\n* Easy-to-master swipe-and-tap gameplay!\n* Engaging and challenging, suitable for all skill levels!\n* Boost Raja's runs with exciting power-ups!\n* Collect coins to smash high scores and unlock rewards!\n* Diverse, ever-changing obstacles for a fresh experience each time!\n* Explore different environments, including arid deserts and vibrant coastlines!\n* Discover the joy of endless running where the fun never fades!\n* Immerse yourself in the challenge and pace of arcade-style gameplay!\n\nHow to Play:\nSwipe to navigate through obstacles and keep the run alive. Jump over barriers and slide under hazards to conquer various terrains. Gather coins to improve your score and access new game features. Embrace the consistent pace for an adrenaline-filled run.\n\nSet off on a boundless adventure with Raja that captures the essence of India's dynamic settings. Whether you have a minute or an hour, your next high score is waiting in Subway Runner.\n\nDownload now! \nStep into a world of urban and natural wonders! #SubwayRunner #EndlessRun #AdventureAwaits\n\nCatatan Pembaruan Terbaru:\nEmbark on an exhilarating journey through the vibrant streets of Bangalore city in our latest Environment Update, capturing the city's dynamic charm and landmarks, providing a truly immersive gaming experience.\n\nUpgrade now and elevate your gaming journey! We're constantly working on improving your gaming experience!",
+    "version": "1.2.1",
+    "price": "Gratis",
+    "rating": "3.0/5 (2 ulasan)",
+    "release_notes": "Embark on an exhilarating journey through the vibrant streets of Bangalore city in our latest Environment Update, capturing the city's dynamic charm and landmarks, providing a truly immersive gaming experience.\n\nUpgrade now and elevate your gaming journey! We're constantly working on improving your gaming experience!",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:54.670Z",
+    "updated_at": "2026-12-04T00:22:54.670Z",
+    "id": "ios-1118548566",
+    "title": "Underway: NYC Subway Transit",
+    "developer": "Sincere Labs NYC",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/86/56/778656f5-f9bd-8979-91b1-ffd34f166cce/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/f5/be/03/f5be03d4-b8c4-4168-8744-3953527009c8/1df93f94-eeb6-4d6c-9cb9-c3d94b859425_iPhone_8_Plus-1-ShortList.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/ea/43/14/ea4314c5-60c5-5b87-298d-16ca33bcfed3/6afe381b-efd3-4fb0-a364-aace5a0f125f_iPhone_8_Plus-2-StationScreen.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/4a/55/40/4a5540e2-6dfc-60c3-4936-df0eac28e673/33c6023c-d030-4831-bd3e-0d02ae3eb2a4_iPhone_8_Plus-3-Trip.png/392x696bb.png"
+    ],
+    "summary": "The subway app for on-the-go: real-time train arrivals & service status at your fingertips. Tap a station directly on an official MTA subway map to see next trains & their real-time arrival info. Underway is optimized for offline experience, helpful during long subway rides underground: map is always available for browsing, as well as the most recent data loaded from the server. Fastest map to use. Period. Underway is a home-grown, independent project. We believe that public transportation should be user-friendly. Underway is supported by ad revenue and by in-app purchases. FEATURES - View arrivals for any subway station in real-time, mapped onto the latest published map by MTA - Tap on any station on the map to instantly see incoming trains - Compare train options using real-time data - Find out service disruptions affecting subway lines - Closed station indicators - Doesn’t require GPS, which dramatically decreases battery life - Locate nearby stations instantly upon launch, optional with GPS - Share links to specific trains with friends so they can track your arrival in real-time! PRESS REVIEWS Makespace - “Let’s face it: Google Maps can only get you so far. Made specifically with busy New Yorkers in mind, it’s an all-in-one commute compendium.\" Brokelyn - ”In addition to the MTA’s online Subway Times, which offers the current arrival times by line & station and is accessible from the internet even beyond the subway’s hallowed platforms, Underway NYC now offers the same information but in app form & plotted to a subway map.\" Viewing NYC - “[Underway] removes all the extra features & bloat of the transit apps and simply shows you how many minutes it is until the next train at your station.\" WHAT OUR USERS SAY - “For all its utility and minimalism, Underway also betrays the meticulousness of its creators“ - “I’ve been downloading various MTA apps for years, this is the one that made me say ‘finally!’” - “No nonsense app. Subway essentials … packed in most logical & simple way.” - ”Enjoy having the app in the daily toolbox. Use it when calculating how long I can stay at the concluding applause of a Lincoln Center event & still get line 1 to Times Square for shuttle to Grand Central. Does come in handy. Continued success.\" - “It's perfect for night owls like me, who must often wait up to 15 minutes for the next train.” - ”Underway matches my mental model of the subway.” - ”Your team has built a totally indispensable app and it’s saved me countless minutes.” PLEASE NOTE We get our data live from the MTA, so when their feed has inaccuracies, so does ours. SUBSCRIPTION INFO Underway is supported by ads. You may remove ads by subscribing to “Underway Ad-Free,” available as an in-app purchase. The current price of “Underway Ad-Free” is 99-cents per month. Payment will be charged to your iTunes account at confirmation of purchase, then charged for renewal 24-hours prior to the end of the current period, at the standard monthly rate of 99-cents. Auto-renewal may be turned off by going to your settings in the iTunes Store at any time, after purchase. Any unused portion of a free trial period, if offered, will be forfeited when the user purchases a subscription to that publication, where applicable. END STUFF Underway is officially licensed from the MTA. maps: © Metropolitan Transportation Authority. Used with permission. symbols: ® or TM as applicable. Used with permission of Metropolitan Transportation Authority. Terms of Use: https://www.underway.nyc/terms-of-use Privacy Policy: https://www.underway.nyc/privacy-policy",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/underway-nyc-subway-transit/id1118548566?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:22:53.670Z",
+    "updated_at": "2026-12-04T00:22:53.670Z",
+    "id": "ios-907239855",
+    "title": "Run!!!",
+    "developer": "Kongregate",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/53/14/a5/5314a58a-36a9-a0aa-9832-c381f9f4e81b/mzl.snentiax.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/67/ed/10/67ed10f1-e8fc-63ea-15ab-4458323d9779/mzm.movlkjyq.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/ff/a9/7f/ffa97fc9-2ba3-a701-322e-1612986487a7/mzm.zbzrnjfz.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/cd/90/f9/cd90f96d-366b-b87e-d480-7ad4568cf08e/mzm.fptzotre.png/406x228bb.png"
+    ],
+    "summary": "Run, the hit game from Kongregate comes to iPhone and iPad for FREE!\n\nRun.\nDo not slow down.\nDo not fall off.\nDo not give up. \n\nFEATURES \n* Find ten different allies and gain access to their unique talents!\n* Watch out for breakable tiles! (Or don't. Repairing them is someone else's job.)\n* Run and jump through a galaxy-spanning network of tunnels in Explore Mode. Good luck finding your way back!\n* See how far you can get and climb the leaderboards through the ever-changing tunnels of Infinite Mode! It's not like you can get any more lost after Explore Mode... \n* Rock out to a stellar soundtrack!\n\nCatatan Pembaruan Terbaru:\n* New levels\n* More story - the characters are approaching their respective goals!\n* Way more achievements\n* Bugs have been squashed",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/run/id907239855?uo=4",
+    "description": "Run, the hit game from Kongregate comes to iPhone and iPad for FREE!\n\nRun.\nDo not slow down.\nDo not fall off.\nDo not give up. \n\nFEATURES \n* Find ten different allies and gain access to their unique talents!\n* Watch out for breakable tiles! (Or don't. Repairing them is someone else's job.)\n* Run and jump through a galaxy-spanning network of tunnels in Explore Mode. Good luck finding your way back!\n* See how far you can get and climb the leaderboards through the ever-changing tunnels of Infinite Mode! It's not like you can get any more lost after Explore Mode... \n* Rock out to a stellar soundtrack!\n\nCatatan Pembaruan Terbaru:\n* New levels\n* More story - the characters are approaching their respective goals!\n* Way more achievements\n* Bugs have been squashed",
+    "version": "1.12.1",
+    "price": "Gratis",
+    "rating": "4.7/5 (44,464 ulasan)",
+    "release_notes": "* New levels\n* More story - the characters are approaching their respective goals!\n* Way more achievements\n* Bugs have been squashed"
+  },
+  {
+    "added_at": "2026-12-04T00:22:52.670Z",
+    "updated_at": "2026-12-04T00:22:52.670Z",
+    "id": "ios-604614723",
+    "title": "Subway Biker vs Copter Skaters",
+    "developer": "Makeover Mania Story Games",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/ec/b2/69/ecb26908-9da4-122c-c6e6-fef3dca00e43/AppIcon-1x_U007emarketing-85-220-3.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/ef/2a/56/ef2a5613-9dfd-a866-13b7-c55333d66962/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/bf/d3/63/bfd363ed-f192-539f-b262-8ed5020aaefd/pr_source.png/406x228bb.png"
+    ],
+    "summary": "Check out this fun and addictive biker racing game.\n\nJoin biker boy as he dodges bullies and obstacles above a subway. Tap and jump to play this endless fun runner.\n\nTry it out today.\n\nCatatan Pembaruan Terbaru:\nOptimized for iOS 11",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-biker-vs-copter-skaters/id604614723?uo=4",
+    "description": "Check out this fun and addictive biker racing game.\n\nJoin biker boy as he dodges bullies and obstacles above a subway. Tap and jump to play this endless fun runner.\n\nTry it out today.\n\nCatatan Pembaruan Terbaru:\nOptimized for iOS 11",
+    "version": "3.1",
+    "price": "Gratis",
+    "rating": "3.9/5 (215 ulasan)",
+    "release_notes": "Optimized for iOS 11",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:51.670Z",
+    "updated_at": "2026-12-04T00:22:51.670Z",
+    "id": "ios-901941015",
+    "title": "Subway®",
+    "developer": "SUBWAY Restaurants",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/28/bd/cc28bdfc-1bf3-a458-5795-ec3a0edbf601/AppIconRelease-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/4e/03/f54e0314-5177-c671-1fc9-8cb30e19d5d5/5.5in_iPhone_-_Screen_1_-_EN-US.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/a8/0f/1ea80f56-052f-9f2a-a7e8-026ff0de17dc/5.5in_iPhone_-_Screen_2_-_EN-US.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/9e/46/e49e460b-611e-2f24-213d-0d9d75854716/5.5in_iPhone_-_Screen_3_-_EN-US.png/392x696bb.png"
+    ],
+    "summary": "Your go-to order just got easier than ever with the new Subway® app. • Make It Your Own or Keep It Classic: Double the meat. Extra cheese. All the veggies. Build your Footlong just the way you would in the restaurant — choose your toppings, toast your bread, and add two cookies and drink to craft your perfect Footlong meal. • Subway® Rewards: Join Sub Club! Redeem points for Subway® Cash plus get access to exclusive offers and member-only rewards. • Rapid Reorder: Find your favorites in a snap. Your favs or past orders in a single tap, right from the menu bar. • Get it fast: Choose Pick Up or Delivery. What are you waiting for?",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway/id901941015?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:22:50.670Z",
+    "updated_at": "2026-12-04T00:22:50.670Z",
+    "id": "ios-580488128",
+    "title": "Smarter Subway – Korean subway",
+    "developer": "Doppel Soft",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/6b/fa/b46bfa4c-dffe-d4fe-c8fa-fa0e38b09557/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/b4/2f/1ab42fd6-d99e-789b-8e4e-352e17a86091/04af00a8-ea96-45b3-b10f-1004034021ea_appstore_screen_EN_01.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/5f/c7/635fc74e-23b1-d7d1-7db7-3b5348fd2407/6ad12c5b-6b08-4ed3-9b9d-c4a9e0d3f70f_appstore_screen_EN_02.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/fd/69/14fd697f-5ed8-5ee7-8bb3-e2bcc44c2aeb/4d9095ff-5f7c-4dfb-982d-67a085784f0c_appstore_screen_EN_03.png/392x696bb.png"
+    ],
+    "summary": "Find all the information you need to use the Korean subway quickly and easily! The ‘Smarter Subway’ app provides you with smarter and more convenient Korean subway trips/lifestyles with all the information including real-time arrival information, an intuitive subway route map, the optimal route and predicted time, fare, and more. A necessity when using the Korean subway, try it now! [Main Features] ■ 1. Quick and accurate ‘Subway Information’ - Provides the latest subway information in the Seoul Metropolitan Area, as well as Busan, Daegu, Gwangju, and Daejeon - Provides official subway timetables and real-time train arrival information ■ 2. Search for stations and routes with convenience - Station Search: Search the station name and see the location of the station on the route map immediately - Quick Search: Easily search for a route using a station registered in favorites - Recent Search: Check routes recently searched, and pin favorite routes to the top ■ 3. User-centered ‘Optimal Route Provision’ - Customize your route search by basing it on departure, arrival, and last train times, via stations and more - Provides detailed route information such as duration, estimated cost, quick transfer and alighting, toilet location, to and more ■ 4. Intuitive ‘Subway Route Map’ - Understand complicated subway lines and stations easily - With the express route map, express train stops can be checked immediately ■ 5. Smart arrival notifications – ‘Arrival Alarm, Share Arrival Time’ - Don’t miss your transfer stations and destination with the arrival alarm - Easily share your arrival time through ‘KakaoTalk’ ■ 6. ‘Multilingual Support’ makes using the Korean subway convenient - We support Korean, English, Chinese, and Japanese [Optional Access Permission] - Location: Used to search for stations near your current location - Notification: Arrival alarms for transfer and destination stations - You can use the service without allowing optional permissions. - This service includes In-app Purchase items, and a separate fee will be charged for purchase. - Terms of Service: https://bit.ly/3qfBUTH - Privacy Policy: https://bit.ly/35JbZdK [Customer Service] - For inquiries about app usage, you can submit a request by clicking on Settings > ‘Contact Us’ - Mail: ismartersubway@doppelsoft.net - Tel: 031-8038-3831",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/smarter-subway-korean-subway/id580488128?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:22:49.670Z",
+    "updated_at": "2026-12-04T00:22:49.670Z",
+    "id": "ios-1450761661",
+    "title": "Subway: Endless Run",
+    "developer": "faisal ayaz",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/17/4c/1f/174c1fd2-22a9-442a-c817-167eea2b44e9/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/e2/04/e0/e204e001-3116-5700-6dad-3cea2cd14fb2/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/0a/1f/23/0a1f23f5-30f7-524d-f0a3-92721e0d48d3/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/cf/e9/ca/cfe9ca00-8041-1904-104b-ac96a854881d/pr_source.png/392x696bb.png"
+    ],
+    "summary": "Subway: Endless run is 3D adventure of street running. Experience the best runner game in the subway or city scene with your friends with high quality 3D graphics. \nRun, jump and have fun with many beautiful characters. Dash as fast as you can with fast speed, only rushing could be the winner. \n\nPlay infinite runner and collect strawberries! Discover new city. Running Dogs, mouse and other obstacles and barriers will add the danger in the running adventure. \n\nSubway: Endless run have many missions to get, after competing task, you will get gold coins. Magnet, 2 scores multiplayer, invincible, and life are all important to you. Explore different worlds in a single track by passing through streets and subway tunnels.\n\nSubway: Endless run Features:\n\n1. Endless run on realistic city roads \n2. Multiple runners available \n3. Drag left & right to collect coins \n4. Jump & avoid the oncoming subway obstacles \n5. Magnets can help you collect coins. \n6. Colourful HD graphics \n7. Multi coloured environment \n8. Lots of obstacle-dodging fun\n9. Day and Night themes\n\nSave Strawberries… \nCollect strawberries in endless running game – how far can you go?\n\n…DASH! \nSubway: Endless Runner is incredible dash move that allows you to run at insane speed and survive from everything in your path!\n\nAMAZING ABILITIES\n Utilise Runner powers to dodge hazards, jump over barriers and speed around loop de loops.\n\nSTUNNING GRAPHICS \nEndless running game beautifully detailed and curved world comes to life on mobile and tablet – never has an endless runner looked so good!\n\nMULTIPLE CHARACTERS\n choose to play with multiple 3D characters with high quality graphics. Unlock new characters with strawberry and gold coins\n\nPOWERUPS \nUnlock, win or buy ingenious power-ups to help you run further. Including head starts, shields, strawberries magnets and unique score boosters!\n\nKEEP ON RUNNING \nGet more rewards the more you play! Level up your score multiplier by completing unique missions, or win amazing prizes including Gold Coins & additional characters by completing Daily Challenges.\n\nPlease give your feedback for further improvements, our support team is available 24 hours.\n\nCatatan Pembaruan Terbaru:\nNew updates improve graphics performance and fix all bugs",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-endless-run/id1450761661?uo=4",
+    "description": "Subway: Endless run is 3D adventure of street running. Experience the best runner game in the subway or city scene with your friends with high quality 3D graphics. \nRun, jump and have fun with many beautiful characters. Dash as fast as you can with fast speed, only rushing could be the winner. \n\nPlay infinite runner and collect strawberries! Discover new city. Running Dogs, mouse and other obstacles and barriers will add the danger in the running adventure. \n\nSubway: Endless run have many missions to get, after competing task, you will get gold coins. Magnet, 2 scores multiplayer, invincible, and life are all important to you. Explore different worlds in a single track by passing through streets and subway tunnels.\n\nSubway: Endless run Features:\n\n1. Endless run on realistic city roads \n2. Multiple runners available \n3. Drag left & right to collect coins \n4. Jump & avoid the oncoming subway obstacles \n5. Magnets can help you collect coins. \n6. Colourful HD graphics \n7. Multi coloured environment \n8. Lots of obstacle-dodging fun\n9. Day and Night themes\n\nSave Strawberries… \nCollect strawberries in endless running game – how far can you go?\n\n…DASH! \nSubway: Endless Runner is incredible dash move that allows you to run at insane speed and survive from everything in your path!\n\nAMAZING ABILITIES\n Utilise Runner powers to dodge hazards, jump over barriers and speed around loop de loops.\n\nSTUNNING GRAPHICS \nEndless running game beautifully detailed and curved world comes to life on mobile and tablet – never has an endless runner looked so good!\n\nMULTIPLE CHARACTERS\n choose to play with multiple 3D characters with high quality graphics. Unlock new characters with strawberry and gold coins\n\nPOWERUPS \nUnlock, win or buy ingenious power-ups to help you run further. Including head starts, shields, strawberries magnets and unique score boosters!\n\nKEEP ON RUNNING \nGet more rewards the more you play! Level up your score multiplier by completing unique missions, or win amazing prizes including Gold Coins & additional characters by completing Daily Challenges.\n\nPlease give your feedback for further improvements, our support team is available 24 hours.\n\nCatatan Pembaruan Terbaru:\nNew updates improve graphics performance and fix all bugs",
+    "version": "2.0",
+    "price": "Gratis",
+    "rating": "4.0/5 (43 ulasan)",
+    "release_notes": "New updates improve graphics performance and fix all bugs"
+  },
+  {
+    "added_at": "2026-12-04T00:22:44.670Z",
+    "updated_at": "2026-12-04T00:22:44.670Z",
+    "id": "ios-1543293153",
+    "title": "Santa's Christmas Subway Run",
+    "developer": "Ollie Langdon",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/94/8f/94/948f9490-6ed3-d00a-4e36-2227ec0c6560/AppIcon-0-0-1x_U007emarketing-0-0-0-9-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/26/b7/0b/26b70b9c-cb2a-e109-af09-36e674ebc8f6/cb06f2f7-e8b4-4906-8dde-b7b056e1a9e6_Santa_4.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/27/ee/38/27ee387b-ad47-526e-1ea2-e6a3e3aa151a/8ee2e2f9-f732-4d63-9a96-ea40e370b0ac_Santa_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/2f/20/7c/2f207c2b-e703-65fa-243e-b65dd4bbd7f9/37e38ce2-660c-4cd8-923c-b3cecdf5b7dc_Santa_1.jpg/392x696bb.jpg"
+    ],
+    "summary": "Run forever as Santa Claus in this festive special Christmas endless runner game! Dodge subway cars as you surf along the road and fly in the sky, with unlockable boosts!\n\nStarting in the subway, during a blizzard you must make your way to the North Pole... but watch out - make a misstep and the massive elf will have its way with you.\n\nUnlock boosts like magnetic arms and super speed as you collect presents, which act as coins in the game shop!\n\nRun forever as Santa Claus in this fun, Christmas theme game!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/santas-christmas-subway-run/id1543293153?uo=4",
+    "description": "Run forever as Santa Claus in this festive special Christmas endless runner game! Dodge subway cars as you surf along the road and fly in the sky, with unlockable boosts!\n\nStarting in the subway, during a blizzard you must make your way to the North Pole... but watch out - make a misstep and the massive elf will have its way with you.\n\nUnlock boosts like magnetic arms and super speed as you collect presents, which act as coins in the game shop!\n\nRun forever as Santa Claus in this fun, Christmas theme game!",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "4.5/5 (2 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:43.670Z",
+    "updated_at": "2026-12-04T00:22:43.670Z",
+    "id": "ios-6444273977",
+    "title": "Subway Train Simulator",
+    "developer": "Anatoly Kochergin",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/be/7f/e5be7f95-c680-7cbb-d439-841200b1833a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/34/ba/de/34badec1-c9d5-da71-4744-44192b1d383c/5e47465e-aa6c-45c0-a996-7759246cdcc8_2208x1242-screen_001.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/82/90/97/8290970e-47a9-42ea-e3dc-6ef09719b555/c1ebac58-fb66-48ab-8129-47193ce1b241_2208x1242-screen_002.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/85/9b/60/859b6077-bcc2-7da4-71bb-354c772839a9/fc668c67-8111-4192-b583-2fd0e04d28b9_2208x1242-screen_003.png/406x228bb.png"
+    ],
+    "summary": "* NO subscription and NO annoying nag screens\n\nTry yourself as a real subway train driver! Drive the train, take passengers to the right station and improve your skills as a subway train driver.\n\nDifferent game modes are available in the game: you will be able to drive the train as a driver, and also take the role of a passenger to make an unforgettable journey through all available stations. In addition, players will be able to choose between free mode and exciting missions, while striving to improve the physical parameters of the train to achieve maximum speed and improve their subway train driving skills.\nIn addition, you'll be able to drive the train in several cities - New York, London, Tokyo and Moscow, with more cities to come in future updates.\n\nStep into the role of a driver and pump up your skills in our realistic subway simulator! Carry passengers, open and close doors at stations, use the train horn and enjoy realistic physics of train movement on underground sections.\n\nCatatan Pembaruan Terbaru:\n* New route: Moscow Line 3. Drive across five stations and 8.1 km, with transfers to Lines 1 and 2. Both existing lines now have two more stops, and Line 2 costs less to unlock.\n* Earn XP for completing routes and missions, making precise stops and much more. Reach level 9, earn rewards as you play, and track your progress in your profile.\n* All avatars are now available.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-train-simulator/id6444273977?uo=4",
+    "description": "* NO subscription and NO annoying nag screens\n\nTry yourself as a real subway train driver! Drive the train, take passengers to the right station and improve your skills as a subway train driver.\n\nDifferent game modes are available in the game: you will be able to drive the train as a driver, and also take the role of a passenger to make an unforgettable journey through all available stations. In addition, players will be able to choose between free mode and exciting missions, while striving to improve the physical parameters of the train to achieve maximum speed and improve their subway train driving skills.\nIn addition, you'll be able to drive the train in several cities - New York, London, Tokyo and Moscow, with more cities to come in future updates.\n\nStep into the role of a driver and pump up your skills in our realistic subway simulator! Carry passengers, open and close doors at stations, use the train horn and enjoy realistic physics of train movement on underground sections.\n\nCatatan Pembaruan Terbaru:\n* New route: Moscow Line 3. Drive across five stations and 8.1 km, with transfers to Lines 1 and 2. Both existing lines now have two more stops, and Line 2 costs less to unlock.\n* Earn XP for completing routes and missions, making precise stops and much more. Reach level 9, earn rewards as you play, and track your progress in your profile.\n* All avatars are now available.",
+    "version": "1.0.29",
+    "price": "Gratis",
+    "rating": "4.3/5 (252 ulasan)",
+    "release_notes": "* New route: Moscow Line 3. Drive across five stations and 8.1 km, with transfers to Lines 1 and 2. Both existing lines now have two more stops, and Line 2 costs less to unlock.\n* Earn XP for completing routes and missions, making precise stops and much more. Reach level 9, earn rewards as you play, and track your progress in your profile.\n* All avatars are now available.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:42.670Z",
+    "updated_at": "2026-12-04T00:22:42.670Z",
+    "id": "ios-6449972124",
+    "title": "Subway Rider - Train Surfer 3D",
+    "developer": "TERRANOVA INTERACTIVE LLC",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/73/53/f17353b3-d746-3885-6cc8-56b9238c9eb2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/53/22/63/532263d1-2536-8902-50d8-4eca0d59c71b/6b125a1d-946c-43b2-a25d-b594425ee588_01.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/10/af/6a/10af6a6d-f500-d7a7-c801-905a342dbea8/8798f945-419e-4007-957f-bf5941c05a71_02.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/e5/f6/c1/e5f6c121-2c8f-196b-9b5b-8d77d514bd06/8847e1b1-d950-4563-841c-aa8583cb920f_03.jpg/406x228bb.jpg"
+    ],
+    "summary": "Welcome to Subway Rider Train Surfer, where speed meets survival in the ultimate subway escape challenge! Ride through subways, dodge trains, and collect coins in this high-speed endless runner game\n\nStrap on your helmet, rev up your bike, and dive into the action-packed subway tunnels filled with dangerous trains, tricky obstacles, and nonstop thrill. Your mission? Ride fast, dodge smarter, jump higher—and never stop running. Zoom through subway tracks, leap over barriers, and slide under deadly signs. Master your reflexes with smooth swipe controls. Every ride is a new challenge with increasing speed and obstacles. One small mistake—and it’s game over!\n\nFeatures: \n\n- Play this latest endless bike riding adventure.\n- Tap to change the lanes of the train to dodge them.\n- Collect cash to reach the highest score and be the best bike rider.\n- The motive of the game is simple - Dodge the tracks and survive!\n- Upgrade to choose bikes and use boost to blast away from trains on the tracks.\n\nHey, wanna show of your stunts? Here you can ride on to the ramps and jump on to the top of the oncoming train! Explore roads through city, railway tracks and fly past cars!\nDo not crash, or your game ends! Are you ready for the ultimate 3D endless dodging racing ride game? Subway Rider - Train Rush is equipped with easy-to-use butter smooth controls and is compatible with most of the devices.\n\nSo, what are you waiting for? Download to enjoy this simple one tap game now!\n\nRider Rush - Subway Trains takes the endless racing genre to a whole new level by adding a full career mode - first person view perspective, beautiful graphics and real-life VROOM-VROOM sound effects!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-rider-train-surfer-3d/id6449972124?uo=4",
+    "description": "Welcome to Subway Rider Train Surfer, where speed meets survival in the ultimate subway escape challenge! Ride through subways, dodge trains, and collect coins in this high-speed endless runner game\n\nStrap on your helmet, rev up your bike, and dive into the action-packed subway tunnels filled with dangerous trains, tricky obstacles, and nonstop thrill. Your mission? Ride fast, dodge smarter, jump higher—and never stop running. Zoom through subway tracks, leap over barriers, and slide under deadly signs. Master your reflexes with smooth swipe controls. Every ride is a new challenge with increasing speed and obstacles. One small mistake—and it’s game over!\n\nFeatures: \n\n- Play this latest endless bike riding adventure.\n- Tap to change the lanes of the train to dodge them.\n- Collect cash to reach the highest score and be the best bike rider.\n- The motive of the game is simple - Dodge the tracks and survive!\n- Upgrade to choose bikes and use boost to blast away from trains on the tracks.\n\nHey, wanna show of your stunts? Here you can ride on to the ramps and jump on to the top of the oncoming train! Explore roads through city, railway tracks and fly past cars!\nDo not crash, or your game ends! Are you ready for the ultimate 3D endless dodging racing ride game? Subway Rider - Train Rush is equipped with easy-to-use butter smooth controls and is compatible with most of the devices.\n\nSo, what are you waiting for? Download to enjoy this simple one tap game now!\n\nRider Rush - Subway Trains takes the endless racing genre to a whole new level by adding a full career mode - first person view perspective, beautiful graphics and real-life VROOM-VROOM sound effects!",
+    "version": "1.6",
+    "price": "Gratis",
+    "rating": "3.7/5 (3 ulasan)",
+    "release_notes": "Bug Fix",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:41.670Z",
+    "updated_at": "2026-12-04T00:22:41.670Z",
+    "id": "ios-1437971697",
+    "title": "Subway Time NYC",
+    "developer": "Rohan Mehta",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/a2/b2/83a2b2a8-3c1a-f94d-da8e-0ccb3794e36e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/a4/bc/52a4bc84-8148-7d3e-6864-4cdc5030c81f/01.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/63/45/29634567-83f7-e07f-83a4-64e0ff9b1cdf/02.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/86/f0/4d86f0d6-1cf6-1222-1ab8-39f967d7564b/03.jpeg/320x480bb.jpg"
+    ],
+    "summary": "Subway Time NYC brings you real-time information about subway and bus arrivals. Features include: • Accurate, up-to-the-minute arrival times from the official MTA feed • Home Screen and Lock Screen widgets • Favorites list for quick access • Nearby stations and bus stops • Service alerts: Easily check for delays and service changes • Subway transfers: Quickly compare arrival times when switching trains • Live tracking: See the current location, upcoming stops, and ETAs for any train or bus • Offline maps Plus: • Apple Watch support - view favorite and nearby arrivals from your wrist To contact us, please email help@nycsubwaytime.app EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Includes icons from Icons8.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-time-nyc/id1437971697?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:22:40.670Z",
+    "updated_at": "2026-12-04T00:22:40.670Z",
+    "id": "ios-1672630088",
+    "title": "Ninja Subway Rush",
+    "developer": "一力 郭",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/81/a4/01/81a401a4-1a43-e71d-2166-0e40dfd32dec/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/52/d0/76/52d07644-ba49-a5d6-a160-366e7035027e/975fae47-4acd-42dd-9fa9-c60251d6b749_5511.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c1/34/a9/c134a974-e2f3-57b5-8fa4-b8084f947ed5/ddd030b1-612b-4db8-84a5-25506c8cd6f0_5513.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/ae/5c/37/ae5c37aa-4c5f-aa02-b782-02a61b5175c9/e4dc7e8a-c925-4044-9a97-9de0c4ba5943_0.png/392x696bb.png"
+    ],
+    "summary": "There are three roads in the game, run indefinitely, avoid obstacles, get more gold coins, exchange for more characters, be careful of ninjas on the road, and defeat them!\n\nCatatan Pembaruan Terbaru:\n- Optimized the game.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/ninja-subway-rush/id1672630088?uo=4",
+    "description": "There are three roads in the game, run indefinitely, avoid obstacles, get more gold coins, exchange for more characters, be careful of ninjas on the road, and defeat them!\n\nCatatan Pembaruan Terbaru:\n- Optimized the game.",
+    "version": "1.0.2",
+    "price": "Gratis",
+    "rating": "3.7/5 (11 ulasan)",
+    "release_notes": "- Optimized the game.",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:39.670Z",
+    "updated_at": "2026-12-04T00:22:39.670Z",
+    "id": "ios-616911680",
+    "title": "Harlem Shake Runner - Run on Subway City Trains",
+    "developer": "Makeover Mania Story Games",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple6/v4/c9/83/13/c983134c-d44e-0a6c-602a-d778538c79a2/mzl.wvzkqapl.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/fe/d8/d5/fed8d50a-b5b8-b775-7088-b27c05dc5864/mzl.shjvtuvq.png/320x180bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/da/a6/8a/daa68ab3-35fe-1248-a760-e93206559784/mzl.pygwebbz.png/320x180bb.png"
+    ],
+    "summary": "Check out this fun and entertaining Harlem Shake running game.\n\nTap to motorcycle helmet dancing guy to jump over obstacles. See how far you can make it in this musical journey. Fun for all ages. Be part of the Harlem Shake movement.\n\nTry it out today!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/harlem-shake-runner-run-on-subway-city-trains/id616911680?uo=4",
+    "description": "Check out this fun and entertaining Harlem Shake running game.\n\nTap to motorcycle helmet dancing guy to jump over obstacles. See how far you can make it in this musical journey. Fun for all ages. Be part of the Harlem Shake movement.\n\nTry it out today!",
+    "version": "2.1",
+    "price": "Gratis",
+    "rating": "3.5/5 (10 ulasan)",
+    "release_notes": "updates for iOS 7",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:38.670Z",
+    "updated_at": "2026-12-04T00:22:38.670Z",
+    "id": "ios-646179377",
+    "title": "Subway Boy Racer vs Train",
+    "developer": "Makeover Mania Story Games",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/c6/dd/7f/c6dd7f58-0888-1bc9-1d35-ae466370a28b/AppIcon-2-1x_U007emarketing-85-220-3.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/4b/bd/4a/4bbd4af7-5f41-42b9-9ffb-f3917e664d37/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/78/64/39/78643984-efc2-d85d-3f25-f082a8d46314/pr_source.png/406x228bb.png"
+    ],
+    "summary": "Check out this fun adventure subway boy running and skating game!\n\nSlide, jump and duck under obstacles in this fun endless adventure. Collect coins to upgrade with power ups including a cool skateboard. Fun for all ages.\n\nTry it out today!\n\nCatatan Pembaruan Terbaru:\nOptimized to work in iOS 11",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-boy-racer-vs-train/id646179377?uo=4",
+    "description": "Check out this fun adventure subway boy running and skating game!\n\nSlide, jump and duck under obstacles in this fun endless adventure. Collect coins to upgrade with power ups including a cool skateboard. Fun for all ages.\n\nTry it out today!\n\nCatatan Pembaruan Terbaru:\nOptimized to work in iOS 11",
+    "version": "3.0",
+    "price": "Gratis",
+    "rating": "3.4/5 (16 ulasan)",
+    "release_notes": "Optimized to work in iOS 11",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:37.670Z",
+    "updated_at": "2026-12-04T00:22:37.670Z",
+    "id": "ios-6670494623",
+    "title": "Subway Horror: CHAPTER 1-3",
+    "developer": "Viacheslav Dudko",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/e8/e6/10e8e659-9b12-f932-dbe3-679838b0b2d3/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/73/b0/4973b0be-abf6-5c50-9e9c-7f8b9928bff0/fbd7e065-97a3-4262-b7af-4db67861e82b_2.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/9f/bd/469fbd7a-9ebe-bce5-377b-83cc40612385/69417b83-543e-455b-8a7f-3bbbf894e66b_10.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/50/36/7150360a-60da-7882-eed1-804d97e5568c/32ba85b4-69eb-429c-a012-0bb61fff8fbe_23.png/406x228bb.png"
+    ],
+    "summary": "In this game, you will have to solve puzzles, suffer, and fight with the enemy at the train station.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-horror-chapter-1-3/id6670494623?uo=4",
+    "description": "In this game, you will have to solve puzzles, suffer, and fight with the enemy at the train station.",
+    "version": "1.8",
+    "price": "Gratis",
+    "rating": "4.1/5 (129 ulasan)",
+    "release_notes": "- Bug fixes",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:36.670Z",
+    "updated_at": "2026-12-04T00:22:36.670Z",
+    "id": "ios-1419113819",
+    "title": "Keys For Subway Surfers",
+    "developer": "Serge MAKELE",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/aa/ca/a2/aacaa2b1-f956-a309-28d0-cd9963d77b0b/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.jpeg/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/7b/c6/cc/7bc6cc2a-2579-24b1-84c4-17c05d50a665/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/28/ff/c6/28ffc6ce-bea3-c833-858d-a298caf3dd20/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/c3/c4/1d/c3c41d0b-01d5-df0f-c7f5-b462be4d4531/pr_source.png/392x696bb.png"
+    ],
+    "summary": "Subway Surfers is an amazing game & very popular right now in all around the world. This app is a complete of Extra Tools and the best tricks for Subway Surfers. if you are true player then you will need a extra cheats for this game! \"Subway Surfers\" guide will show you how to get extra Keys & Coins to your accounts and Tickets too. Includes: -TOOLS + EXTRA + SOME FUN -The best Tricks for Subway Surfers (Tools) -Guide for Subway Surfers Gamers -Reminder Tool -ChatRoom.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/keys-for-subway-surfers/id1419113819?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:22:33.670Z",
+    "updated_at": "2026-12-04T00:22:33.670Z",
+    "id": "ios-1361945626",
+    "title": "Subway Girl Runner 3D",
+    "developer": "Mudassar Ahmed",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/97/8a/3a/978a3a36-b3be-af1a-8882-a47d2b334c96/AppIcon-1x_U007emarketing-85-220-5.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/2e/7d/f8/2e7df8fb-ca3e-dc43-0117-b793c8e6f1f3/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b5/3d/41/b53d416e-485b-63a0-d43b-38a29096726b/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/e4/65/4d/e4654dda-9f5f-9032-4526-2c10c14813d8/pr_source.jpg/392x696bb.jpg"
+    ],
+    "summary": "Subway Girl Runner is an endless amazing subway surf 2018 game which features beautiful crazy girl to run subway track and collect coins, avoid obstacles, jump high and escape subway moving carts and subway rolling drums. As you surf along the track, the speed of the Subway Girl increases and thus the fun also gets higher with the endless subway girl surf gameplay.\nHere is how to obtain points:\n1 – Catch Magnets – In order to automatically attract coins towards the running Girl on subway, swiftly swipe towards the magnets that appear on subway track.\n2 – Light – The lightening power on the subway track will impact on the subway girl runner and make it run ever faster. So collect light power to run the girl at lightning speed.\n3 – Diamonds – Diamonds give you a great privilege to collect coins in the sky with no obstacles. Collect diamonds and the girl will go high up in sky and there will be unlimited coins. \nSo, Catch Magnets to attract coins immediately, lightening to speed up girl, and diamonds and hearts to for bonus coins. \nInstall the game and start playing the endless Subway Girl Running game.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-girl-runner-3d/id1361945626?uo=4",
+    "description": "Subway Girl Runner is an endless amazing subway surf 2018 game which features beautiful crazy girl to run subway track and collect coins, avoid obstacles, jump high and escape subway moving carts and subway rolling drums. As you surf along the track, the speed of the Subway Girl increases and thus the fun also gets higher with the endless subway girl surf gameplay.\nHere is how to obtain points:\n1 – Catch Magnets – In order to automatically attract coins towards the running Girl on subway, swiftly swipe towards the magnets that appear on subway track.\n2 – Light – The lightening power on the subway track will impact on the subway girl runner and make it run ever faster. So collect light power to run the girl at lightning speed.\n3 – Diamonds – Diamonds give you a great privilege to collect coins in the sky with no obstacles. Collect diamonds and the girl will go high up in sky and there will be unlimited coins. \nSo, Catch Magnets to attract coins immediately, lightening to speed up girl, and diamonds and hearts to for bonus coins. \nInstall the game and start playing the endless Subway Girl Running game.",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "3.0/5 (1 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:31.670Z",
+    "updated_at": "2026-12-04T00:22:31.670Z",
+    "id": "ios-1477321256",
+    "title": "Subway Safar - Endless Surfer",
+    "developer": "Bhuvanyu Singh",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/d9/49/49/d9494982-75e0-9768-eefe-f51e5c00c184/AppIcon-0-1x_U007emarketing-0-85-220-0-9.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e1/2f/ba/e12fba8e-8ae3-e77a-180e-b50ae844c15b/pr_source.jpg/392x696bb.jpg"
+    ],
+    "summary": "Subway Safar - Turbo Endless Surfer game is all about you relieving the daily stress by choosing your Indian avatar and becoming the fastest subway runner to win your Day!\n\nSimply Slide your character left and right to avoid obstacles in the subway and surf your way through the bus and trains escaping the police man. You will feel the runners excitement, thrill of getting caught and experiencing super powers of high speed run, super jump boots, jetpack flight, magnet to collect coins for beating high score and ofcourse landing top on leaderboard beating your friends.\n\nDo you know why this is the best subway runner game ? We got you multiplayer mode ! Yes right now you can compete with your friends running and surfing in subway and know who is the fastest runner in this endless game.\nInvite your facebook friends for challenge, collect maximum coins, avoid maximum subway obstacles, run maximum distance and push your high score.\n\nSubway Safar - Turbo Endless Surfer Game Features :\n\n⁃ Endless City with bus and trains in subway\n⁃ Multiplayer surfers racing\n⁃ Easy and Smooth Controls\n⁃ 7 characters to select\n⁃ Collect Power ups like : Super jump, Jetpack, Magnet, Coin Multiplier, Hover Bike\n⁃ Upgrade and Purchase your surf board\n⁃ Run as fast as you can\n\nSo get on your surf boards and hover bike to race in this city subway and surf on trains, dodging bus rush hits on roads and don't let the police man catch you, cause you can beat the high score and challenge others and have a great stress buster time. \n\nBegin now ! Get your first Daily Bonus and Limited time rewards by installing : Subway Safar - Turbo Endless Surfer Game today.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-safar-endless-surfer/id1477321256?uo=4",
+    "description": "Subway Safar - Turbo Endless Surfer game is all about you relieving the daily stress by choosing your Indian avatar and becoming the fastest subway runner to win your Day!\n\nSimply Slide your character left and right to avoid obstacles in the subway and surf your way through the bus and trains escaping the police man. You will feel the runners excitement, thrill of getting caught and experiencing super powers of high speed run, super jump boots, jetpack flight, magnet to collect coins for beating high score and ofcourse landing top on leaderboard beating your friends.\n\nDo you know why this is the best subway runner game ? We got you multiplayer mode ! Yes right now you can compete with your friends running and surfing in subway and know who is the fastest runner in this endless game.\nInvite your facebook friends for challenge, collect maximum coins, avoid maximum subway obstacles, run maximum distance and push your high score.\n\nSubway Safar - Turbo Endless Surfer Game Features :\n\n⁃ Endless City with bus and trains in subway\n⁃ Multiplayer surfers racing\n⁃ Easy and Smooth Controls\n⁃ 7 characters to select\n⁃ Collect Power ups like : Super jump, Jetpack, Magnet, Coin Multiplier, Hover Bike\n⁃ Upgrade and Purchase your surf board\n⁃ Run as fast as you can\n\nSo get on your surf boards and hover bike to race in this city subway and surf on trains, dodging bus rush hits on roads and don't let the police man catch you, cause you can beat the high score and challenge others and have a great stress buster time. \n\nBegin now ! Get your first Daily Bonus and Limited time rewards by installing : Subway Safar - Turbo Endless Surfer Game today.",
+    "version": "1.1",
+    "price": "Gratis",
+    "rating": "4.0/5 (6 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:28.670Z",
+    "updated_at": "2026-12-04T00:22:28.670Z",
+    "id": "ios-967903465",
+    "title": "Subway Boy Runner",
+    "developer": "Pisit Aussawasuriyawong",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple3/v4/06/9c/b8/069cb8cd-a1dc-5840-5ef1-17df52b8e9d2/pr_source.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple5/v4/19/db/f7/19dbf796-f0e6-45ac-1d5f-aea09856a334/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple3/v4/04/5b/4c/045b4c05-c07a-8090-9e77-5c98e0baff63/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple5/v4/c0/ca/25/c0ca2562-9a6b-ec32-28dd-0922893a4a32/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Enjoy the running game with new fantasy theme and environments.\n\nFEEL the real HD amazing gameplay. How far is your run, Let's see?\n\nDownload RUN RUN 3D and Play your new \"FREE\" game ! \n\nUnlock new challenges and unlock new surfers!\n\nLet's HAVE FUN",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-boy-runner/id967903465?uo=4",
+    "description": "Enjoy the running game with new fantasy theme and environments.\n\nFEEL the real HD amazing gameplay. How far is your run, Let's see?\n\nDownload RUN RUN 3D and Play your new \"FREE\" game ! \n\nUnlock new challenges and unlock new surfers!\n\nLet's HAVE FUN",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "1.0/5 (1 ulasan)",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:25.670Z",
+    "updated_at": "2026-12-04T00:22:25.670Z",
+    "id": "ios-1613470487",
+    "title": "Subway Indian Runner",
+    "developer": "GAMEYUG",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ed/44/1f/ed441fc4-faa6-41d9-49c7-9867dd26f992/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/f1/41/ee/f141ee53-fc91-3156-f375-a9df47847b2c/e796720c-c97e-45f1-b87c-543ed30087e4_1242x2208-screenshot__U002861_U0029.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/e2/6f/55/e26f55e1-f1ba-cc1e-c1de-6b809ea13c17/c8f77b13-5a4e-4509-b0e4-4d9bbff8ee95_1242x2208-screenshot__U002887_U0029.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/86/06/e4/8606e4d6-1216-3c67-bad9-3ec2e54e094d/d59db83e-48bd-4bf4-9a19-195e0b2bd542_1242x2208-screenshot__U002874_U0029.png/392x696bb.png"
+    ],
+    "summary": "Subway Indian Runner\n\nThe most adventurous game, endless run with the tour of India In this game you can explore all the iconic location.\nThe game has lots of attractive environments and obstacles to Run\nFight with Boss enemy and Win battle\n\nHow To Play :-\n\n* Dodge the oncoming Vehicle\n* Fight with Boss\n* Be safe from Bison\n* Run Fast and collect coins\n* Beware Of The Sudden Obstacles\n* Avoid All Obstacles\n* Enters in green magical gate to change the locations and fight with Boss\n* Fly on peacock\n* Fly on magical broom\n\nCharacter :- \n\n* Three Main Indian Characters \n\nFeatures :-\n* Endless Run\n* Extreme Graphics\n* Attractive Environment \n* Boss Fights\n* Lots of vehicles\n* Lots of Different Hurdles\n* Lion\n* Horse\n* Bike\n* Vespa\n* Peacock\n* Bison\n\nCatatan Pembaruan Terbaru:\nGameplay Improvements\nOptimise performance\nFix bug",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-indian-runner/id1613470487?uo=4",
+    "description": "Subway Indian Runner\n\nThe most adventurous game, endless run with the tour of India In this game you can explore all the iconic location.\nThe game has lots of attractive environments and obstacles to Run\nFight with Boss enemy and Win battle\n\nHow To Play :-\n\n* Dodge the oncoming Vehicle\n* Fight with Boss\n* Be safe from Bison\n* Run Fast and collect coins\n* Beware Of The Sudden Obstacles\n* Avoid All Obstacles\n* Enters in green magical gate to change the locations and fight with Boss\n* Fly on peacock\n* Fly on magical broom\n\nCharacter :- \n\n* Three Main Indian Characters \n\nFeatures :-\n* Endless Run\n* Extreme Graphics\n* Attractive Environment \n* Boss Fights\n* Lots of vehicles\n* Lots of Different Hurdles\n* Lion\n* Horse\n* Bike\n* Vespa\n* Peacock\n* Bison\n\nCatatan Pembaruan Terbaru:\nGameplay Improvements\nOptimise performance\nFix bug",
+    "version": "2.5",
+    "price": "Gratis",
+    "rating": "4.6/5 (27 ulasan)",
+    "release_notes": "Gameplay Improvements\nOptimise performance\nFix bug",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:23.670Z",
+    "updated_at": "2026-12-04T00:22:23.670Z",
+    "id": "ios-1271322741",
+    "title": "Subway Shaman Jungle - Run Race",
+    "developer": "Trang Nguyen Thi",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/91/f7/1d/91f71d97-dd6c-0b5b-df86-9327fc500cad/mzl.rmvcpddz.jpg/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/c0/a5/fd/c0a5fd8a-0bd5-1b36-40d5-2919a3833f11/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/6c/c9/eb/6cc9eb69-8de1-967d-62b7-84e63d00a4ed/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/29/82/61/298261e3-6845-5254-5b55-51abcf0ed5a1/pr_source.jpg/392x696bb.jpg"
+    ],
+    "summary": "Subway Shaman runner is an endless princess running game, to be the best runner, save the beautiful princess. More characters, such as Dinosaur, Robot, choose your best liked runner, rush in the beautiful jungle subway scenes.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-shaman-jungle-run-race/id1271322741?uo=4",
+    "description": "Subway Shaman runner is an endless princess running game, to be the best runner, save the beautiful princess. More characters, such as Dinosaur, Robot, choose your best liked runner, rush in the beautiful jungle subway scenes.",
+    "version": "1.1",
+    "price": "Gratis",
+    "rating": "3.5/5 (8 ulasan)",
+    "release_notes": "- Fixed Bugs",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:22.670Z",
+    "updated_at": "2026-12-04T00:22:22.670Z",
+    "id": "ios-1533516733",
+    "title": "Princess Run 3D -Subway Runner",
+    "developer": "BigCode Games Pvt Ltd",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/6a/8a/02/6a8a02d5-b7e6-ffcd-e98f-31db4e5a6c42/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/28/8b/c2/288bc2b0-623c-9f67-ed92-f6d69c9355b4/d5425e44-c71d-4442-b5ca-efa8245e510e_1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/28/b8/eb/28b8eb1e-673e-3c9a-d30e-2cc240406168/3cdfa1d4-ec07-48e4-baf7-47e290bc80a7_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/1b/82/57/1b825762-9ae0-4436-f5b2-5dc05d2bb30e/d10aa027-1693-4fd2-b6bc-cc1a44d2e623_3.jpg/392x696bb.jpg"
+    ],
+    "summary": "Princess Runner is an addictive endless runner game or all ages! It’s a challenging subway run game!!\nRUN,JUMP&SLIDE to unlock new outfits in each level. This is the best Endless City Dash Runner game with exciting new upgrades.\n\nThe game is simple, learn new words,Run & dash to collect coins,finish all the game challenges to unlock new characters. Dodge the oncoming buses, trains from subways & avoid obstacles in this exciting princess running game. \n\nEnjoy collecting coins & run through the endless subway where you can surf & run. Don’t miss to collect exciting powerups which will help you reach the highest score in this exciting princess runner game.\n\nPlay the crazy endless subway runner game designed for all ages. Challenge your friends to beat the highest score.\n\nNavigate Controls: \n\nTap to Run&dash, slide left or right, jump in the sky to obtain more coins.\nDouble tap on the screen to activate skateboard.\nUse props & upgrade it to increase the duration\nScore double rewards to unlock new gifts\nUse exciting boosters to run faster\n\nPrincess Run 3D - Subway Runner Highlights:\n\nEnjoyable Endless Subway Runner Game\nCrazy endless City Dash Run for all ages\nSnow, subway, city and forest environments.\nCollect exciting powerups & win the highest score.\nPick up coins to unlock new princesses, hoverboards,magnets,jumpers & exciting new gifts\nAmazing challenging subway runner game ever\nChallenge your friends to win the highest score in running\nUpgrade all the props to get endless running power\nPrincess runner 3D Game is an endless runner game.\nCrazy Endless City Dash Runner Game\nSoar through the skies with the coin boost\nGet more diamond or coins for an unstoppable endless run.\n\nHow far can you run? Download this amazing Princess Subway Runner an endless city dash runner game!!\n\nPrivacy Policy :http://bigcodegames.com/privacypolicy.html\n\nTerms Of Use: https://bigcodegames.com/userlicenseagreement.html\n\nCatatan Pembaruan Terbaru:\n1.Improved game play.\n2.Bugs Fixed.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/princess-run-3d-subway-runner/id1533516733?uo=4",
+    "description": "Princess Runner is an addictive endless runner game or all ages! It’s a challenging subway run game!!\nRUN,JUMP&SLIDE to unlock new outfits in each level. This is the best Endless City Dash Runner game with exciting new upgrades.\n\nThe game is simple, learn new words,Run & dash to collect coins,finish all the game challenges to unlock new characters. Dodge the oncoming buses, trains from subways & avoid obstacles in this exciting princess running game. \n\nEnjoy collecting coins & run through the endless subway where you can surf & run. Don’t miss to collect exciting powerups which will help you reach the highest score in this exciting princess runner game.\n\nPlay the crazy endless subway runner game designed for all ages. Challenge your friends to beat the highest score.\n\nNavigate Controls: \n\nTap to Run&dash, slide left or right, jump in the sky to obtain more coins.\nDouble tap on the screen to activate skateboard.\nUse props & upgrade it to increase the duration\nScore double rewards to unlock new gifts\nUse exciting boosters to run faster\n\nPrincess Run 3D - Subway Runner Highlights:\n\nEnjoyable Endless Subway Runner Game\nCrazy endless City Dash Run for all ages\nSnow, subway, city and forest environments.\nCollect exciting powerups & win the highest score.\nPick up coins to unlock new princesses, hoverboards,magnets,jumpers & exciting new gifts\nAmazing challenging subway runner game ever\nChallenge your friends to win the highest score in running\nUpgrade all the props to get endless running power\nPrincess runner 3D Game is an endless runner game.\nCrazy Endless City Dash Runner Game\nSoar through the skies with the coin boost\nGet more diamond or coins for an unstoppable endless run.\n\nHow far can you run? Download this amazing Princess Subway Runner an endless city dash runner game!!\n\nPrivacy Policy :http://bigcodegames.com/privacypolicy.html\n\nTerms Of Use: https://bigcodegames.com/userlicenseagreement.html\n\nCatatan Pembaruan Terbaru:\n1.Improved game play.\n2.Bugs Fixed.",
+    "version": "1.4",
+    "price": "Gratis",
+    "rating": "5.0/5 (3 ulasan)",
+    "release_notes": "1.Improved game play.\n2.Bugs Fixed.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:20.670Z",
+    "updated_at": "2026-12-04T00:22:20.670Z",
+    "id": "ios-956151431",
+    "title": "Subway Runner",
+    "developer": "Nexogen Private Limited",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/36/78/47/367847b0-8b23-89a3-b567-cc05d26fab3d/mzl.hdgcycsv.jpg/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/e6/f3/92/e6f3920e-40a7-c8b8-9093-2030c31f71eb/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/69/f7/c0/69f7c02f-84ba-8509-5532-79f5230cd706/pr_source.png/406x228bb.png"
+    ],
+    "summary": "\"Subway Runner\" is a endless game play with beautiful graphics, multiple obstacles.\n\n*^*You need to swipe your fingers up or down to make the runner jump or slide down to cross all the hurdles .\nScore as more as possible by collecting the coins in the way to make your name visible in the world's top scorers.\n\n*^* Subway Runner tests the ability to react quickly. It is a game designed to encourage children to develop their independence skills.\nThe game play is designed for all ages that brings fun, excitement and ability to react quickly. You can play with your friends and family.\n\n*^*Features*^*\n- Beautiful graphics.\n- Multiple obstacles.\n- Captivating music.\n- Endless game play.\n- Smooth touch based controls.\n- Simple and fun game mechanism.\n- Share your scores with everyone.\n\nCatatan Pembaruan Terbaru:\n*-* fixed minor bugs\n*-* fixed stability issues\n*-* support for 64 bits",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-runner/id956151431?uo=4",
+    "description": "\"Subway Runner\" is a endless game play with beautiful graphics, multiple obstacles.\n\n*^*You need to swipe your fingers up or down to make the runner jump or slide down to cross all the hurdles .\nScore as more as possible by collecting the coins in the way to make your name visible in the world's top scorers.\n\n*^* Subway Runner tests the ability to react quickly. It is a game designed to encourage children to develop their independence skills.\nThe game play is designed for all ages that brings fun, excitement and ability to react quickly. You can play with your friends and family.\n\n*^*Features*^*\n- Beautiful graphics.\n- Multiple obstacles.\n- Captivating music.\n- Endless game play.\n- Smooth touch based controls.\n- Simple and fun game mechanism.\n- Share your scores with everyone.\n\nCatatan Pembaruan Terbaru:\n*-* fixed minor bugs\n*-* fixed stability issues\n*-* support for 64 bits",
+    "version": "1.1",
+    "price": "Gratis",
+    "rating": "1.0/5 (1 ulasan)",
+    "release_notes": "*-* fixed minor bugs\n*-* fixed stability issues\n*-* support for 64 bits",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:19.670Z",
+    "updated_at": "2026-12-04T00:22:19.670Z",
+    "id": "ios-1473039861",
+    "title": "Touch The Wall : Subway Runner",
+    "developer": "Ammani Ousama",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/a3/88/d2/a388d2b2-9bc5-6506-bdfe-2a89b76399d2/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/c0/4e/da/c04edaff-9ac1-a965-2856-063f3db3510f/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/b5/a0/88/b5a088bd-0171-33ad-cf25-4bd7dd245e41/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/b6/9e/ff/b69eff4f-ded8-a70b-c2d7-b9fe5c51955c/pr_source.png/392x696bb.png"
+    ],
+    "summary": "Touch The Wall : Catch The Runner Subway is a New Sneaky Game That You need To Run and never stop running to escape of the enemies Without Being Seen .\n\nThe awesome subway runner Red Light , a new free endless running games ?\n\nHelp the Player escape and enjoy the most addictive racing game for girls And Boys runner....Subway touch the wall in the end of the temple jungle Run is the best running game so far.\n\nThe danger new dash adventure for free game with fantastics princes, free adventure in an amazing endless run in a dangerous survival adventure. Become the fantastic Hero and run with your royal friends, they are waiting for you.\n\nDo not wait any longer and become those charming Heroes and start this new challenge in an incredible adventure full of dangers in a paradise full of life and color. Be the Hero you carry inside and show everyone and run to save her.\n\nSlide, dash, wheel, jump and more with your Hero in this adventure in a wild safari. Run as fast as you can in a danger Hero dash. Like temple, castle and subway run games, it is one of the fun Hero running games.\n\nSo! Get ready to rule the amazing Hero with endless run, rush and surf in amazing Hero running game.\n\nFeatures Hero run , the new Hero running game\n\n* Play with 5 beautiful Hero runner.\n* Never stop running to escape of wild safari\n* The best action runner, run girl run to simulate survival running\n* Complete in each game different challenges.\n* Collect coins & gems\n* Challenging levels to run\n* Shop with more and more beautiful Heroes.\n* Regular updates for your Hero with gifts for you.\n* All totally free without in-app purchases.\n* A game for girls and boys of all ages very fun for everyone.\n* Free updates with more fun Heroes and soon charming princes.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/touch-the-wall-subway-runner/id1473039861?uo=4",
+    "description": "Touch The Wall : Catch The Runner Subway is a New Sneaky Game That You need To Run and never stop running to escape of the enemies Without Being Seen .\n\nThe awesome subway runner Red Light , a new free endless running games ?\n\nHelp the Player escape and enjoy the most addictive racing game for girls And Boys runner....Subway touch the wall in the end of the temple jungle Run is the best running game so far.\n\nThe danger new dash adventure for free game with fantastics princes, free adventure in an amazing endless run in a dangerous survival adventure. Become the fantastic Hero and run with your royal friends, they are waiting for you.\n\nDo not wait any longer and become those charming Heroes and start this new challenge in an incredible adventure full of dangers in a paradise full of life and color. Be the Hero you carry inside and show everyone and run to save her.\n\nSlide, dash, wheel, jump and more with your Hero in this adventure in a wild safari. Run as fast as you can in a danger Hero dash. Like temple, castle and subway run games, it is one of the fun Hero running games.\n\nSo! Get ready to rule the amazing Hero with endless run, rush and surf in amazing Hero running game.\n\nFeatures Hero run , the new Hero running game\n\n* Play with 5 beautiful Hero runner.\n* Never stop running to escape of wild safari\n* The best action runner, run girl run to simulate survival running\n* Complete in each game different challenges.\n* Collect coins & gems\n* Challenging levels to run\n* Shop with more and more beautiful Heroes.\n* Regular updates for your Hero with gifts for you.\n* All totally free without in-app purchases.\n* A game for girls and boys of all ages very fun for everyone.\n* Free updates with more fun Heroes and soon charming princes.",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "3.0/5 (1 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:18.670Z",
+    "updated_at": "2026-12-04T00:22:18.670Z",
+    "id": "ios-1594292072",
+    "title": "Superhero Subway Runner",
+    "developer": "Duc Duong",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/03/7f/d2/037fd2ac-84d8-d5c4-6372-743fcf24390e/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/68/4a/15/684a1500-291a-f157-a3bf-ba95eac80e78/cd07c90b-8037-4fa1-b910-6df066616754_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/d3/4f/13/d34f13ea-26c5-c75a-45e5-88171f0895ef/5ce1c07a-caf6-4a11-9a6b-bf498092bc0d_6.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/5f/40/de/5f40de07-2c51-72dc-9327-d4ec74f8a034/95ff232b-46d8-4790-a8d2-fee3c32c6692_3.png/392x696bb.png"
+    ],
+    "summary": "Superhero Subway runner is bus run and Egypt rush with addictive endless running game!\nRush as fast as you can, dodge the oncoming trains and buses. Intuitive controls to run left or right, jump in the sky to obtain more coins, excited slide to safety!\nHow:\n- Run through a wild and crazy new world\n- Dodge the oncoming trains, buses and more obstacles\n- Score multiple is related with the level\n- Gain experience by complete missions or boxes\n- Learn to use prop, upgrade it to increase power-up duration",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/superhero-subway-runner/id1594292072?uo=4",
+    "description": "Superhero Subway runner is bus run and Egypt rush with addictive endless running game!\nRush as fast as you can, dodge the oncoming trains and buses. Intuitive controls to run left or right, jump in the sky to obtain more coins, excited slide to safety!\nHow:\n- Run through a wild and crazy new world\n- Dodge the oncoming trains, buses and more obstacles\n- Score multiple is related with the level\n- Gain experience by complete missions or boxes\n- Learn to use prop, upgrade it to increase power-up duration",
+    "version": "1.0.1",
+    "price": "Gratis",
+    "rating": "1.0/5 (2 ulasan)",
+    "release_notes": "- Fix bug",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:16.670Z",
+    "updated_at": "2026-12-04T00:22:16.670Z",
+    "id": "ios-1501951590",
+    "title": "Subway Cute Runner",
+    "developer": "Haluk KIYAGAN",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/3c/8c/413c8cbe-08c3-1f0e-4b2b-7e82e2114743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/ac/a5/98aca52a-4d59-f697-5246-077e09f2ee4b/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/e5/68/66e568a6-fc8f-e62c-5960-a385f18e45cb/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/8e/57/098e5743-61e8-aa94-d2f5-d997d8cdd1ba/pr_source.jpg/392x696bb.jpg"
+    ],
+    "summary": "Swipe to turn, jump and slide to avoid hitting obstacles, barrier and subway trains. \n\nHave exciting run surfers on this game, collect coins and buy power up. Unlock new characters, and see how far you can run! Underground city adventure travel along the subway tracks start now,surf with your friends. Run like hell and challenge your limit. \n\nDownload it now and start your surfers, join the most thrilling dash.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/subway-cute-runner/id1501951590?uo=4",
+    "description": "Swipe to turn, jump and slide to avoid hitting obstacles, barrier and subway trains. \n\nHave exciting run surfers on this game, collect coins and buy power up. Unlock new characters, and see how far you can run! Underground city adventure travel along the subway tracks start now,surf with your friends. Run like hell and challenge your limit. \n\nDownload it now and start your surfers, join the most thrilling dash.",
+    "version": "1.59",
+    "price": "Gratis",
+    "rating": "3.7/5 (296 ulasan)",
+    "release_notes": "-Fixed minor bugs",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:13.670Z",
+    "updated_at": "2026-12-04T00:22:13.670Z",
+    "id": "ios-6803133429",
+    "title": "Backflip Obby Master Parkour",
+    "developer": "Hung Nguyen Hoang",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/5d/f1/d55df1f5-f6ed-dcc1-9741-e09708b984f9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/88/86/d888867f-4b0d-f1d3-a3c9-3ccb32185211/44.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/30/5f/f9305ffb-45b9-9697-2521-99786176f636/55.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/33/9f/ed339fac-5c0c-8464-3b7d-1ed3d8ac8d4d/22.png/320x480bb.jpg"
+    ],
+    "summary": "BACKFLIP OBBY: MASTER PARKOUR\n\nReady to become a true parkour master? Run, jump, and backflip through a wild series of obstacles in Backflip Obby: Master Parkour – the addictive 3D running game you won't be able to put down!\n\nADDICTIVE GAMEPLAY\nSimple controls, hard to master! Run forward, time your backflips to dodge obstacles, collect EXP, and keep smashing your own records.\n\nENDLESS UPGRADES\nEvery obstacle you clear earns EXP to level up, boosting your air jumps and running speed. The more you play, the stronger you get!\n\nEXCITING CUP SYSTEM\nCollect Cups on every run and take the risk to double your rewards at checkpoints. Spend Cups to unlock:\n\nFaster EXP Rate\nStunning Trails\nUnique Auras\nA variety of character Skins\n\nREBIRTH SYSTEM\nHit your limit? Rebirth to reset and gain a permanent EXP multiplier – the more you rebirth, the stronger and further you go!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/backflip-obby-master-parkour/id6803133429?uo=4",
+    "description": "BACKFLIP OBBY: MASTER PARKOUR\n\nReady to become a true parkour master? Run, jump, and backflip through a wild series of obstacles in Backflip Obby: Master Parkour – the addictive 3D running game you won't be able to put down!\n\nADDICTIVE GAMEPLAY\nSimple controls, hard to master! Run forward, time your backflips to dodge obstacles, collect EXP, and keep smashing your own records.\n\nENDLESS UPGRADES\nEvery obstacle you clear earns EXP to level up, boosting your air jumps and running speed. The more you play, the stronger you get!\n\nEXCITING CUP SYSTEM\nCollect Cups on every run and take the risk to double your rewards at checkpoints. Spend Cups to unlock:\n\nFaster EXP Rate\nStunning Trails\nUnique Auras\nA variety of character Skins\n\nREBIRTH SYSTEM\nHit your limit? Rebirth to reset and gain a permanent EXP multiplier – the more you rebirth, the stronger and further you go!",
+    "version": "1.3",
+    "price": "Gratis",
+    "rating": "3.7/5 (3 ulasan)",
+    "release_notes": "Bugs fixes",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:12.670Z",
+    "updated_at": "2026-12-04T00:22:12.670Z",
+    "id": "ios-1550523669",
+    "title": "Skate Run!",
+    "developer": "Mohammad Eid",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/02/63/30/02633054-c934-d187-3667-1fb93d49b17c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/12/2d/ac/122daca8-14fe-4168-2c9b-5bc0244d14cb/bff158ee-304e-4cfd-86cb-36210ee1d1ad_1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/78/91/3b/78913b15-3e4c-6bfb-24fb-e85b4fb2206a/2ab4dc36-015a-4a07-b3f5-dd21ec41167c_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/3d/78/0b/3d780bef-38dd-e01e-6f10-1038cdc45cba/1d5d5bbd-9cfa-4fe2-83d9-72f591f594f4_3.jpg/392x696bb.jpg"
+    ],
+    "summary": "Collect building blocks to build a ramp then skate up\n\nCatatan Pembaruan Terbaru:\ngameplay improvement.\nbugfix",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-run/id1550523669?uo=4",
+    "description": "Collect building blocks to build a ramp then skate up\n\nCatatan Pembaruan Terbaru:\ngameplay improvement.\nbugfix",
+    "version": "1.7.1",
+    "price": "Gratis",
+    "release_notes": "gameplay improvement.\nbugfix",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:11.670Z",
+    "updated_at": "2026-12-04T00:22:11.670Z",
+    "id": "ios-6504872944",
+    "title": "Skate Land",
+    "developer": "YALP GAMES LLC",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/e0/e3/05e0e3c9-5d28-c95a-687f-03ce1c7d7888/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/80/b0/4280b07b-a829-f6e8-71d5-ce4ec6ca1183/afb18955-af23-49be-b99f-7178741d338d_screen_1242x2208_2024-07-03_11-38-27.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/d1/1d/dbd11db3-cf18-d7ca-8685-09fbf78dd883/072bdbed-a389-4a1a-8a01-6b88f0fdd355_screen_1242x2208_2024-07-03_11-34-16.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/43/ec/cf43ec9c-9735-494f-9881-b5c8237d4395/9ee004ce-bdaf-4264-bbb4-730496f8a128_screen_1242x2208_2024-07-03_11-34-57.png/392x696bb.png"
+    ],
+    "summary": "Welcome to \"Skate Land\"!\n\nIn this addictive idle arcade game, you take on the role of the park administrator of a bustling skate park. Your mission? To ensure every visitor has the ultimate skating experience while keeping the park clean and profitable!\n\nStart small by serving visitors with only one ramp. As you earn coins, expand your park by purchasing thrilling skate ramps that attract more skaters. Upgrade your ramps to increase revenue per customer.\n\nBut it's not just about fun and games — keep an eye on the cleanliness of the park! Lean garbage, empty trash bins, and maintain a pristine environment to prevent visitors from leaving in disgust.\n\nChallenge yourself to become the ultimate skate park tycoon by managing resources wisely, optimizing visitor flow, and continuously upgrading your facilities. Can you build the most popular skate park in town and become a legendary administrator in the skating community?\n\nGet ready to roll, because in \" Skate Land\" the skaters are waiting, and it's time to show them what a well-managed skate park is all about!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-land/id6504872944?uo=4",
+    "description": "Welcome to \"Skate Land\"!\n\nIn this addictive idle arcade game, you take on the role of the park administrator of a bustling skate park. Your mission? To ensure every visitor has the ultimate skating experience while keeping the park clean and profitable!\n\nStart small by serving visitors with only one ramp. As you earn coins, expand your park by purchasing thrilling skate ramps that attract more skaters. Upgrade your ramps to increase revenue per customer.\n\nBut it's not just about fun and games — keep an eye on the cleanliness of the park! Lean garbage, empty trash bins, and maintain a pristine environment to prevent visitors from leaving in disgust.\n\nChallenge yourself to become the ultimate skate park tycoon by managing resources wisely, optimizing visitor flow, and continuously upgrading your facilities. Can you build the most popular skate park in town and become a legendary administrator in the skating community?\n\nGet ready to roll, because in \" Skate Land\" the skaters are waiting, and it's time to show them what a well-managed skate park is all about!",
+    "version": "1.1.0",
+    "price": "Gratis",
+    "rating": "4.6/5 (5 ulasan)",
+    "release_notes": "Bug fixes!",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:08.670Z",
+    "updated_at": "2026-12-04T00:22:08.670Z",
+    "id": "ios-1469972312",
+    "title": "Skate! - Skateboarding Game",
+    "developer": "Studio Billion Oyun Teknolojileri Anonim Sirketi",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b2/dd/a8/b2dda8fa-f2b5-3854-5482-7a1a34a174cc/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ed/66/9a/ed669ad3-0e85-33f7-0786-75c27bc882c4/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/57/db/49/57db4993-2890-0eab-b8d1-d9f3e6f4d1de/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/f4/82/7d/f4827d21-9859-18ae-9dfc-8d03bb7e8c61/pr_source.jpg/392x696bb.jpg"
+    ],
+    "summary": "EASY AND RISKY\nThere's no limits on what you can do with one finger. Adjust your jump speed and do the most professional skate stunts mid-air, reach the finish line and win!\n\nBECOME A PROFESSIONAL SKATER\nDo 360 Spin, Reverse 360 Spin, Airwalk and more stunts and win coins. Buy new skaters and halfpipes from the market.\n\nCOMPLETE THE COLLECTION\nBuy every skater and halfpipe and show your collection to everyone.\n\nRACE TO THE TOP\nYou need to expose your your talents to reach to the top of the leaderboard. Show your greatest stunts and become the leader.\n\nDownload now and enjoy!\n\nCatatan Pembaruan Terbaru:\n● Skate is now a fully offline game!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-skateboarding-game/id1469972312?uo=4",
+    "description": "EASY AND RISKY\nThere's no limits on what you can do with one finger. Adjust your jump speed and do the most professional skate stunts mid-air, reach the finish line and win!\n\nBECOME A PROFESSIONAL SKATER\nDo 360 Spin, Reverse 360 Spin, Airwalk and more stunts and win coins. Buy new skaters and halfpipes from the market.\n\nCOMPLETE THE COLLECTION\nBuy every skater and halfpipe and show your collection to everyone.\n\nRACE TO THE TOP\nYou need to expose your your talents to reach to the top of the leaderboard. Show your greatest stunts and become the leader.\n\nDownload now and enjoy!\n\nCatatan Pembaruan Terbaru:\n● Skate is now a fully offline game!",
+    "version": "3.1.5",
+    "price": "Gratis",
+    "rating": "5.0/5 (3 ulasan)",
+    "release_notes": "● Skate is now a fully offline game!"
+  },
+  {
+    "added_at": "2026-12-04T00:22:07.670Z",
+    "updated_at": "2026-12-04T00:22:07.670Z",
+    "id": "ios-6764726492",
+    "title": "Groove - Skate Tracker & Map",
+    "developer": "AI Could Never, Inc.",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/2b/5c/a82b5c10-2e13-9b16-847e-fde22d19538b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/32/21/f3322141-d762-bacc-f793-2ebc26099624/01-map.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/5f/a0/325fa0f1-8cd6-8047-8cfc-226e1090e85e/02-record.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/5d/29/c15d293e-6b4f-c6c8-93d4-8fef3f41552c/03-history.png/320x480bb.jpg"
+    ],
+    "summary": "Track your skate. Find smoother streets. Groove brings GPS skate tracking and a community pavement map together for rollerblading and roller skating. Record your skate, keep your stats, and help build the map for the next skater. RECORD YOUR SKATE Track your route with GPS and see your speed, distance, and time while you skate. FIND SMOOTHER STREETS Explore pavement colors on the Community Map before you roll. Pavement information comes from recorded skates, so a street on the base map may not have contributed pavement data yet. YOUR SKATE HELPS BUILD THE MAP GPS records your route. Separately, Groove uses your phone's movement to estimate pavement smoothness. Useful observations contribute to one shared map for the skating community. KEEP EVERY SKATE Look back at where you went and how you rolled. Revisit your sessions in History, with route maps, speed and smoothness charts, and elevation gain when available. SHARE THE SKATE Send a ride card with your route and stats, or create stickers in Sticker Studio. During a Public skate, share a location link so friends can open Groove and find you. Your public profile can show the current ride's speed, time, and distance. Location sharing ends when you stop recording or switch to Anonymous Mode. SEE WHERE YOU STACK UP Compare distance and miles mapped for this week, past weeks, or all time. Find your place on the leaderboards and open skater profiles. Life Outside Together.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/groove-skate-tracker-map/id6764726492?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:22:06.670Z",
+    "updated_at": "2026-12-04T00:22:06.670Z",
+    "id": "ios-1085729070",
+    "title": "Skate World 3D - HD Free Skateboard Simulator Game",
+    "developer": "Henry Sorren",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple18/v4/07/a4/04/07a4041c-b32b-12b7-bb3a-cdb3364c6e25/mzl.likfrwzb.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/91/0a/09/910a096b-597b-3282-71f6-ca659c99053d/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple49/v4/26/bb/4e/26bb4ee4-05c4-cb4c-c261-c47d0685286f/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple49/v4/d3/9f/ba/d39fba66-e072-7a1b-3c43-6841ef65233e/pr_source.png/392x696bb.png"
+    ],
+    "summary": "Welcome to Skate World. Packed full with skate parks, minigames, custom boards and more! 1-2 players!\n\nUse gestures to preform tricks and push the board forward with natural ease. You can also record video replays and send them to your friends! This app has everything you need to become a legendary skater.\n\nThis is most adrenaline inducing skateboarding game ever. If you want to skate in the most hardcore and fun way, this is the game for you! This simulator lets you build your own custom board and skate around different parks and shred objects. \n\nNow play against your friend in our new Skate Bowling minigame!\n\nChoose between 40 different boards and 9 different truck varieties to show your true skater personality! \n\nLoved by skaters all over the world.\n\nSome of the Skate Parks:\nColorado Darkwood\nDesert Junkyard\nIce Mountain\n\nFeatures:\n- Realistic touch based physics.\n- Flick the board to make it react exactly how you would expect.\n- Drag your finger on the ground to push.\n-Slow motion effects!\n- An expansive park which allows for hundreds of different possible tricks.\n- HD graphics.\n- Grinding Effects\n- Collect cash by skating!!\n-Mini Games!\n- Replay sharing\n- Global leaderboards\n\nTrick Possibilities:\nOllie, 180, Barrel Roll, Chopping, 360, Darkslide, Drift, Manual, Kickflip, Mega Ollie, Nux, Rocket Man, Slow Motion, Staple, Twisty, Underbelly, + many more!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-world-3d-hd-free-skateboard-simulator-game/id1085729070?uo=4",
+    "description": "Welcome to Skate World. Packed full with skate parks, minigames, custom boards and more! 1-2 players!\n\nUse gestures to preform tricks and push the board forward with natural ease. You can also record video replays and send them to your friends! This app has everything you need to become a legendary skater.\n\nThis is most adrenaline inducing skateboarding game ever. If you want to skate in the most hardcore and fun way, this is the game for you! This simulator lets you build your own custom board and skate around different parks and shred objects. \n\nNow play against your friend in our new Skate Bowling minigame!\n\nChoose between 40 different boards and 9 different truck varieties to show your true skater personality! \n\nLoved by skaters all over the world.\n\nSome of the Skate Parks:\nColorado Darkwood\nDesert Junkyard\nIce Mountain\n\nFeatures:\n- Realistic touch based physics.\n- Flick the board to make it react exactly how you would expect.\n- Drag your finger on the ground to push.\n-Slow motion effects!\n- An expansive park which allows for hundreds of different possible tricks.\n- HD graphics.\n- Grinding Effects\n- Collect cash by skating!!\n-Mini Games!\n- Replay sharing\n- Global leaderboards\n\nTrick Possibilities:\nOllie, 180, Barrel Roll, Chopping, 360, Darkslide, Drift, Manual, Kickflip, Mega Ollie, Nux, Rocket Man, Slow Motion, Staple, Twisty, Underbelly, + many more!",
+    "version": "5.0",
+    "price": "Gratis",
+    "rating": "2.6/5 (46 ulasan)",
+    "release_notes": "-Fixes minor bugs",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:22:04.670Z",
+    "updated_at": "2026-12-04T00:22:04.670Z",
+    "id": "ios-840672884",
+    "title": "3D Parkour Freestyle Action Racing - Top Cool Rockstar Game For Awesome Boys Free",
+    "developer": "uTappz Mobile Development LLC",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple6/v4/8b/c6/1b/8bc61bc8-f6ff-271b-a372-53d588322315/mzl.iqkwtcqj.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple4/v4/6d/06/b9/6d06b9bf-5b20-ecf2-be1f-54964b643b7a/mzl.lsdxuhal.png/640x1136bb.png"
+    ],
+    "summary": "+++ HOW QUICK ARE YOU??!! +++ \n\nTest you quick reflexes are in this awesome infinite running game!! \n\nHOW LONG CAN YOU LAST? \n\n- Endless fun!! \n- Compete against your friends!! \n- Fun city theme!! \n- Unlock sweet characters!! \n\nDownload Now!!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/3d-parkour-freestyle-action-racing-top-cool-rockstar/id840672884?uo=4",
+    "description": "+++ HOW QUICK ARE YOU??!! +++ \n\nTest you quick reflexes are in this awesome infinite running game!! \n\nHOW LONG CAN YOU LAST? \n\n- Endless fun!! \n- Compete against your friends!! \n- Fun city theme!! \n- Unlock sweet characters!! \n\nDownload Now!!",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "4.3/5 (713 ulasan)",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:02.670Z",
+    "updated_at": "2026-12-04T00:22:02.670Z",
+    "id": "ios-1510062517",
+    "title": "Pixel Skate Pro",
+    "developer": "Ali Zaidi",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/d1/32/bd/d132bd3c-9e00-6192-ee69-55e47bdf3dd8/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/61/c6/3d/61c63de6-3d64-4e72-574c-999a43f0dab4/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/90/c7/73/90c773c4-0f20-9c64-4942-515782dd9d7e/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/2e/99/d1/2e99d116-4a46-657c-0301-a66668a1edec/pr_source.png/406x228bb.png"
+    ],
+    "summary": "Tap to jump over obstacles. Time your double jumps to gain more air. Grind on obstacles to gain more points.\n\nCatatan Pembaruan Terbaru:\nNew Achievements to unlock.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/pixel-skate-pro/id1510062517?uo=4",
+    "description": "Tap to jump over obstacles. Time your double jumps to gain more air. Grind on obstacles to gain more points.\n\nCatatan Pembaruan Terbaru:\nNew Achievements to unlock.",
+    "version": "1.1.9",
+    "price": "Gratis",
+    "rating": "4.9/5 (29 ulasan)",
+    "release_notes": "New Achievements to unlock.",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:22:00.670Z",
+    "updated_at": "2026-12-04T00:22:00.670Z",
+    "id": "ios-1473705279",
+    "title": "Parkour Craft:Online PvP Games",
+    "developer": "DEVBES OU",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/a4/d4/7ca4d438-e061-2eb3-ff38-6cedab356475/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ab/1f/a9/ab1fa9be-583c-b6cb-e2a8-d24669160101/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/9c/46/62/9c4662ed-75ab-859e-d394-69a58e0ada13/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/14/76/74/1476749b-aa68-a3c8-f3b9-e73981548d93/pr_source.png/406x228bb.png"
+    ],
+    "summary": "Play online parkour block maps with your friends. Craft your own games with map editor and enjoy multiplayer pvp with other players.\n\nYou can climb towers, mountains or use your speed to race with your friends in 3d parkour maps. \n\nUse creative mode to make your own maps and games and discover new places. \n\nJump, climb, race with awesome FPS graphics.\n\nChallange your parkour skills with multiplayer pvp servers. Use build mode to make new levels to play with online players. \n\nFEATURES:\n\n- Play block parkour maps online with your friends\n- Speed Craft new maps with easy to use map editor\n- Enjoy deathrun parkours with traps\n- Escape parkours with labyrith style layout\n- Speedrun parkours with competitive daily scoreboards\n- Jump, fall, run craft with awesome pixel graphics\n- Best pvp games with Multiplayer PvP Servers\n- Advanced parkour simulator with easy FPS controls\n- User made minigames",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/parkour-craft-online-pvp-games/id1473705279?uo=4",
+    "description": "Play online parkour block maps with your friends. Craft your own games with map editor and enjoy multiplayer pvp with other players.\n\nYou can climb towers, mountains or use your speed to race with your friends in 3d parkour maps. \n\nUse creative mode to make your own maps and games and discover new places. \n\nJump, climb, race with awesome FPS graphics.\n\nChallange your parkour skills with multiplayer pvp servers. Use build mode to make new levels to play with online players. \n\nFEATURES:\n\n- Play block parkour maps online with your friends\n- Speed Craft new maps with easy to use map editor\n- Enjoy deathrun parkours with traps\n- Escape parkours with labyrith style layout\n- Speedrun parkours with competitive daily scoreboards\n- Jump, fall, run craft with awesome pixel graphics\n- Best pvp games with Multiplayer PvP Servers\n- Advanced parkour simulator with easy FPS controls\n- User made minigames",
+    "version": "1.111",
+    "price": "Gratis",
+    "rating": "4.6/5 (377 ulasan)",
+    "release_notes": "Portals improved",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:21:59.670Z",
+    "updated_at": "2026-12-04T00:21:59.670Z",
+    "id": "ios-1570572776",
+    "title": "My Skate Pro",
+    "developer": "Sojourn Wallace",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/f4/67/35f467cc-3fbf-c6ec-9008-da952d751aa4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/7b/bd/0a7bbdcb-fabf-b1b8-1138-52f556ca7864/e967fc02-ab32-4e95-8bf4-d1f8a358ea93_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/8d/e3/538de311-97f1-97dc-16be-6600e4e528b7/70fda990-512f-409b-b67b-a50e95318c99_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/6c/25/676c25ae-454b-ce69-8a00-b47307ff8821/e36a551f-3628-40b0-add1-888ec8a19bbf_3.png/392x696bb.png"
+    ],
+    "summary": "My Skate Pro – Learn, Connect & Level Up Your Skating Learn to skate anytime, anywhere with My Skate Pro — the all-in-one skating app for beginners and pros alike. Access On-Demand Lessons: Step-by-step tutorials taught by world-class skating instructors. Connect With Skaters Worldwide: Join a global community, share progress, and get inspired. Peer-to-Peer Coaching: Get tips directly from professional skaters and passionate peers. Fitness + Fun: Build strength, improve balance, and refine your technical skills while having fun. Whether you want to master your first roll, drop into a bowl, or take your tricks to the next level, My Skate Pro puts expert knowledge in your pocket. By downloading and using this app, you agree to Apple’s Standard Terms of Use .",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/my-skate-pro/id1570572776?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:21:58.670Z",
+    "updated_at": "2026-12-04T00:21:58.670Z",
+    "id": "ios-6455175396",
+    "title": "Skate Robot",
+    "developer": "Pablo Martinez Garcia Cors",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/16/f8/7e16f891-3ed3-e062-fb47-de648daec26d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/3e/72/5e3e72b5-04ae-2157-4ede-c0f8e170fc09/IMG_0842_2.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/bc/b9/53bcb9d9-1928-ba55-b229-a9b647acde98/IMG_0839_2.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/95/6e/70956eb7-22ba-6f81-3d07-c89494aab602/IMG_0841_2.PNG/320x480bb.jpg"
+    ],
+    "summary": "Play skate with bots. You go outside and practice playing skate by playing against bots of different skill levels.\n\nCatatan Pembaruan Terbaru:\nyou can now save the tricks that you want a learn later. we have a \"Tricks\" tab that has a library of tricks that a user can learn.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-robot/id6455175396?uo=4",
+    "description": "Play skate with bots. You go outside and practice playing skate by playing against bots of different skill levels.\n\nCatatan Pembaruan Terbaru:\nyou can now save the tricks that you want a learn later. we have a \"Tricks\" tab that has a library of tricks that a user can learn.",
+    "version": "2.1",
+    "price": "Gratis",
+    "rating": "4.7/5 (17 ulasan)",
+    "release_notes": "you can now save the tricks that you want a learn later. we have a \"Tricks\" tab that has a library of tricks that a user can learn.",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:21:57.670Z",
+    "updated_at": "2026-12-04T00:21:57.670Z",
+    "id": "ios-617932608",
+    "title": "Spotsesh",
+    "developer": "Spotsesh Inc.",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/a0/32/d2a032d5-4a6f-55a7-bee4-154491996250/AppIcon-0-0-1x_U007emarketing-0-4-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/81/db/fc/81dbfc18-0c09-b450-68a1-2f0c4f369bbb/mzl.flvkxjqz.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/0b/ed/4c/0bed4c7c-9dd5-0004-7557-43453a500962/mzl.lcscqyxq.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e0/21/71/e02171aa-8881-e1bf-7d63-49e9fbc62c9e/mzl.ufbrjcdy.png/392x696bb.png"
+    ],
+    "summary": "Spotsesh helps you find, create, and share spots, skateparks and videos with your friends, people around you and the whole world. Features • Spot Feed: See spots near you, all spots being posted, your friends spots, and more. • Privacy: Option to keep spots and your profile private. • Map: See where spots are located. • Create: Post and share spots or skateparks. • News: See when people like or comment on your spots, send your friend requests and more. • Find your friends, see what spots and skateparks they post and comment on them. • Push notifications let you know when you get a new friend request, spot like, or comment.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/spotsesh/id617932608?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:21:56.670Z",
+    "updated_at": "2026-12-04T00:21:56.670Z",
+    "id": "ios-1527398059",
+    "title": "Game of SKATE or ANYTHING",
+    "developer": "Paul Kolvenbach",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/1b/2a/f41b2ac9-1fc4-0bf9-9531-03bbdabaf97b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/65/cb/3865cbf9-e688-9018-e291-10adbffd36d3/GoA_2.5.004_EN-US_1242x2208_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/2d/54/ec2d54c4-61fa-310c-e89a-3f7080f8cfe8/GoA_2.5.004_EN-US_1242x2208_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/f4/45/78f44550-21bd-3350-29c0-6d4b31baa34b/GoA_2.5.004_EN-US_1242x2208_3.png/392x696bb.png"
+    ],
+    "summary": "Do you have a skateboard? Do you sometimes forget what letters you and your friends got in a Game of SKATE? Now you can play Game of S.K.A.T.E. in a large group without having to memorize all the letters. Simply use this app! Now with new Skate Roulette mode! Features: > Track all letters in your Game of S.K.A.T.E.! > Play with up to 9 players or practice on your own! > Get more than 440 random skate tricks! > Easy to use with sleek design! Skate Roulette: Do you need a challenge? Get randomized skate tricks! This way everybody has an equal chance of winning and you can learn new tricks. Combine multiple difficulty settings to get tricks according to your skill level. > Easy mode is for beginner skaters. In this difficulty you will find simple tricks varying from an Ollie to some easy beginner moves. > Medium mode has already some challenging flip and fakie tricks. > Hard mode is for experts that really have been passionate about skateboarding for a long time. In this difficulty you will find spin and flip combos in varying switch and nollie stances. Further use cases: Game of ANYTHING is not limited to skateboarding or sports games. It can be any type of game that uses turn-based rules! This app assists you in an easy way to keep track of all failed attempts for each player. Some of the games you can use this app for: - Game of SKATE (skateboard) - Game of SCOOT (scooter) - Game of FINGERBOARD (fingerboard) - Game of BIKE (BMX) - Game of HORSE (basketball) - Game of LONGBOARD (longboard) - Game of BOTTLEFLIP (trickshot) - Game of FLIP/TRAMP (trampoline flipping) - Game of BALL (football) - Who am I? (party game) - Rock Paper Scissors (party game) Have Fun! I'm actively working on this app, so feel free to reach out with any suggestions or if you have tricks you'd like to see added to Skate Roulette! Enjoy and play safe! info[at]epicsauerkraut.com Warning: THIS IS NOT A GAME - this app is designed for for skaters, athletes, bottleflippers... only. Epicsauerkraut Studio is not legally liable for any accidents that might occur while using this app. If you do not feel comfortable trying a Skate Roulette trick, PLEASE DO NOT TRY IT! By choosing to use this app you agree to these warnings. Terms of use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/game-of-skate-or-anything/id1527398059?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:21:55.670Z",
+    "updated_at": "2026-12-04T00:21:55.670Z",
+    "id": "ios-1144449409",
+    "title": "Skeleton Skate - Free Skateboard Game",
+    "developer": "Henry Sorren",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/63/26/e6/6326e6ea-f36f-855b-9b46-5f6ac0cd499e/pr_source.jpg/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple42/v4/78/e9/eb/78e9eb7b-b7c4-9303-231f-5c0f1da47d86/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/5d/fe/ef/5dfeefd4-5fb7-a97a-be77-706fa874fa7d/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/f1/75/cc/f175ccb7-7848-a79f-10da-3a5351d99d2e/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Welcome to Skeleton Skate!\n\nUse gestures to preform tricks and push the board forward with natural ease. You can also record video replays and send them to your friends! This app has everything you need to become a legendary skater.\n\nThis is most adrenaline inducing skateboarding game ever. If you want to skate in the most hardcore and fun way, this is the game for you! This simulator lets you build your own custom board and skate around different parks and shred objects. \n\nChoose between 15 different boards and truck varieties to show your true skater personality! \n\nLoved by skaters all over the world.\n\nFeatures:\n- Realistic touch based physics.\n- Flick the board to make it react exactly how you would expect.\n- Drag your finger on the ground to push.\n-Slow motion effects!\n- An expansive park which allows for hundreds of different possible tricks.\n- HD graphics.\n- Grinding Effects\n- Replay sharing\n- Global leaderboards\n\nTrick Possibilities:\nOllie, 180, Barrel Roll, Chopping, 360, Darkslide, Drift, Manual, Kickflip, Mega Ollie, Nux, Rocket Man, Slow Motion, Staple, Twisty, Underbelly, + many more!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skeleton-skate-free-skateboard-game/id1144449409?uo=4",
+    "description": "Welcome to Skeleton Skate!\n\nUse gestures to preform tricks and push the board forward with natural ease. You can also record video replays and send them to your friends! This app has everything you need to become a legendary skater.\n\nThis is most adrenaline inducing skateboarding game ever. If you want to skate in the most hardcore and fun way, this is the game for you! This simulator lets you build your own custom board and skate around different parks and shred objects. \n\nChoose between 15 different boards and truck varieties to show your true skater personality! \n\nLoved by skaters all over the world.\n\nFeatures:\n- Realistic touch based physics.\n- Flick the board to make it react exactly how you would expect.\n- Drag your finger on the ground to push.\n-Slow motion effects!\n- An expansive park which allows for hundreds of different possible tricks.\n- HD graphics.\n- Grinding Effects\n- Replay sharing\n- Global leaderboards\n\nTrick Possibilities:\nOllie, 180, Barrel Roll, Chopping, 360, Darkslide, Drift, Manual, Kickflip, Mega Ollie, Nux, Rocket Man, Slow Motion, Staple, Twisty, Underbelly, + many more!",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "4.1/5 (42 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:21:51.670Z",
+    "updated_at": "2026-12-04T00:21:51.670Z",
+    "id": "ios-6744957869",
+    "title": "Skate Shop: Roller Disco Dance",
+    "developer": "Supercent, Inc.",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/98/10/ea9810f2-fd33-e6b4-b4a0-1a56d6ea4944/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/db/d0/b0dbd02e-e6e9-979f-45aa-23562770c2d6/1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/b9/65/a8b9656d-1dd6-bab7-b7f5-5695c0d9169a/2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/d6/60/14d6608e-ae1f-ba7b-564e-0173740e01ef/3.png/320x480bb.jpg"
+    ],
+    "summary": "Rent Out Skates and Run a Snack Shop \nStart by renting out roller skates to eager customers. Use the money you earn to open a snack shop, offering delicious treats to keep your guests happy and spending more. \n\nUpgrade Your Arcade Zone and Attractions \nInvest your earnings in opening an arcade zone. Purchase various games, attractions, and dart machines. Upgrade them to create a more exciting and enjoyable space, ensuring your customers keep coming back for more fun. \n\nHire and Upgrade Staff \nYou can't do everything on your own. Hire a variety of staff to help run your rink. Upgrade your employees to provide more efficient and professional services to your guests. \n\nEndless Growth and Fun \nExpand and upgrade your rink to create the ultimate roller skating center. Become the top tycoon, attracting countless customers and making your rink the go-to spot for fun and entertainment. \n\nDownload Roller Disco now and enjoy the thrill of managing your very own roller skating rink! \n\nKey Features: \nEasy and intuitive controls for a fun hyper casual gaming experience \nEndless growth potential with various upgrades and expansions \nRealistic simulation with addictive arcade idle elements \nEngaging staff hiring and management system \nTake charge and build your dream roller skating rink with Skate Shop: Roller Disco Dance!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-shop-roller-disco-dance/id6744957869?uo=4",
+    "description": "Rent Out Skates and Run a Snack Shop \nStart by renting out roller skates to eager customers. Use the money you earn to open a snack shop, offering delicious treats to keep your guests happy and spending more. \n\nUpgrade Your Arcade Zone and Attractions \nInvest your earnings in opening an arcade zone. Purchase various games, attractions, and dart machines. Upgrade them to create a more exciting and enjoyable space, ensuring your customers keep coming back for more fun. \n\nHire and Upgrade Staff \nYou can't do everything on your own. Hire a variety of staff to help run your rink. Upgrade your employees to provide more efficient and professional services to your guests. \n\nEndless Growth and Fun \nExpand and upgrade your rink to create the ultimate roller skating center. Become the top tycoon, attracting countless customers and making your rink the go-to spot for fun and entertainment. \n\nDownload Roller Disco now and enjoy the thrill of managing your very own roller skating rink! \n\nKey Features: \nEasy and intuitive controls for a fun hyper casual gaming experience \nEndless growth potential with various upgrades and expansions \nRealistic simulation with addictive arcade idle elements \nEngaging staff hiring and management system \nTake charge and build your dream roller skating rink with Skate Shop: Roller Disco Dance!",
+    "version": "26.3.0",
+    "price": "Gratis",
+    "rating": "4.7/5 (472 ulasan)",
+    "release_notes": "-Minor bug fixes.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:21:49.670Z",
+    "updated_at": "2026-12-04T00:21:49.670Z",
+    "id": "ios-1084708289",
+    "title": "Skate Park",
+    "developer": "Texas PFCG Aplicativos Ltda",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/9c/b9/77/9cb9779c-6d0b-6ea4-b081-b3809d083551/pr_source.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/d7/53/9c/d7539cd0-60ca-f897-b1e6-81052c634fed/en-US_1_iOS-5.5-in_iphonePlus6_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/17/4f/cc/174fcc20-6091-a70b-d527-a897d21709c1/en-US_2_iOS-5.5-in_iphonePlus6_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/0d/9a/bb/0d9abbe6-9a73-2e5a-3c7c-3734d7b577e5/en-US_3_iOS-5.5-in_iphonePlus6_3.png/392x696bb.png"
+    ],
+    "summary": "Best Skate Simulator!\nEasy to learn!\nHundreds of tricks!\nBeautiful skate park!\nLot's of shapes!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-park/id1084708289?uo=4",
+    "description": "Best Skate Simulator!\nEasy to learn!\nHundreds of tricks!\nBeautiful skate park!\nLot's of shapes!",
+    "version": "1.0.0",
+    "price": "Gratis",
+    "rating": "2.3/5 (1,828 ulasan)",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:21:48.670Z",
+    "updated_at": "2026-12-04T00:21:48.670Z",
+    "id": "ios-1400305490",
+    "title": "Flippy Skate",
+    "developer": "Ketchapp",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/af/ee/52/afee52a5-e1f9-bb01-05d1-cb3d2a6171f5/AppIcon-0-1x_U007emarketing-0-85-220-9.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/66/4c/f6/664cf6f5-1233-7ce7-87a5-441e11776644/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/6c/a0/40/6ca04030-f144-e237-c66e-7dfacb453d0f/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/e7/ad/9f/e7ad9f24-4ea3-0162-55fd-b9db8f075936/pr_source.jpg/392x696bb.jpg"
+    ],
+    "summary": "Brand new super cool skate board game!\n\nTap and hold in order to perform flips. Try to reach the sky!\n\n◉ More than 20 skates available\n◉ Challenging gameplay\n◉ Dynamic progression",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/flippy-skate/id1400305490?uo=4",
+    "description": "Brand new super cool skate board game!\n\nTap and hold in order to perform flips. Try to reach the sky!\n\n◉ More than 20 skates available\n◉ Challenging gameplay\n◉ Dynamic progression",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "4.1/5 (161 ulasan)",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:21:46.670Z",
+    "updated_at": "2026-12-04T00:21:46.670Z",
+    "id": "ios-547714115",
+    "title": "Roller Skate Roy",
+    "developer": "andrew bell",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ea/d6/85/ead6856d-5a82-d1c8-2d3f-4ff7ce990bc8/AppIcon-1x_U007emarketing-85-220-6.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/c9/04/9a/c9049a2a-4ed4-ba4c-9720-12241abfeff2/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/be/1b/c7/be1bc731-99e7-89a9-0f1a-c9ce2433abc4/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/80/73/a4/8073a453-7c2e-59a0-37fd-f629741b2bfb/pr_source.png/406x228bb.png"
+    ],
+    "summary": "Roller skate Roy is a hilarious game where you play Roy, a super cool dude who loves to skate. Join Roy as he zips through 100 unique paths to reach his ultimate goal. Avoid potholes, dog messes, and many other obstacles. Pick up bonus items that help you survive the gauntlet of twists, turns, and booty kicking baddies.\n\n- 60 fps action\n- great voice quotes from Roy you will use in your real life\n- randomly generated levels for maximum challenge and replay value\n- simple and original controls\n- addictive gameplay and story that sucks you in and keeps you playing \n- groovy retro soundtrack\n- stellar graphics and sound effects\n- the best retro roller skating adventure app available ever\n- it's free, but worth at least 99 cents\n- a truly fun waste of time\n\nCatatan Pembaruan Terbaru:\nMinor Bug Fixes, Performance updates",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/roller-skate-roy/id547714115?uo=4",
+    "description": "Roller skate Roy is a hilarious game where you play Roy, a super cool dude who loves to skate. Join Roy as he zips through 100 unique paths to reach his ultimate goal. Avoid potholes, dog messes, and many other obstacles. Pick up bonus items that help you survive the gauntlet of twists, turns, and booty kicking baddies.\n\n- 60 fps action\n- great voice quotes from Roy you will use in your real life\n- randomly generated levels for maximum challenge and replay value\n- simple and original controls\n- addictive gameplay and story that sucks you in and keeps you playing \n- groovy retro soundtrack\n- stellar graphics and sound effects\n- the best retro roller skating adventure app available ever\n- it's free, but worth at least 99 cents\n- a truly fun waste of time\n\nCatatan Pembaruan Terbaru:\nMinor Bug Fixes, Performance updates",
+    "version": "1.4",
+    "price": "Gratis",
+    "rating": "3.5/5 (6 ulasan)",
+    "release_notes": "Minor Bug Fixes, Performance updates",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:21:45.670Z",
+    "updated_at": "2026-12-04T00:21:45.670Z",
+    "id": "ios-1598067572",
+    "title": "Skate Snowboarding - Ski Games",
+    "developer": "Survival Games Production",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/65/bf/3065bf81-9dd3-401a-6877-1a1843934404/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/e4/7b/ade47b27-206e-4bc5-eda8-be4ca2cb7ad3/1c1e2d12-721d-41e3-be87-0e6b0d082188_Ss_04.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/da/c8/e4dac8fe-190d-96c4-edf0-b71665d027cf/dd084a36-0907-483c-b161-e40adb0cf73d_Ss_03.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/7b/be/667bbe3f-1093-46b3-0517-eec8639a88b2/0486efd6-b56f-401a-81d8-5880a3f04ed9_Ss_01.jpg/406x228bb.jpg"
+    ],
+    "summary": "Start the snowboarding party in this freestyle form activity stunts game. This is a stunt mountain snowboarding game for iceboat skating party with free form crazy stunts sow game. Redesign your skate board to give your skater kid an additional edge over the other skateboard boys in this Snowboarding party game Mountain and ice skating. Winters brings skidding surfboards sports and for steep snowboarders we currently provide the snow board rounds.\nEnjoy an ultimate snowboard surfing with hillside ski adventure time. A unique tricks on the snowboard of your choice. Exhibit the show down of your sledding stunts on three lane snowy skiing tracks and achieve the highest score. Learn and master all skating stunts to reach the checkpoint and become the best snowboard ski champions.\n\nFeatures of freestyle Snowboarding tour mountain\n1) Numerous riders and snow boards and skating boards to ride\n2) Amazing controls cause you to feel like you are snowboarding\n3) Become the main professional skier in the solo career of snowboarding\n4) Visit various skiing slopes with different obstacles in iceboat\n5) Contend with time by doing crazy stunts in aggressive alpine skiing\n6) Improve your stuff and gather updated snow boards and characters\n7) Experience the adrenaline of rapid downhill skating\n\nCatatan Pembaruan Terbaru:\n***Add New Skates\n***Added New Levels\n***Added New characters \n***Added New Customization",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-snowboarding-ski-games/id1598067572?uo=4",
+    "description": "Start the snowboarding party in this freestyle form activity stunts game. This is a stunt mountain snowboarding game for iceboat skating party with free form crazy stunts sow game. Redesign your skate board to give your skater kid an additional edge over the other skateboard boys in this Snowboarding party game Mountain and ice skating. Winters brings skidding surfboards sports and for steep snowboarders we currently provide the snow board rounds.\nEnjoy an ultimate snowboard surfing with hillside ski adventure time. A unique tricks on the snowboard of your choice. Exhibit the show down of your sledding stunts on three lane snowy skiing tracks and achieve the highest score. Learn and master all skating stunts to reach the checkpoint and become the best snowboard ski champions.\n\nFeatures of freestyle Snowboarding tour mountain\n1) Numerous riders and snow boards and skating boards to ride\n2) Amazing controls cause you to feel like you are snowboarding\n3) Become the main professional skier in the solo career of snowboarding\n4) Visit various skiing slopes with different obstacles in iceboat\n5) Contend with time by doing crazy stunts in aggressive alpine skiing\n6) Improve your stuff and gather updated snow boards and characters\n7) Experience the adrenaline of rapid downhill skating\n\nCatatan Pembaruan Terbaru:\n***Add New Skates\n***Added New Levels\n***Added New characters \n***Added New Customization",
+    "version": "2.5",
+    "price": "Gratis",
+    "rating": "4.3/5 (894 ulasan)",
+    "release_notes": "***Add New Skates\n***Added New Levels\n***Added New characters \n***Added New Customization",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:21:42.670Z",
+    "updated_at": "2026-12-04T00:21:42.670Z",
+    "id": "ios-1478881964",
+    "title": "Skate Tricks: Learn & Ride",
+    "developer": "Maxime Tant",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/5e/0e/d55e0ebf-ab39-6a87-5fb3-d59af83b675d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/ee/93/51ee9319-cc85-d83f-e76f-9a2329e0f721/Apple_iPhone_16_Pro_Max_Screenshot_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/f3/a3/9af3a314-dc48-0d92-3f62-07cc1519032b/Apple_iPhone_16_Pro_Max_Screenshot_2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/f8/5d/5ef85d34-ba0b-ea4b-1315-66e1e83a367c/Apple_iPhone_16_Pro_Max_Screenshot_3.png/320x480bb.jpg"
+    ],
+    "summary": "Ready to land your first Kickflip or master advanced grinds? Skate Tricks is your ultimate pocket skate coach. Get step-by-step tutorials, discover a global skatepark map, and play interactive games to track your progression and ride like a pro. Why join the Skate Tricks community? • 176+ Step-by-Step Tricks: From basics to old-school, grab, grind, and ramp tricks. Learn with precise foot placement guides and slow-mo videos. • Global Spot & Park Finder: Discover the best skateparks, shops, and pumptracks near you. Use Apple Maps to navigate, save your favorite spots, and add new ones to the map. • Skate School & Daily Challenges: Build your streak! Master a new trick every 24 hours and see how you stack up against the global community. • Game of S.K.A.T.E.: Challenge your friends to head-to-head battles and prove who rules the park. • Skate Dice: Out of ideas? Roll the 3D Skate Dice to generate random trick combinations and push your limits solo or with the crew. • Adventure Mode & Progression: Track your journey, unlock achievements, and earn trophies as you level up your skills. For All Skaters: Whether you are stepping on a board for the first time and need to learn the basics, or you're an experienced rider looking to perfect your technique and battle friends, Skate Tricks has your back. Join the revolution. Download Skate Tricks: Learn & Ride today, hit the streets, and track your progress! Terms of Use: https://sites.google.com/view/termsconditionsskatetricks/accueil Privacy Policy: https://sites.google.com/view/privacy-policy-skatetricks/accueil",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-tricks-learn-ride/id1478881964?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:21:40.670Z",
+    "updated_at": "2026-12-04T00:21:40.670Z",
+    "id": "ios-826459257",
+    "title": "Jumpy Jack",
+    "developer": "Tiny Games",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/07/49/7e/07497ec9-f0c5-32c8-00a0-a5671e50bcf3/contsched.cwdukjsz.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/fa/36/7a/fa367a8e-f8f3-f2c7-b906-89cad8dab7cf/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/97/77/da/9777da60-b63e-18a0-3d85-57e96e955fb2/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/8b/8c/2b/8b8c2b5b-6d14-3f7d-ccc7-9f3decab4e71/pr_source.png/406x228bb.png"
+    ],
+    "summary": "Are you ready for the ultimate challenge?\nBE CAREFUL: ONLY FOR PRO GAMERS!\n\nJack is a skateboarding pro: help him show off his skills in this incredible adventure and crush your friends' high scores!\n\nCollect 10 incredible skins to make Jack look even cooler:\n- Thunderbolt T-Shirt (5 pts)\n- Red Karate Bandana (10 pts)\n- Heavy Metal T-Shirt (15 pts)\n- Black KungFu Bandana (20 pts)\n- Pro Skater Pants (25 pts)\n- King of Skate Black Shirt (30pts)\n- New Galaxy Skate (35pts)\n- Ninja Suit (40 pts)\n- RedDragon Bandana (45 pts)\n- Ninja Master Belt (50 pts)\n\nHave fun and don't forget to rate us!\n\nCatatan Pembaruan Terbaru:\nWe fixed some bugs in this version to make your game experience even smoother! \nHave fun and don’t forget to rate us after every update!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/jumpy-jack/id826459257?uo=4",
+    "description": "Are you ready for the ultimate challenge?\nBE CAREFUL: ONLY FOR PRO GAMERS!\n\nJack is a skateboarding pro: help him show off his skills in this incredible adventure and crush your friends' high scores!\n\nCollect 10 incredible skins to make Jack look even cooler:\n- Thunderbolt T-Shirt (5 pts)\n- Red Karate Bandana (10 pts)\n- Heavy Metal T-Shirt (15 pts)\n- Black KungFu Bandana (20 pts)\n- Pro Skater Pants (25 pts)\n- King of Skate Black Shirt (30pts)\n- New Galaxy Skate (35pts)\n- Ninja Suit (40 pts)\n- RedDragon Bandana (45 pts)\n- Ninja Master Belt (50 pts)\n\nHave fun and don't forget to rate us!\n\nCatatan Pembaruan Terbaru:\nWe fixed some bugs in this version to make your game experience even smoother! \nHave fun and don’t forget to rate us after every update!",
+    "version": "1.2",
+    "price": "Gratis",
+    "rating": "3.9/5 (1,074 ulasan)",
+    "release_notes": "We fixed some bugs in this version to make your game experience even smoother! \nHave fun and don’t forget to rate us after every update!"
+  },
+  {
+    "added_at": "2026-12-04T00:21:39.670Z",
+    "updated_at": "2026-12-04T00:21:39.670Z",
+    "id": "ios-1660934370",
+    "title": "Mini Skate: Skateboard Game",
+    "developer": "Onebutton Games",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/ac/67/90ac67c7-081a-cdbb-e37e-72e588cf212d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/44/05/67440554-a5fd-2ccb-5f49-afc2bd4e3903/iOS_2556x1179_03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/cf/74/d7cf7420-997c-973a-a0e3-73c8f83cbec3/iOS_2556x1179_04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/e4/f9/fee4f925-0720-e01a-c339-8863893adcfe/iOS_2556x1179_07.png/320x480bb.jpg"
+    ],
+    "summary": "Mini Skate is a fast-paced multiplayer arcade skating game where you battle real players in intense 1v1 matches. Compete online, land huge tricks, and outscore your opponents in quick action-packed battles designed for both casual and competitive players.\n\nUnlock new skaters, powerful boards, taunts, and emojis as you climb the Trophy Road and prove your skills against players from around the world. Whether you’re grinding for trophies or chasing the top spot on the Global Leaderboard, every match brings new rewards and bigger competition.\n\nREAL-TIME MULTIPLAYER BATTLES\nChallenge real opponents in exciting online 1v1 skate matches with smooth arcade gameplay and fast matchmaking.\n\nCOMPETE IN MULTIPLE GAME MODES\nCapture the Ramp — control the arena and hold the ramp longer than your opponent\nScore Battle — perform tricks, chain combos, and earn the highest score before time runs out\n\nUNLOCK & UPGRADE\nProgress through the Trophy Road to unlock:\n- Unique skaters\n- Better boards\n- Fun emojis\nBuild your style and stand out in every match.\n\nGLOBAL LEADERBOARDS\nWin matches, earn trophies, and climb the worldwide rankings to become the ultimate Mini Skate champion.\n\nFREE RIDE MODE\nPractice tricks, improve your movement, and master the maps in Free Ride mode before jumping into competitive battles.\n\nEASY TO PLAY, HARD TO MASTER\nSimple controls make Mini Skate easy to pick up, while advanced movement and trick combinations create endless skill-based gameplay.\n\nSkate fast. Battle hard. Become a legend.\n\nCatatan Pembaruan Terbaru:\nBug fixes and general improvements.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/mini-skate-skateboard-game/id1660934370?uo=4",
+    "description": "Mini Skate is a fast-paced multiplayer arcade skating game where you battle real players in intense 1v1 matches. Compete online, land huge tricks, and outscore your opponents in quick action-packed battles designed for both casual and competitive players.\n\nUnlock new skaters, powerful boards, taunts, and emojis as you climb the Trophy Road and prove your skills against players from around the world. Whether you’re grinding for trophies or chasing the top spot on the Global Leaderboard, every match brings new rewards and bigger competition.\n\nREAL-TIME MULTIPLAYER BATTLES\nChallenge real opponents in exciting online 1v1 skate matches with smooth arcade gameplay and fast matchmaking.\n\nCOMPETE IN MULTIPLE GAME MODES\nCapture the Ramp — control the arena and hold the ramp longer than your opponent\nScore Battle — perform tricks, chain combos, and earn the highest score before time runs out\n\nUNLOCK & UPGRADE\nProgress through the Trophy Road to unlock:\n- Unique skaters\n- Better boards\n- Fun emojis\nBuild your style and stand out in every match.\n\nGLOBAL LEADERBOARDS\nWin matches, earn trophies, and climb the worldwide rankings to become the ultimate Mini Skate champion.\n\nFREE RIDE MODE\nPractice tricks, improve your movement, and master the maps in Free Ride mode before jumping into competitive battles.\n\nEASY TO PLAY, HARD TO MASTER\nSimple controls make Mini Skate easy to pick up, while advanced movement and trick combinations create endless skill-based gameplay.\n\nSkate fast. Battle hard. Become a legend.\n\nCatatan Pembaruan Terbaru:\nBug fixes and general improvements.",
+    "version": "0.0.6",
+    "price": "Gratis",
+    "rating": "3.7/5 (7 ulasan)",
+    "release_notes": "Bug fixes and general improvements."
+  },
+  {
+    "added_at": "2026-12-04T00:21:38.670Z",
+    "updated_at": "2026-12-04T00:21:38.670Z",
+    "id": "ios-733348412",
+    "title": "Roller Skating 3D Free Skate Action Board Game",
+    "developer": "Sulaba Inc",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/2f/ee/98/2fee98a9-ca5e-ec41-7706-6a3f2633baf4/contsched.hipykzyt.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/e8/0e/11/e80e1143-baf9-618e-36c8-4a87dc984fea/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/5f/c2/e5/5fc2e5da-b118-9eee-bb41-40a25f7d6873/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/d5/1c/f7/d51cf762-939c-0e93-b676-d88811fa8b1c/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Roller Skating 3D Free is a perfect entertainer game for all ages to have an unlimited fun to do simple to complex tricks in all kinds of skating objects and terrains. Roam the mega city skyscraper streets with your roller skaters and exhibit skating skills in riverside skate park. Not satisfied, need more? Try fast pedaling in regular and beautiful pro skate park arena with water fountain and tunnel where number skating objects is inviting you perform do or die tricks & stunts. \n\nDon't miss the egg plant mount and wooden and concrete slabs blocks for funny tricks. \nYou can associate yourself with one of the four 3d animated skaters to collect various gifts like googles, cap, t-shirt, skateboards, shoes and coins within limited time window frame based on your level selection. \n\nAmazing four different theme park area with perfect mobile skater animations like pedaling, jump, ollie & flips etc. Three different teen boys and one girl to choose from, with an option of playing it with motion sensor or easy touch joystick or old style D-pad controls. You don't want to miss the opportunity of playing in high quality 3D skate park arena and mega city park models with 3D animated skaters. Collect as many gifts and brag to others about your achievements. Learn to control the skater with your touch, eye and motion controls to win as many gifts as you can. Roller Skaters no way less than skateboarding skills in terms of tricks of a skateboard. Twist and circle the rollers with one hand doing the spin options.\n\nFun starts here and never stops with superb background music blended with wheels, decks and landing gear makes it own grinding noise. \n\nStart practice session, switch gear to intermediate and become pro. \n\nTo treat yourself, early holiday gifts is on its way. So now, new and fresh cool Roller Skating 3D game in your pocket. Play it any time and any where. Enjoy. \n\nSo why wait ? Download it now..! It's free. \n\nKey Features: \n\n* Various theme park settings \n* Skater Choice Pick \n* Practice session, Intermediate and Pro \n* Collect gift items like Skateboards, Cap, Googles, T-Shirt, Shoes & Coins \n* Very big megacity model to roam around with your Roller Skaters - Awesome river view & bridges and skyscrapers. \n* Top quality skate park arena with lot of skate park object to do tricks or stunts including water fountain & tunnel and wood block skating arcade area. \n* Play mode to control skaters - Motion sensor with sensitivity adjustment, Easy touch Joystick controls or old style D-Pad. \n* Rocking skating background music or you can optionally turn it off. \n* Racing against the time to pickup as many gift points and collectibles. \n* Perfect mobile game with fast skate free roaming to do tricks or stunts adventure. \n* For iOS users, option to pick up your own device music library playlist also available \n\n*** Important Note **** \n\nRoller Skate 3D game works perfectly in in high end dual core processors or above devices as it needs/demand more CPU power to deliver the rendering performance.\n\nCatatan Pembaruan Terbaru:\nOptimized for new iOS",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/roller-skating-3d-free-skate-action-board-game/id733348412?uo=4",
+    "description": "Roller Skating 3D Free is a perfect entertainer game for all ages to have an unlimited fun to do simple to complex tricks in all kinds of skating objects and terrains. Roam the mega city skyscraper streets with your roller skaters and exhibit skating skills in riverside skate park. Not satisfied, need more? Try fast pedaling in regular and beautiful pro skate park arena with water fountain and tunnel where number skating objects is inviting you perform do or die tricks & stunts. \n\nDon't miss the egg plant mount and wooden and concrete slabs blocks for funny tricks. \nYou can associate yourself with one of the four 3d animated skaters to collect various gifts like googles, cap, t-shirt, skateboards, shoes and coins within limited time window frame based on your level selection. \n\nAmazing four different theme park area with perfect mobile skater animations like pedaling, jump, ollie & flips etc. Three different teen boys and one girl to choose from, with an option of playing it with motion sensor or easy touch joystick or old style D-pad controls. You don't want to miss the opportunity of playing in high quality 3D skate park arena and mega city park models with 3D animated skaters. Collect as many gifts and brag to others about your achievements. Learn to control the skater with your touch, eye and motion controls to win as many gifts as you can. Roller Skaters no way less than skateboarding skills in terms of tricks of a skateboard. Twist and circle the rollers with one hand doing the spin options.\n\nFun starts here and never stops with superb background music blended with wheels, decks and landing gear makes it own grinding noise. \n\nStart practice session, switch gear to intermediate and become pro. \n\nTo treat yourself, early holiday gifts is on its way. So now, new and fresh cool Roller Skating 3D game in your pocket. Play it any time and any where. Enjoy. \n\nSo why wait ? Download it now..! It's free. \n\nKey Features: \n\n* Various theme park settings \n* Skater Choice Pick \n* Practice session, Intermediate and Pro \n* Collect gift items like Skateboards, Cap, Googles, T-Shirt, Shoes & Coins \n* Very big megacity model to roam around with your Roller Skaters - Awesome river view & bridges and skyscrapers. \n* Top quality skate park arena with lot of skate park object to do tricks or stunts including water fountain & tunnel and wood block skating arcade area. \n* Play mode to control skaters - Motion sensor with sensitivity adjustment, Easy touch Joystick controls or old style D-Pad. \n* Rocking skating background music or you can optionally turn it off. \n* Racing against the time to pickup as many gift points and collectibles. \n* Perfect mobile game with fast skate free roaming to do tricks or stunts adventure. \n* For iOS users, option to pick up your own device music library playlist also available \n\n*** Important Note **** \n\nRoller Skate 3D game works perfectly in in high end dual core processors or above devices as it needs/demand more CPU power to deliver the rendering performance.\n\nCatatan Pembaruan Terbaru:\nOptimized for new iOS",
+    "version": "1.07",
+    "price": "Gratis",
+    "rating": "2.1/5 (15 ulasan)",
+    "release_notes": "Optimized for new iOS",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:21:37.670Z",
+    "updated_at": "2026-12-04T00:21:37.670Z",
+    "id": "ios-1511833024",
+    "title": "Braille Skate Academy",
+    "developer": "Braille Skateboarding",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/37/0d/56370dd2-fd7d-e066-3a49-dd113715a58e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/86/3f/a7863f1b-3fe6-594b-fc8b-e850f71380d1/BSA-1-home-1290x2796.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/6e/d1/596ed150-11fc-b7c2-8a97-0f2d961a8ce0/BSA-2-belts-1290x2796.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/72/59/ce7259a9-3667-b068-25f3-12cc9f9fad0e/BSA-3-orange-belt-1290x2796.png/320x480bb.jpg"
+    ],
+    "summary": "Braille Skate Academy is the step-by-step way to learn skateboarding, from your first push to your first kickflip and beyond, taught by Aaron Kyro and Braille Skateboarding. FREE FOR EVERYONE • Belt system: work through belts from White to Black, each with a clear list of tricks • A free video tutorial for some tricks • Belt tests: film 7 tricks from your belt and the community votes you up • Points, 50 levels from Noob to Skate God, and a weekly league • Weekly streaks and a skate journal to track your sessions • A community of skaters cheering each other on GO PRO • Detailed Pro video courses that break every trick down further • The BSA community and coaching with Aaron • The blue check on your profile • Member discount at the Braille store Pro is $19/month (or your local price) and renews automatically each month until you cancel. Payment is charged to your Apple ID. Cancel anytime in your App Store account settings at least 24 hours before renewal. Terms of Service: https://brailleskateboarding.com/terms Privacy Policy: https://brailleskateboarding.com/privacy Skateboarding is dangerous. Wear safety gear and skate within your limits.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/braille-skate-academy/id1511833024?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:21:35.670Z",
+    "updated_at": "2026-12-04T00:21:35.670Z",
+    "id": "ios-1465732945",
+    "title": "Smap, Skatepark & Skate Spots",
+    "developer": "Jordan Miquel",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/a8/d9/16a8d919-6657-9124-be5e-43092443a245/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/4e/e2/b64ee245-0634-2f93-d7e2-4febfd427a42/01.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/71/14/3071144e-cdd7-008d-3c46-120e97576873/02.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/12/3a/7e123a65-7c17-fba3-9695-13397383a101/03.jpg/320x480bb.jpg"
+    ],
+    "summary": "The map of 33,000 skateparks and spots, 260 tricks to learn, and the skaters riding near you. Smap is the app for skaters who want to find where to ride and keep progressing. It's not a game: everything happens on real spots, with your real board. FIND WHERE TO RIDE • 21,000 skateparks, 8,300 street spots, 1,900 pump tracks, plus bowls, DIY spots and shops, all over the world. • Photos, obstacles, spot condition and comments from local skaters. • Filter by spot type and by obstacle: bowl, ramp, rail, ledge… • Save your favorites and get directions in one tap. • Missing a spot? Add it from the map, we check it before it goes live. LEARN, ONE TRICK AT A TIME • 260 tricks for skateboard, inline skates and scooter, from your first push to advanced tricks. • Every trick is broken down into simple steps: how to practice, and how to know you've got it. • Stuck? Send your clip, a real skater watches it and answers. • Your XP and your streak grow with every trick you land. CHALLENGES AND DUELS • New challenges every week, based on your level and the spots near you. • Film your clip and send it: a real person validates it. • Earn XP, unlock badges, climb the leaderboard. WITH OTHER SKATERS • Your skater profile: your clips, your tricks, your badges, your level. • Find a skater by username, or the ones riding near you, and follow them. • A feed of sessions and clips, with likes and comments. • Trick-for-trick duels, decided by the community vote. • Every spot's chat, and who's there right now. SKATEBOARD, INLINE, SCOOTER, BMX The map works for every discipline. Learning paths are available for skateboard, inline skates and scooter. SMAP PREMIUM Smap is free. A Premium subscription unlocks every learning path, more challenges each week, and removes ads. 2-week free trial on your first subscription. Terms of use: https://www.smap-app.com/app-cgu Privacy: https://www.smap-app.com/app-privacy Made by skaters, for skaters.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/smap-skatepark-skate-spots/id1465732945?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:21:33.670Z",
+    "updated_at": "2026-12-04T00:21:33.670Z",
+    "id": "ios-1081536880",
+    "title": "Skating Freestyle Extreme 3D",
+    "developer": "EnJen Games FZ-LLC",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/99/fa/8299fab7-f1be-da9c-8231-9fb8088e2cd5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/63/3f/09/633f0913-bf39-c0b8-ab8e-e65d7b60ac1c/mzl.cgncbpdy.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/f5/6a/e3/f56ae376-a9ef-efc9-239b-8edeb3ac18e8/mzl.eqxjfmte.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/11/98/1f/11981f5d-6669-5660-46be-9d73abedbdd3/mzl.pcvhfshy.png/406x228bb.png"
+    ],
+    "summary": "Get ready for an exhilarating skateboarding experience like no other!\n\nJump on your skateboard and prepare for a thrilling adventure! Explore massive ramps and catch breathtaking air, or showcase your technical finesse with street skating. Perform incredible flips, stunts, and mind-blowing combos by flawlessly linking manuals, grinds, and wallrides.\n\nEmbark on an exciting journey through 10 diverse skate parks that will push your skills to the limit. Want even more excitement? Unleash your creativity by designing your own custom skate parks, providing endless possibilities for incredible rides!\n\nExpress your unique style by customizing both your skateboard and your rider. With an extensive range of options available, make your character and skateboard truly stand out!\n\nJoin the ranks of over 50 million players who have discovered the sensational Freestyle Extreme 3D series! Download now and experience why it's a global phenomenon!\n\nFeatures:\n\n- Ride your skateboard and perform a wide variety of stunts and tricks.\n- Personalize your character with different clothing options and skin colors.\n- Earn experience to level up your character and unlock thrilling new maps.\n- Customize your skateboard with various parts and colors.\n- Create your very own custom skate park to ride in.\n- Arcade Mode: Compete against the clock and strive to beat your best score in just 2 and a half minutes.\n- S-K-A-T-E Mode: Showcase your skills by completing specific tricks and combos.\n- Free Run Mode: Enjoy limitless skateboard riding fun in the parks with no time limit or objectives other than pure enjoyment.\n- No content locked behind paywalls – everything can be unlocked simply by playing!\n\nDive into the world of Skating Freestyle Extreme 3D now and become the ultimate champion! Experience the excitement and thrill like never before!\n\nCatatan Pembaruan Terbaru:\nUpdate to security, device compatibility, frame rate, etc.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skating-freestyle-extreme-3d/id1081536880?uo=4",
+    "description": "Get ready for an exhilarating skateboarding experience like no other!\n\nJump on your skateboard and prepare for a thrilling adventure! Explore massive ramps and catch breathtaking air, or showcase your technical finesse with street skating. Perform incredible flips, stunts, and mind-blowing combos by flawlessly linking manuals, grinds, and wallrides.\n\nEmbark on an exciting journey through 10 diverse skate parks that will push your skills to the limit. Want even more excitement? Unleash your creativity by designing your own custom skate parks, providing endless possibilities for incredible rides!\n\nExpress your unique style by customizing both your skateboard and your rider. With an extensive range of options available, make your character and skateboard truly stand out!\n\nJoin the ranks of over 50 million players who have discovered the sensational Freestyle Extreme 3D series! Download now and experience why it's a global phenomenon!\n\nFeatures:\n\n- Ride your skateboard and perform a wide variety of stunts and tricks.\n- Personalize your character with different clothing options and skin colors.\n- Earn experience to level up your character and unlock thrilling new maps.\n- Customize your skateboard with various parts and colors.\n- Create your very own custom skate park to ride in.\n- Arcade Mode: Compete against the clock and strive to beat your best score in just 2 and a half minutes.\n- S-K-A-T-E Mode: Showcase your skills by completing specific tricks and combos.\n- Free Run Mode: Enjoy limitless skateboard riding fun in the parks with no time limit or objectives other than pure enjoyment.\n- No content locked behind paywalls – everything can be unlocked simply by playing!\n\nDive into the world of Skating Freestyle Extreme 3D now and become the ultimate champion! Experience the excitement and thrill like never before!\n\nCatatan Pembaruan Terbaru:\nUpdate to security, device compatibility, frame rate, etc.",
+    "version": "1.90",
+    "price": "Gratis",
+    "rating": "4.2/5 (92 ulasan)",
+    "release_notes": "Update to security, device compatibility, frame rate, etc.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:21:30.670Z",
+    "updated_at": "2026-12-04T00:21:30.670Z",
+    "id": "ios-1590889307",
+    "title": "Ski Race - Skating Games",
+    "developer": "冰 冯",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/15/ab/7d15abfc-2f27-9bb0-80f0-0ed17c8883c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/e7/99/d1e79985-ce4e-6391-9fd7-f7573f63976c/0ad5a0f8-ea9e-4483-9236-2964ad1575fa_1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/88/2f/94882f75-fda1-9a25-bf87-33023a49a6e4/eac1d98b-8a58-411e-9da0-69b741589680_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/da/cd/7adacd2c-2412-6ed2-50e1-55cb1189fefe/8ee843db-dbdb-46c2-8da2-b05d4977f28f_3.jpg/392x696bb.jpg"
+    ],
+    "summary": "This is a relaxing and fun speed skating game!\nSliding down the high mountain nervously and excitedly!\n\nThe operation is extremely simple. Press left turn and release right turn.\nCollect gifts to exchange for more characters and scooters.\n\nAvoid obstacles on both sides of the walls and roads.\nWho slid the farthest, who collected the most gifts？\n\nCatatan Pembaruan Terbaru:\nRepair and security upgrade, please update.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/ski-race-skating-games/id1590889307?uo=4",
+    "description": "This is a relaxing and fun speed skating game!\nSliding down the high mountain nervously and excitedly!\n\nThe operation is extremely simple. Press left turn and release right turn.\nCollect gifts to exchange for more characters and scooters.\n\nAvoid obstacles on both sides of the walls and roads.\nWho slid the farthest, who collected the most gifts？\n\nCatatan Pembaruan Terbaru:\nRepair and security upgrade, please update.",
+    "version": "1.2",
+    "price": "Gratis",
+    "rating": "5.0/5 (7 ulasan)",
+    "release_notes": "Repair and security upgrade, please update.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:21:28.670Z",
+    "updated_at": "2026-12-04T00:21:28.670Z",
+    "id": "ios-1352380387",
+    "title": "Skate Fever",
+    "developer": "Popa Radu",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/6d/40/b6/6d40b6e1-21c1-69d4-59bd-0dbd34ab6fd6/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/f8/94/de/f894de18-ed22-7373-6c89-c2f06006df0d/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/a2/0d/de/a20dded3-e675-5b32-af9a-dc2d075a4767/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/ea/91/65/ea9165d4-8e71-751c-dec1-90970ee9d180/pr_source.jpg/392x696bb.jpg"
+    ],
+    "summary": "Skate as far as you can!\n\nJump over or slide under oncoming traffic and obstacles on the road.\n\nCollect coins to unlock fun unique characters.\n\nFeatures:\n\n* Beautiful low-poly graphics\n* Endless fun\n* Multiple characters to choose from\n* Challenge your friends for the highest score\n\nInstructions:\n- Touch and Hold to Slide \n- Tap to Jump\n- Double Tap to Double Jump\n\nCatatan Pembaruan Terbaru:\nGameplay Improvements\nBug Fixes",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/skate-fever/id1352380387?uo=4",
+    "description": "Skate as far as you can!\n\nJump over or slide under oncoming traffic and obstacles on the road.\n\nCollect coins to unlock fun unique characters.\n\nFeatures:\n\n* Beautiful low-poly graphics\n* Endless fun\n* Multiple characters to choose from\n* Challenge your friends for the highest score\n\nInstructions:\n- Touch and Hold to Slide \n- Tap to Jump\n- Double Tap to Double Jump\n\nCatatan Pembaruan Terbaru:\nGameplay Improvements\nBug Fixes",
+    "version": "1.8.7",
+    "price": "Gratis",
+    "rating": "4.6/5 (30 ulasan)",
+    "release_notes": "Gameplay Improvements\nBug Fixes",
+    "lookup_checked": false
+  },
+  {
     "added_at": "2026-12-04T00:21:25.670Z",
     "updated_at": "2026-12-04T00:21:25.670Z",
     "id": "ios-1474098365",
