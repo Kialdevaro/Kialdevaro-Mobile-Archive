@@ -1,5 +1,879 @@
 [
   {
+    "added_at": "2026-12-04T00:24:57.670Z",
+    "updated_at": "2026-12-04T00:24:57.670Z",
+    "id": "ios-1055039653",
+    "title": "Formula E",
+    "developer": "FIA Formula-E",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/4b/67/f54b671c-588d-8b81-5e93-50f591571509/AppIcon-prd-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/2b/55/1b2b5526-df00-1ca2-bc1a-6c7ff94fee0f/iPhone-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/ca/84/82ca84ac-5fb4-21a7-adf0-0165efd8be11/iPhone-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/00/09/74000945-74c0-8f0f-d94f-c2d9c7689192/iPhone-3.png/320x480bb.jpg"
+    ],
+    "summary": "A new era of Formula E starts here. As Formula E enters the GEN4 era for Season 13, the official app has been redesigned to bring you closer to the action. What’s new: - A fresh new look with simpler, improved navigation - An enhanced Video section featuring more Formula E content - Easier access to race schedules and broadcast information, so you never miss a moment",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-e/id1055039653?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:24:56.670Z",
+    "updated_at": "2026-12-04T00:24:56.670Z",
+    "id": "ios-6502749133",
+    "title": "Formula Car: Car Racing Games",
+    "developer": "Haider Ali",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/a0/ab/dfa0ab69-2a88-d92e-5eeb-407b4c8312b1/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/84/1f/b7841f86-8b47-e9dc-67be-8afa86224213/f74231da-a967-46d2-a023-c3ff12134ddb_2.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/cf/29/51cf2958-d36b-5c8c-7ae0-ffa40a0bc742/4bcfa43c-7f02-4292-bbf0-e15a6e0e22d4_4.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/5e/fb/085efb7f-7db9-641c-bede-64f710e78edb/6a9f49cd-71f1-4c58-b711-2a347d49d3f4_1.png/406x228bb.png"
+    ],
+    "summary": "Fasten your seat built and experience the crazy rush of Formula One racing. Super-fast formula cars of the race tracks. Encourage yourself in the championship of motorsport world, as you compete against the best formula drivers on iconic tracks.\nFeatures:\nSuper formula Cars.\nMany Cars to choose in.\nMany Game modes to choose in.\nMany Tracks to choose in.\nChallenging Competitions.\nEntertaining game-play.\nStunning Graphics.\nFree Top play.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-car-car-racing-games/id6502749133?uo=4",
+    "description": "Fasten your seat built and experience the crazy rush of Formula One racing. Super-fast formula cars of the race tracks. Encourage yourself in the championship of motorsport world, as you compete against the best formula drivers on iconic tracks.\nFeatures:\nSuper formula Cars.\nMany Cars to choose in.\nMany Game modes to choose in.\nMany Tracks to choose in.\nChallenging Competitions.\nEntertaining game-play.\nStunning Graphics.\nFree Top play.",
+    "version": "3.0",
+    "price": "Gratis",
+    "rating": "4.5/5 (12 ulasan)",
+    "release_notes": "Fix Minor Bugs.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:55.670Z",
+    "updated_at": "2026-12-04T00:24:55.670Z",
+    "id": "ios-6770507469",
+    "title": "Formula: Race Widgets Calendar",
+    "developer": "Pixoby",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/94/55/68945575-be30-2c27-9748-47f8899bbd25/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/0b/94/730b9479-1189-6959-25ac-3ee45dcf4feb/01_race_widgets.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/d1/e8/57d1e848-f833-47d6-abab-8435b970aab4/02_live_standings.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/3d/18/863d181e-0ba1-a803-2ccf-8a39f230a4c4/03_full_season.png/320x480bb.jpg"
+    ],
+    "summary": "Your whole race weekend, one glance away. Formula puts the full Grand Prix calendar, live championship standings and a countdown to every race straight onto your Home & Lock Screen widgets — even offline. RACE WIDGETS FOR HOME & LOCK SCREEN Add beautiful, glanceable widgets to your Home Screen and Lock Screen. See the next Grand Prix, the countdown, live standings and your favorite driver without opening the app. FULL GRAND PRIX CALENDAR & COUNTDOWN The complete season calendar with every practice, qualifying, sprint and race. Local session times for your time zone and a live countdown so you never miss lights out. LIVE CHAMPIONSHIP STANDINGS Follow the title fight with live driver and constructor standings (WDC & WCC). Points, positions and gaps, refreshed after every session. EVERY RESULT, EVERY STAT Go deep with race results, qualifying, pole positions, fastest laps, podiums and head-to-head driver comparisons. The detail proper motorsport fans want. MADE PERSONAL Pick your favorite driver and team, then put them front and center on your widgets. Your grid, your colors, your race weekend. WORKS OFFLINE • 40+ LANGUAGES Saved data is there when signal isn't. Available in over 40 languages — the complete companion for every fan, wherever you watch. PREMIUM Formula is free to use with the core widgets, calendar and standings. Premium is an optional auto-renewing subscription that removes ads and unlocks unlimited widgets and personalization. Payment is charged to your Apple ID; subscriptions renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel anytime in your account settings. Formula is an unofficial companion app for F1 and motorsport fans. It is not affiliated with, endorsed by or associated with Formula 1, the FIA or any team. All trademarks belong to their respective owners. Learn more: https://formulawidget.com Terms of Use: https://formulawidget.com/terms/ Privacy Policy: https://formulawidget.com/privacy/",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-race-widgets-calendar/id6770507469?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:24:54.670Z",
+    "updated_at": "2026-12-04T00:24:54.670Z",
+    "id": "ios-835022598",
+    "title": "Formula 1®",
+    "developer": "Formula One Digital Media Limited",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/a3/4f/6ca34f7b-5175-e841-b8f4-d06f5474b6ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/f9/5f/a1f95f4a-5279-59ab-c9d6-790e27e4279e/C-12582_27715_F1_App_Store_update_IOS_1290x2796_ENGOption_2_-_Frame_1_DRS_B.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/a5/46/64a5467d-3b1a-3baa-9722-98ef12d44f05/C-12582_27715_F1_App_Store_update_IOS_1290x2796_ENGOption_2_-_Frame_2_DRS_B.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/c0/23/33c02320-6e2a-45d5-5585-5df4efe70cfd/C-12582_27715_F1_App_Store_update_IOS_1290x2796_ENGOption_2_-_Frame_3_DRS_B.jpg/320x480bb.jpg"
+    ],
+    "summary": "Experience Formula 1® like never before with our official app! Your one-stop hub keeps you updated with the latest F1 news, thrilling highlights, race results, action-packed videos, real-time results and detailed schedules. Plus a new dedicated area for fans attending a Grand Prix to enhance your At-Track experience. Stay ahead of the curve with: • The latest F1 news and expert technical analysis • Race weekend schedules and real-time results • Manage your F1 Fantasy team • Free Leaderboard with live timings • Driver and conductor standings • Essential tools for attending fans, including interactive maps and personalised timetables. For F1 TV Access® subscribers, unlock a world of exclusive content including: • Live telemetry data and session insights, including comprehensive tyre Information, lap times, speed and DRS. • Real-time interactive Driver Tracker Maps • Live English audio commentary • Listen to the drama unfold with the best of Team Radio Download now for your ultimate companion into the world of Formula 1®. How to subscribe to F1® TV F1® TV puts you in the driving seat – with race highlights, live timing and live streaming (available only in certain countries). You can subscribe to F1® TV with an annual or monthly subscription. Subscriptions renew automatically, unless you turn off auto-renew at least 24 hours beforehand. You can turn off auto-renew at any time through your iTunes account. Terms of use: https://account.formula1.com/#/en/terms-of-use Subscription terms and conditions: https://account.formula1.com/#/en/subscription-terms Privacy policy: https://account.formula1.com/#/en/privacy-policy",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-1/id835022598?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:24:53.670Z",
+    "updated_at": "2026-12-04T00:24:53.670Z",
+    "id": "ios-1604388712",
+    "title": "Formula Car Racing: Race Games",
+    "developer": "Hamza Khalid",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/7d/24/e9/7d24e983-d22e-ee89-6d71-851b866c2869/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/31/5a/9d/315a9d0a-aca4-db84-cd53-2e24e0079268/ae3efe2a-a188-47c8-83ba-0232e1442e95_1.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a5/fd/8e/a5fd8e0c-940a-387b-c36a-0679bb83ea04/6c1b892c-857a-48ce-8645-326a332a91cc_2.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/6b/b3/f4/6bb3f4eb-a6f5-6d68-654e-3e0e1a1efb5f/66c09294-bb68-4bea-80f0-e09e9ab4a890_3.png/406x228bb.png"
+    ],
+    "summary": "This new car racing game is developed for the car race tracks drivers, who really love to play racing game. Formula Car Racing Game by Game Tap is a car-racing simulator for fans of formula racing game. If you enjoy high speed driving and love racings games or formula one then this formula racing game is the ultimate game for you. Become a racer, just grab the wheel of your formula car and get set go! This is the most addictive formula game with unique gameplay for our thrill seeking fans. Get the adrenaline rush you need by playing this formula car game and become the formula racer. Win the formula race and go to next level. You will have to finish each challenge in game to win the formula car race. Get your new formula racing car and start racing. There is no time to waste in formula race, as you have to reach the finish line before all other cars. Get to the finish line as fast as you can to win the formula one race and to get to the next challenging level in game. Enjoy the thrilling and adventurous top formula one game. For fans of formula racing game and other car racing games this Formula Car Racing Game by GAME TAP is the best to pass time and enjoy car driving at real high speeds to get the thrill. Enjoy speed racing in formula car game 2021.\nFeatures:\nRacing Championship.\nRealistic tracks.\nChallenging game-play.\nEntertaining levels.\nSuper-fast Ai opponents.\nSmooth game-play.\n\nCatatan Pembaruan Terbaru:\n*Improved gameplay.\n*Changed some player setting.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-car-racing-race-games/id1604388712?uo=4",
+    "description": "This new car racing game is developed for the car race tracks drivers, who really love to play racing game. Formula Car Racing Game by Game Tap is a car-racing simulator for fans of formula racing game. If you enjoy high speed driving and love racings games or formula one then this formula racing game is the ultimate game for you. Become a racer, just grab the wheel of your formula car and get set go! This is the most addictive formula game with unique gameplay for our thrill seeking fans. Get the adrenaline rush you need by playing this formula car game and become the formula racer. Win the formula race and go to next level. You will have to finish each challenge in game to win the formula car race. Get your new formula racing car and start racing. There is no time to waste in formula race, as you have to reach the finish line before all other cars. Get to the finish line as fast as you can to win the formula one race and to get to the next challenging level in game. Enjoy the thrilling and adventurous top formula one game. For fans of formula racing game and other car racing games this Formula Car Racing Game by GAME TAP is the best to pass time and enjoy car driving at real high speeds to get the thrill. Enjoy speed racing in formula car game 2021.\nFeatures:\nRacing Championship.\nRealistic tracks.\nChallenging game-play.\nEntertaining levels.\nSuper-fast Ai opponents.\nSmooth game-play.\n\nCatatan Pembaruan Terbaru:\n*Improved gameplay.\n*Changed some player setting.",
+    "version": "1.1",
+    "price": "Gratis",
+    "rating": "4.4/5 (134 ulasan)",
+    "release_notes": "*Improved gameplay.\n*Changed some player setting.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:52.670Z",
+    "updated_at": "2026-12-04T00:24:52.670Z",
+    "id": "ios-6744637796",
+    "title": "Formula Rush: Real Speed Race",
+    "developer": "Sami ur Rehman",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/54/bc/e054bc75-4b6b-ac95-b227-9df48ce9cacd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/1f/8c/021f8cf4-5823-cc98-d9cb-bdf5227e3b3d/ss2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/e5/b7/e7e5b793-6e1a-6028-d8ab-96f1f4088199/ss5.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/22/7e/52227e2b-84e2-ad5d-7b29-61eae47f4211/ss3.png/320x480bb.jpg"
+    ],
+    "summary": "In Top Speed Formula Car Racing Games, you have access to multiple high-speed cars, all set to race on thrilling tracks. This formula game, renowned among car games, starts in a stadium packed with motorsport enthusiasts. Be cautious on sharp turns, as high-speed racing can be dangerous, leading to slips and crashes. Enjoy the realistic physics and become a legend in the formula racing world, striving to win the top speed racing tournament.\n\nBecome a top racer in this formula car racing game, designed for fast-paced competition. Drive single-seat, open cockpit, open-wheel cars with powerful engines of racing car games. Jump into the formula one season and enjoy modern speed cars. Check your fuel, tires, steering, and brakes to ensure the best performance. Win the championship in this thrilling racing car games.\n\nIn formula car racing games, 'formula' refers to a special kind of racing cars. These are sleek, super-fast machines designed to cut through the air with ease. They're built for one thing: speed. And speed is what you'll feel as you race these cars on your gaming device. Everything happens fast, and you'll need quick reactions to dodge, weave, and overtake your way to victory. It's not just about mashing the accelerator; you need to be smooth and sharp, like a real race car driver.\n\nWhen you're playing a racing car game, it feels like you're really there. The car's dashboard is right in front of you, the track stretches out ahead, and the other cars are right beside you, all fighting for the lead. It's a world where you get to experience the thrill of racing cars without any of the danger.\n\nIn this Formula car game, Free mode is designated as formula car practice mode, where formula car drivers practice their cars to test their racing skills option with top eight formula cars on impossible formula car racing tracks with different track difficulty levels in the formula car game before the event. This free mode of formula car racing game gives confidence to formula car drivers to strive for the top position with zeal.\n\nFormula Car Racing Game has a unique career mode, Where formula car drivers face each other after a lot of formula car racing practice and formula car racing stunts to thrive at the top position on the leaderboard. Car drivers bring the most expensive formula cars for racing after all the customization, upgradation and car suspension. Supports from each country come to cheer their Formula Car driver in racing.\n\nFeatures:\n•Endless game mode For Formula Car Practice\n•High-performance Formula racing cars\n•The exciting experience of formula racing car games\n•Easy to learn and drive Formula Racing Cars\n•Realistic Controls of Formula car racing stunts 3d\n•Drive Formula racing cars with easy car driving games controls\n•Aesthetic Formula Car Games tracks and stadium",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-rush-real-speed-race/id6744637796?uo=4",
+    "description": "In Top Speed Formula Car Racing Games, you have access to multiple high-speed cars, all set to race on thrilling tracks. This formula game, renowned among car games, starts in a stadium packed with motorsport enthusiasts. Be cautious on sharp turns, as high-speed racing can be dangerous, leading to slips and crashes. Enjoy the realistic physics and become a legend in the formula racing world, striving to win the top speed racing tournament.\n\nBecome a top racer in this formula car racing game, designed for fast-paced competition. Drive single-seat, open cockpit, open-wheel cars with powerful engines of racing car games. Jump into the formula one season and enjoy modern speed cars. Check your fuel, tires, steering, and brakes to ensure the best performance. Win the championship in this thrilling racing car games.\n\nIn formula car racing games, 'formula' refers to a special kind of racing cars. These are sleek, super-fast machines designed to cut through the air with ease. They're built for one thing: speed. And speed is what you'll feel as you race these cars on your gaming device. Everything happens fast, and you'll need quick reactions to dodge, weave, and overtake your way to victory. It's not just about mashing the accelerator; you need to be smooth and sharp, like a real race car driver.\n\nWhen you're playing a racing car game, it feels like you're really there. The car's dashboard is right in front of you, the track stretches out ahead, and the other cars are right beside you, all fighting for the lead. It's a world where you get to experience the thrill of racing cars without any of the danger.\n\nIn this Formula car game, Free mode is designated as formula car practice mode, where formula car drivers practice their cars to test their racing skills option with top eight formula cars on impossible formula car racing tracks with different track difficulty levels in the formula car game before the event. This free mode of formula car racing game gives confidence to formula car drivers to strive for the top position with zeal.\n\nFormula Car Racing Game has a unique career mode, Where formula car drivers face each other after a lot of formula car racing practice and formula car racing stunts to thrive at the top position on the leaderboard. Car drivers bring the most expensive formula cars for racing after all the customization, upgradation and car suspension. Supports from each country come to cheer their Formula Car driver in racing.\n\nFeatures:\n•Endless game mode For Formula Car Practice\n•High-performance Formula racing cars\n•The exciting experience of formula racing car games\n•Easy to learn and drive Formula Racing Cars\n•Realistic Controls of Formula car racing stunts 3d\n•Drive Formula racing cars with easy car driving games controls\n•Aesthetic Formula Car Games tracks and stadium",
+    "version": "1.3",
+    "price": "Gratis",
+    "release_notes": "gameplay optimize",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:51.670Z",
+    "updated_at": "2026-12-04T00:24:51.670Z",
+    "id": "ios-6747617452",
+    "title": "Formula 11 Mini Racing",
+    "developer": "David Herrera Solas",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/a6/9a/a3a69a9c-68fd-140f-97d5-afb60c7ef60a/AppIcon-0-0-1x_U007emarketing-0-8-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a1/13/c1a11364-b73c-793f-096e-43f3f7eb82bf/iPhoneStart.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/8e/0a/7a8e0ae1-8fc6-dafc-9244-b674e7b21ae6/iPhoneBoxes.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/d8/00/f3d800ac-a457-2a27-a446-e10044cc0c89/Screen03.png/320x480bb.jpg"
+    ],
+    "summary": "Get ready for a racing experience with a retro soul!\nRace on classic tracks with 80s-inspired cars, face challenging AI, and win using smart tyre strategy.\n\nStart with 3-lap quick races and unlock longer 11-lap battles.\nAvoid mistakes, manage your tyre wear, and choose the perfect moment to pit. Strategy is everything!\n\nFeatures:\n• Retro racing style with classic vibes.\n• Challenging and aggressive AI.\n• Tyre management and race strategy.\n• Unlock new tracks and game modes.\n\nCan you beat faster cars with brain over speed?\n\nCatatan Pembaruan Terbaru:\n- Fixed a bug where the sector 2 checkpoint in Brazil qualifying was incorrectly placed.\n- The pit lane barrier is now a static object, so it can no longer be pushed out of place to block AI cars from entering the pits.\n- Fixed a bug where pausing during Practice or Qualifying and resuming would make AI cars leave the pits and race as if it were a normal race.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-11-mini-racing/id6747617452?uo=4",
+    "description": "Get ready for a racing experience with a retro soul!\nRace on classic tracks with 80s-inspired cars, face challenging AI, and win using smart tyre strategy.\n\nStart with 3-lap quick races and unlock longer 11-lap battles.\nAvoid mistakes, manage your tyre wear, and choose the perfect moment to pit. Strategy is everything!\n\nFeatures:\n• Retro racing style with classic vibes.\n• Challenging and aggressive AI.\n• Tyre management and race strategy.\n• Unlock new tracks and game modes.\n\nCan you beat faster cars with brain over speed?\n\nCatatan Pembaruan Terbaru:\n- Fixed a bug where the sector 2 checkpoint in Brazil qualifying was incorrectly placed.\n- The pit lane barrier is now a static object, so it can no longer be pushed out of place to block AI cars from entering the pits.\n- Fixed a bug where pausing during Practice or Qualifying and resuming would make AI cars leave the pits and race as if it were a normal race.",
+    "version": "2.03",
+    "price": "Gratis",
+    "rating": "4.5/5 (79 ulasan)",
+    "release_notes": "- Fixed a bug where the sector 2 checkpoint in Brazil qualifying was incorrectly placed.\n- The pit lane barrier is now a static object, so it can no longer be pushed out of place to block AI cars from entering the pits.\n- Fixed a bug where pausing during Practice or Qualifying and resuming would make AI cars leave the pits and race as if it were a normal race.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:50.670Z",
+    "updated_at": "2026-12-04T00:24:50.670Z",
+    "id": "ios-1531663134",
+    "title": "Race Start Test-Formula Reflex",
+    "developer": "Omer Sina Ceylan",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/61/98/da6198b0-85b0-03d4-4e58-502aaefa50c5/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/5b/50/e75b50aa-72f4-1bd1-695d-978bfa306d75/41a2b200-0650-40be-8c63-79e7b313bbd5_iPhone5.5-1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/66/92/c56692f3-34c0-d571-d7aa-faae8f080bb0/5e5b1453-5b2c-4751-8a29-e56e6aa068c0_iPhone5.5-2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/47/3a/21473aae-82a5-1e73-0889-bc4231583e96/a7000951-4c74-4d4e-a7c8-134855b51abf_iPhone5.5-3.png/392x696bb.png"
+    ],
+    "summary": "Test your Formula Grand Prix reflexes. Just click as fast as possible to take good start at racing. Starts are so important for formula racing and you can increase your skills with this game. Beat fastest racers in the world. Increase your reflex skills. \nJust click and start to race!\n\nCatatan Pembaruan Terbaru:\nExperience Formula race starts like never before! Our app has been completely rebuilt for even greater performance and accuracy. With a seamless redesign, it's faster, smoother, and ultra-responsive. Precision-tuned for quicker reflexes, every millisecond counts as you react to the lights. Enhanced with a more fluid touch experience, you'll feel the thrill of beating your best times and racing against the world's fastest. Take your skills to the next level and start racing like a pro!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/race-start-test-formula-reflex/id1531663134?uo=4",
+    "description": "Test your Formula Grand Prix reflexes. Just click as fast as possible to take good start at racing. Starts are so important for formula racing and you can increase your skills with this game. Beat fastest racers in the world. Increase your reflex skills. \nJust click and start to race!\n\nCatatan Pembaruan Terbaru:\nExperience Formula race starts like never before! Our app has been completely rebuilt for even greater performance and accuracy. With a seamless redesign, it's faster, smoother, and ultra-responsive. Precision-tuned for quicker reflexes, every millisecond counts as you react to the lights. Enhanced with a more fluid touch experience, you'll feel the thrill of beating your best times and racing against the world's fastest. Take your skills to the next level and start racing like a pro!",
+    "version": "2.07.2",
+    "price": "Gratis",
+    "rating": "4.5/5 (247 ulasan)",
+    "release_notes": "Experience Formula race starts like never before! Our app has been completely rebuilt for even greater performance and accuracy. With a seamless redesign, it's faster, smoother, and ultra-responsive. Precision-tuned for quicker reflexes, every millisecond counts as you react to the lights. Enhanced with a more fluid touch experience, you'll feel the thrill of beating your best times and racing against the world's fastest. Take your skills to the next level and start racing like a pro!",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:49.670Z",
+    "updated_at": "2026-12-04T00:24:49.670Z",
+    "id": "ios-1563709718",
+    "title": "Formula Real Car Racing Games",
+    "developer": "Naeem Shahid",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/f0/34/d3f03405-3690-6231-fa36-6ade8a9bacde/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/e4/af/d4e4afe4-a4a5-7105-4661-5939fa9f89af/002.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/c8/d8/31c8d8b8-ef03-5a1d-12a9-706c2bef0660/003.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/6b/20/c06b20d5-062d-6fc2-314a-9f1d471f121f/001.png/320x480bb.jpg"
+    ],
+    "summary": "Do you love to play car races in real formula car games with multiple players to become a racing games master ?Get ready to play Formula 2 Race Car Games 3D.If you have played formula car racing 2021 then its new type is for you , Where you can race in formula ramp car stunts in impossible track formula car game with top speed formula one cars to win the title of grand formula race championship.Put your hands on the steering wheel and drive your car in this formula racing car games. \n\nIn Top Speed Formula Car Racing Games 3D is available to win your goal of champion in extreme formula racing car. Formula car racing simulator is a very adventurous car driving games. The starting point of racing games is in a stadium that is full of thrill to enjoy formula racing games. Now it is time to become a champion is going to start new formula car racing games, beware from the sharp turns of tracks because the real racing games tracks are too dangerous. In this best F driving simulator car track is too fast that can slip you real racing formula car while turning from tracks and hit to the other racing cars in formula racing game. So, control the car in formula racing car games tournaments with speed limits. Feel the best realistic physics of formula car racing while driving formula car. Be the best formula car racing to win the formula one tournament.\n\nWe hope that you will must win the championship and become a legend of formula car racing games.So beat your opponents and prove yourself as the best one.\n\nGoodluck!\n\nFeature:\n\n-Different type of cars for race\n-Difficult and dangerous race tracks\n-Realistic environment\n-Smooth control\n-Enjoyable & adventurous levels\n\nNote: If you have any suggestion related to adventure sports games , so contact us on nshahid254@gmail.com",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-real-car-racing-games/id1563709718?uo=4",
+    "description": "Do you love to play car races in real formula car games with multiple players to become a racing games master ?Get ready to play Formula 2 Race Car Games 3D.If you have played formula car racing 2021 then its new type is for you , Where you can race in formula ramp car stunts in impossible track formula car game with top speed formula one cars to win the title of grand formula race championship.Put your hands on the steering wheel and drive your car in this formula racing car games. \n\nIn Top Speed Formula Car Racing Games 3D is available to win your goal of champion in extreme formula racing car. Formula car racing simulator is a very adventurous car driving games. The starting point of racing games is in a stadium that is full of thrill to enjoy formula racing games. Now it is time to become a champion is going to start new formula car racing games, beware from the sharp turns of tracks because the real racing games tracks are too dangerous. In this best F driving simulator car track is too fast that can slip you real racing formula car while turning from tracks and hit to the other racing cars in formula racing game. So, control the car in formula racing car games tournaments with speed limits. Feel the best realistic physics of formula car racing while driving formula car. Be the best formula car racing to win the formula one tournament.\n\nWe hope that you will must win the championship and become a legend of formula car racing games.So beat your opponents and prove yourself as the best one.\n\nGoodluck!\n\nFeature:\n\n-Different type of cars for race\n-Difficult and dangerous race tracks\n-Realistic environment\n-Smooth control\n-Enjoyable & adventurous levels\n\nNote: If you have any suggestion related to adventure sports games , so contact us on nshahid254@gmail.com",
+    "version": "1.8",
+    "price": "Gratis",
+    "rating": "5.0/5 (1 ulasan)",
+    "release_notes": "Bug fix",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:47.670Z",
+    "updated_at": "2026-12-04T00:24:47.670Z",
+    "id": "ios-6777754522",
+    "title": "Monoposto Clash: Formula Race",
+    "developer": "Raif Ozdogan",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/a1/f3/3ba1f3fc-3107-71a2-da28-4d5883a6f694/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/46/e4/d746e46b-962b-a0ba-0128-20021ab11d48/01_a.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/cc/c5/ddccc505-6afe-29fa-d7cd-b1929590a146/02_a_en.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/b9/79/77b97911-dea0-7dae-a03a-d0f670176d51/03_a_en.png/320x480bb.jpg"
+    ],
+    "summary": "MONOPOSTO CLASH - Racing Championship\n\nStrap in and take the wheel of a racing car. Compete across iconic circuits in single races or battle through a full championship season. Qualify for the grid, fine-tune your car, and leave your rivals in the dust.\n\nRACE MODES\n- Single Race — Jump straight into action on any available circuit. Choose your lap count and difficulty, then go.\n- Season Championship — Race through every circuit in a full championship. Points are tallied, standings updated, and only one driver can be champion.\n- Qualifying — Set your fastest lap to earn your starting grid position. Every millisecond counts.\n\nDEEP STRATEGY\n- Pre-Race Upgrades — Spend your hard-earned coins on Engine Boost, Grip Tires, or an Aero Package before each race.\n- Power-Ups — Activate Super Boost for a blistering speed surge, or Ghost Mode to phase through rivals at critical moments.\n- Difficulty Tiers — Rookie, Standard, and Pro AI difficulty settings to match any skill level.\n\nEARN & PROGRESS\n- Collect coins by completing races and climbing the standings.\n- Claim daily rewards for consecutive play streaks.\n- Spend coins in the in-game store on power-ups and upgrades.\n- Climb the global leaderboards with your best lap times.\n\nFEATURES\n- Multiple real-world inspired circuits\n- Full qualifying and grid system\n- Global leaderboards\n- Daily reward streak bonuses\n- In-game coin economy\n- Race power-ups (Super Boost, Ghost Mode)\n- Pre-race car upgrades (Engine, Tires, Aero)\n- Online-synced tracks — new circuits added over time\n- Portrait-mode optimised for one-handed play\n\nFree to download. Race on.\n\nWHAT'S NEW (v1.0.0):\nWelcome to Monoposto Clash!\n- Launch release\n- Single Race, Qualifying & Season modes\n- 7 rival AI drivers\n- Daily rewards & global leaderboards\n- In-game store with power-ups and upgrades\n\nCatatan Pembaruan Terbaru:\nGarage & Car Collection: Permanently upgrade your car's top speed, acceleration, handling, and boost, and unlock new F1 cars with sponsor coin bonuses!\nDaily Missions: Complete 3 new daily missions every day and claim the bonus Sweep Reward.\nTrack of the Day & Track Mastery: Earn 2x Coins on the daily featured track and collect up to 3 Mastery Stars per track for extra rewards.\nChampionship Prize Pool: Win big coin prizes at the end of each Season based on your final standing and difficulty.\nDynamic Race Rewards: Race payouts now scale with lap count, difficulty, and car bonuses.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/monoposto-clash-formula-race/id6777754522?uo=4",
+    "description": "MONOPOSTO CLASH - Racing Championship\n\nStrap in and take the wheel of a racing car. Compete across iconic circuits in single races or battle through a full championship season. Qualify for the grid, fine-tune your car, and leave your rivals in the dust.\n\nRACE MODES\n- Single Race — Jump straight into action on any available circuit. Choose your lap count and difficulty, then go.\n- Season Championship — Race through every circuit in a full championship. Points are tallied, standings updated, and only one driver can be champion.\n- Qualifying — Set your fastest lap to earn your starting grid position. Every millisecond counts.\n\nDEEP STRATEGY\n- Pre-Race Upgrades — Spend your hard-earned coins on Engine Boost, Grip Tires, or an Aero Package before each race.\n- Power-Ups — Activate Super Boost for a blistering speed surge, or Ghost Mode to phase through rivals at critical moments.\n- Difficulty Tiers — Rookie, Standard, and Pro AI difficulty settings to match any skill level.\n\nEARN & PROGRESS\n- Collect coins by completing races and climbing the standings.\n- Claim daily rewards for consecutive play streaks.\n- Spend coins in the in-game store on power-ups and upgrades.\n- Climb the global leaderboards with your best lap times.\n\nFEATURES\n- Multiple real-world inspired circuits\n- Full qualifying and grid system\n- Global leaderboards\n- Daily reward streak bonuses\n- In-game coin economy\n- Race power-ups (Super Boost, Ghost Mode)\n- Pre-race car upgrades (Engine, Tires, Aero)\n- Online-synced tracks — new circuits added over time\n- Portrait-mode optimised for one-handed play\n\nFree to download. Race on.\n\nWHAT'S NEW (v1.0.0):\nWelcome to Monoposto Clash!\n- Launch release\n- Single Race, Qualifying & Season modes\n- 7 rival AI drivers\n- Daily rewards & global leaderboards\n- In-game store with power-ups and upgrades\n\nCatatan Pembaruan Terbaru:\nGarage & Car Collection: Permanently upgrade your car's top speed, acceleration, handling, and boost, and unlock new F1 cars with sponsor coin bonuses!\nDaily Missions: Complete 3 new daily missions every day and claim the bonus Sweep Reward.\nTrack of the Day & Track Mastery: Earn 2x Coins on the daily featured track and collect up to 3 Mastery Stars per track for extra rewards.\nChampionship Prize Pool: Win big coin prizes at the end of each Season based on your final standing and difficulty.\nDynamic Race Rewards: Race payouts now scale with lap count, difficulty, and car bonuses.",
+    "version": "1.1.8",
+    "price": "Gratis",
+    "release_notes": "Garage & Car Collection: Permanently upgrade your car's top speed, acceleration, handling, and boost, and unlock new F1 cars with sponsor coin bonuses!\nDaily Missions: Complete 3 new daily missions every day and claim the bonus Sweep Reward.\nTrack of the Day & Track Mastery: Earn 2x Coins on the daily featured track and collect up to 3 Mastery Stars per track for extra rewards.\nChampionship Prize Pool: Win big coin prizes at the end of each Season based on your final standing and difficulty.\nDynamic Race Rewards: Race payouts now scale with lap count, difficulty, and car bonuses.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:46.670Z",
+    "updated_at": "2026-12-04T00:24:46.670Z",
+    "id": "ios-1315007279",
+    "title": "F1 TV: Stream F1® Live",
+    "developer": "Formula One Digital Media Limited",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/fe/8f/60fe8fc7-1093-c50b-0022-b59bb02f84ee/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/0a/bc/240abcb9-73df-8573-a1b1-86c4ced05669/c648a3b2-4191-4b40-bd3b-aba33f0ac6a3_2208x1242-English_1.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/90/24/5a9024ad-7aa5-25e1-bcf1-281155cf6045/531da1d3-e4c0-4fd4-b24f-b0f61ab55bf2_2208x1242-English_3.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/5f/d9/fb5fd9e8-8851-910c-7087-f7b91cdbc9e7/2be853b0-ba28-445d-a8fd-28f2b6413e65_2208x1242-English_4.jpg/406x228bb.jpg"
+    ],
+    "summary": "Get set to experience F1® like never before, with the F1 TV app. Watch every race, stream every session, and access every last bit of race data. Available on your favourite devices. And you can watch it live or on-demand, from wherever you want. It gets even better with our latest immersive innovation: F1 TV Premium. Build a custom multi-feed live race view with Multi View, watch everything in 4K UHD/HDR on a large screen, and stream on up to 6 devices at once. It's the ultimate way to experience the race, and it's all right here. F1 TV PREMIUM: ULTIMATE F1 LIVE IMMERSION Get the Race Director’s view with Multi View for every session, all live in 4K HDR. • Multi View – build your custom multi-feed view • Watch F1 live in 4K UHD/ HDR on your large screen • Multiple devices – watch live on up to 6 devices simultaneously • + Official live stream • + Essential live timing F1 TV PRO: OFFICIAL F1 LIVE STREAM Get the Team Principal’s view with onboards, live team radio and every session live and on demand, ad-free. • Stream all F1 sessions live and on demand. • Live onboard cameras and Live team radio • Live access to F2, F3, F1 Academy and Porsche Supercup • Exclusive race weekend shows and content • + Essential live timing F1 TV ACCESS: ESSENTIAL LIVE TIMING Get the Strategist’s view, with live timings, live telemetry, race replays. and the best of team radio. • Live timings, telemetry, tyre usage and driver maps. • Delayed race replays • Best of team radio recaps • Exclusive shows, documentaries and race archives For help with F1 TV, please visit: https://support.f1.tv/s/?language=en_US Terms of use: https://account.formula1.com/#/en/f1-apps-terms-of-use Privacy policy: https://account.formula1.com/#/en/privacy-policy What’s New",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/f1-tv-stream-f1-live/id1315007279?uo=4"
+  },
+  {
+    "added_at": "2026-12-04T00:24:43.670Z",
+    "updated_at": "2026-12-04T00:24:43.670Z",
+    "id": "ios-1305090876",
+    "title": "Formula Car Racing Simulator",
+    "developer": "Top Free 3D Car / Bike Racing and Shooting Game / Games",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/91/9a/aa919af8-3e1e-5ff9-4f11-c966c35ee191/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/91/2b/da912b2d-3e07-e73f-8463-573dfc9c816c/0af227c5-a721-4d27-bc74-12477b92cc5b_5.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/9c/37/039c37e9-94d2-f3d5-7400-1b687aca1b6c/a6aae1b8-e424-4d48-b27c-6b656eaca25e_1.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/ca/45/95ca4578-ce73-5511-f189-2770a1e0931c/28182726-d6c5-4d45-81a7-9aa79ba3c0d7_4.jpg/406x228bb.jpg"
+    ],
+    "summary": "Step into the driver’s seat and experience the thrill of ultimate Formula car racing in **Formula Car Race Turbo Apex GP** — the fast-paced racing simulator that puts speed, skill, and strategy to the test.\n\nCompete in intense bumper-to-bumper races and push your car to its limits on challenging tracks around the world. Choose your racing style, master every turn, and rise to the top of the leaderboard.\n\nFour exciting game modes to explore:\n\n- Hot Police Chase Mode — outrun the law and survive the pursuit\n- Endless Shooting Mode — blast obstacles and rivals to clear your path\n- Smash and Crash Mode — cause maximum destruction and chaos\n- Rally Racing Mode — test your control on rugged off-road tracks\n\nWhether you are chasing victory, escaping danger, or craving action, every race is an adventure.\n\n### Key Features\n\n- Fast-paced and engaging gameplay\n- Smooth, user-friendly controls\n- Dynamic AI drivers with unique racing styles\n- 30 exciting tracks available, with more to come\n- Stunning 3D graphics and immersive race environments\n- Customizable car paint to match your style\n- Lightweight and optimized for minimal phone memory usage\n\nGet ready to accelerate to victory. Download now and experience the adrenaline of true Formula racing.\n\nCatatan Pembaruan Terbaru:\nNitro Pick And Opponent Impact Sound Effect improved\nMinor Bugs Resolved",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-car-racing-simulator/id1305090876?uo=4",
+    "description": "Step into the driver’s seat and experience the thrill of ultimate Formula car racing in **Formula Car Race Turbo Apex GP** — the fast-paced racing simulator that puts speed, skill, and strategy to the test.\n\nCompete in intense bumper-to-bumper races and push your car to its limits on challenging tracks around the world. Choose your racing style, master every turn, and rise to the top of the leaderboard.\n\nFour exciting game modes to explore:\n\n- Hot Police Chase Mode — outrun the law and survive the pursuit\n- Endless Shooting Mode — blast obstacles and rivals to clear your path\n- Smash and Crash Mode — cause maximum destruction and chaos\n- Rally Racing Mode — test your control on rugged off-road tracks\n\nWhether you are chasing victory, escaping danger, or craving action, every race is an adventure.\n\n### Key Features\n\n- Fast-paced and engaging gameplay\n- Smooth, user-friendly controls\n- Dynamic AI drivers with unique racing styles\n- 30 exciting tracks available, with more to come\n- Stunning 3D graphics and immersive race environments\n- Customizable car paint to match your style\n- Lightweight and optimized for minimal phone memory usage\n\nGet ready to accelerate to victory. Download now and experience the adrenaline of true Formula racing.\n\nCatatan Pembaruan Terbaru:\nNitro Pick And Opponent Impact Sound Effect improved\nMinor Bugs Resolved",
+    "version": "29",
+    "price": "Gratis",
+    "rating": "3.8/5 (1,161 ulasan)",
+    "release_notes": "Nitro Pick And Opponent Impact Sound Effect improved\nMinor Bugs Resolved",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:42.670Z",
+    "updated_at": "2026-12-04T00:24:42.670Z",
+    "id": "ios-1565516902",
+    "title": "Formula Real Racing Games 3D",
+    "developer": "Umer Farooq Nazeer Ahmad",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/16/8a/d9168a2b-d10c-aa0d-5467-7a2ab783a6ef/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/0b/f1/b0/0bf1b016-432d-4d04-2933-5306edb5d04e/186f2346-7e20-4407-b3dc-a06c0517ac29_ss2.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/1d/b5/5c/1db55cc9-4f29-fe3a-bb99-9d384ecc9def/5b70556e-8038-420a-861b-991565148b25_ss3.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/a7/22/fd/a722fd12-a148-1fda-7e6c-b6a92d4ed03b/90af3555-9100-408c-b7e0-a03b4ea36eb3_ss4.jpg/406x228bb.jpg"
+    ],
+    "summary": "Welcome to Formula Real Racing Games 3D! Get ready to experience thrilling car stunts on impossible tracks. Choose from a variety of high-speed Formula cars and take on exciting racing missions on mega ramps in the sky.\n\nDrive fast, perform amazing stunts, and conquer challenging obstacles as you race against time. This game is perfect for all racing lovers!\n\nSelect your favorite car, master tricky zigzag tracks, and unlock new cars to become a champion in Formula Real Racing Games 3D. Are you ready for the challenge? Start your engines and race now!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-real-racing-games-3d/id1565516902?uo=4",
+    "description": "Welcome to Formula Real Racing Games 3D! Get ready to experience thrilling car stunts on impossible tracks. Choose from a variety of high-speed Formula cars and take on exciting racing missions on mega ramps in the sky.\n\nDrive fast, perform amazing stunts, and conquer challenging obstacles as you race against time. This game is perfect for all racing lovers!\n\nSelect your favorite car, master tricky zigzag tracks, and unlock new cars to become a champion in Formula Real Racing Games 3D. Are you ready for the challenge? Start your engines and race now!",
+    "version": "2.2",
+    "price": "Gratis",
+    "release_notes": "Minor Glitch Fix",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:41.670Z",
+    "updated_at": "2026-12-04T00:24:41.670Z",
+    "id": "ios-6745425974",
+    "title": "Formula Race: Turbo Car Racing",
+    "developer": "Akbar Ali",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/4f/ff/2e4fff29-e793-c9d4-013e-4c942f125d6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/a4/43/eca443b7-b51f-6d92-81b9-d8b86225e9bf/SS2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/ed/fd/ccedfdeb-15c1-cb44-4ab8-e50f6a2569eb/SS5.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/a3/54/58a35424-bf86-0c04-79aa-169f96244d27/SS3.jpg/320x480bb.jpg"
+    ],
+    "summary": "Get ready to experience the thrill of high-speed racing in Turbo Drift: Formula Car Racer! Jump behind the wheel of a powerful formula race car and drift your way through challenging tracks filled with sharp corners, high-speed straights, and adrenaline-pumping action. Whether you’re a casual gamer or a racing enthusiast, this formula car game offers the perfect blend of realistic physics, smooth controls, and intense competition. Race against AI rivals, master your drifting skills, and unlock new cars as you become the ultimate champion on the track.\n\nStart your engine and feel the rush of intense formula car racing as you drift through sharp corners, overtake opponents, and blaze across realistic tracks at maximum speed. Whether you're mastering hairpin turns or upgrading your turbo engine, every race puts your skills to the test. Experience high-speed racing on real formula-style tracks with precision drifting, responsive controls, and adrenaline-fueled challenges. \n\nFeatures: \n- Realistic car physics.\n- Smooth and responsive drifting controls.\n- Multiple formula cars for race.\n- Easy to play & control.\n- Stunning graphics and HD enviroment.\n- Play Offline as well. \n\nWhether you're a casual driver or a drift king, Turbo Drift: Formula Car Racer brings the thrill of pro racing to your fingertips. Download now and start your engine!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-race-turbo-car-racing/id6745425974?uo=4",
+    "description": "Get ready to experience the thrill of high-speed racing in Turbo Drift: Formula Car Racer! Jump behind the wheel of a powerful formula race car and drift your way through challenging tracks filled with sharp corners, high-speed straights, and adrenaline-pumping action. Whether you’re a casual gamer or a racing enthusiast, this formula car game offers the perfect blend of realistic physics, smooth controls, and intense competition. Race against AI rivals, master your drifting skills, and unlock new cars as you become the ultimate champion on the track.\n\nStart your engine and feel the rush of intense formula car racing as you drift through sharp corners, overtake opponents, and blaze across realistic tracks at maximum speed. Whether you're mastering hairpin turns or upgrading your turbo engine, every race puts your skills to the test. Experience high-speed racing on real formula-style tracks with precision drifting, responsive controls, and adrenaline-fueled challenges. \n\nFeatures: \n- Realistic car physics.\n- Smooth and responsive drifting controls.\n- Multiple formula cars for race.\n- Easy to play & control.\n- Stunning graphics and HD enviroment.\n- Play Offline as well. \n\nWhether you're a casual driver or a drift king, Turbo Drift: Formula Car Racer brings the thrill of pro racing to your fingertips. Download now and start your engine!",
+    "version": "1.2",
+    "price": "Gratis",
+    "release_notes": "Bug Fixed",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:39.670Z",
+    "updated_at": "2026-12-04T00:24:39.670Z",
+    "id": "ios-1535757133",
+    "title": "Mega Ramps- Car Stunts Drive",
+    "developer": "Shaikh M Shaheel Shahzad",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/45/5d/27/455d2747-9bda-a8fb-51af-05869f3a14bc/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/32/0d/7a/320d7ae3-0251-1025-3f85-c887ecf38891/e474a21e-57eb-4443-81cd-b98f387ffa9c_Impossible_Formula_Car_Stunts_2208_x_1242_pixels.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/2d/2f/86/2d2f8632-523f-128e-846c-4c0bcee9eccf/333da314-a465-4120-bb33-bd17ac3f3021_1.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/89/7b/c0/897bc062-ad3a-1ed6-6ffa-17a9245f7afa/1ccf788a-7c05-4475-80db-140b7cff213d_2.png/406x228bb.png"
+    ],
+    "summary": "Get ready for the ultimate Mega Ramps Formula Stunt racing experience! This stunt racing game brings you a heart-pounding adventure filled with adrenaline-pumping stunts, mind-bending tracks, and high-speed action. Are you up for the challenge?\n\nUpgrade your Level With New Cars in this car game drive your modern car on impossible car tracks avoid all types of car hurdles because on minor collision you will fail to pick top track position. Be on top to win impossible tracks tournament with courage and glory. Drive as fast as you can on mid-air car tracks to become a car racing game player with number best of best cars in the racing garage. This game is rich in some realistic sounds of games and best quality crazy cars racing tracks for cars. So be the best and enjoy this new stunts racing simulator on your devices now.\n\nFeatures:\n\n- Multiple challenging Modes\n- Complete Stunts Race within limits To unlock Next Level\n- Colorful Mega ramps with Breathtaking Sky High Views\n- Upgrade your Level With New CarsNumber of challenging Modes\n- Complete Stunts Race within limits To unlock Next Level\n- Colorful Mega ramps with Breathtaking Sky High Views\n- Quality of sounds\n- Upgrade your Level With New Cars\n\nCatatan Pembaruan Terbaru:\n-Easier Gameplay\n-Minor Fixes",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/mega-ramps-car-stunts-drive/id1535757133?uo=4",
+    "description": "Get ready for the ultimate Mega Ramps Formula Stunt racing experience! This stunt racing game brings you a heart-pounding adventure filled with adrenaline-pumping stunts, mind-bending tracks, and high-speed action. Are you up for the challenge?\n\nUpgrade your Level With New Cars in this car game drive your modern car on impossible car tracks avoid all types of car hurdles because on minor collision you will fail to pick top track position. Be on top to win impossible tracks tournament with courage and glory. Drive as fast as you can on mid-air car tracks to become a car racing game player with number best of best cars in the racing garage. This game is rich in some realistic sounds of games and best quality crazy cars racing tracks for cars. So be the best and enjoy this new stunts racing simulator on your devices now.\n\nFeatures:\n\n- Multiple challenging Modes\n- Complete Stunts Race within limits To unlock Next Level\n- Colorful Mega ramps with Breathtaking Sky High Views\n- Upgrade your Level With New CarsNumber of challenging Modes\n- Complete Stunts Race within limits To unlock Next Level\n- Colorful Mega ramps with Breathtaking Sky High Views\n- Quality of sounds\n- Upgrade your Level With New Cars\n\nCatatan Pembaruan Terbaru:\n-Easier Gameplay\n-Minor Fixes",
+    "version": "1.4",
+    "price": "Gratis",
+    "rating": "5.0/5 (1 ulasan)",
+    "release_notes": "-Easier Gameplay\n-Minor Fixes"
+  },
+  {
+    "added_at": "2026-12-04T00:24:38.670Z",
+    "updated_at": "2026-12-04T00:24:38.670Z",
+    "id": "ios-6743790607",
+    "title": "Stunt Bike Parking Game 3d",
+    "developer": "Faisal Hamid Khan",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/fc/97/75fc9793-b2f6-f0d2-6eeb-86e08befb464/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/fb/c6/86fbc694-e929-e787-d139-2e9511c5fcb0/3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/df/a0/e4dfa048-6a5f-27b1-8a43-356615a79b29/1.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/8b/25/008b252e-a555-2a3d-f021-7f9cf22f0a2c/2.jpg/320x480bb.jpg"
+    ],
+    "summary": "Stunt Bike Parking Game 3D is an exciting and challenging game where players can showcase their bike parking skills. Navigate through various obstacles and tight spaces while performing stunts on a powerful stunt bike. The game features realistic 3D graphics, smooth controls, and a variety of challenging levels. Players must park their bike in designated spots without crashing or missing the target. With each level, the difficulty increases, offering new obstacles and exciting challenges. Key features include realistic physics, multiple levels, engaging stunts, and a fun, immersive experience for all players. Perfect for bike enthusiasts and casual gamers alike!\n\nCatatan Pembaruan Terbaru:\nImprove Gameplay.\nFix Minor Issues.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/stunt-bike-parking-game-3d/id6743790607?uo=4",
+    "description": "Stunt Bike Parking Game 3D is an exciting and challenging game where players can showcase their bike parking skills. Navigate through various obstacles and tight spaces while performing stunts on a powerful stunt bike. The game features realistic 3D graphics, smooth controls, and a variety of challenging levels. Players must park their bike in designated spots without crashing or missing the target. With each level, the difficulty increases, offering new obstacles and exciting challenges. Key features include realistic physics, multiple levels, engaging stunts, and a fun, immersive experience for all players. Perfect for bike enthusiasts and casual gamers alike!\n\nCatatan Pembaruan Terbaru:\nImprove Gameplay.\nFix Minor Issues.",
+    "version": "1.2",
+    "price": "Gratis",
+    "rating": "3.4/5 (9 ulasan)",
+    "release_notes": "Improve Gameplay.\nFix Minor Issues.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:37.670Z",
+    "updated_at": "2026-12-04T00:24:37.670Z",
+    "id": "ios-1561376741",
+    "title": "Formula Car Stunts",
+    "developer": "Sundas Ahmed",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/97/95/8a/97958aae-8b27-8254-02b6-74cb38246a77/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/ff/6b/f0/ff6bf072-94a6-37c8-926f-2eee3b631ba6/6ca15b07-9c52-40cf-b17f-80635f55fa10_3.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/76/97/98/76979879-b87a-141c-59eb-48d189414b21/e957bf3e-5050-4a67-a300-3dbfc4a501d9_1.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/51/44/21/51442138-ca18-5a58-44d2-193fbeb597df/f9faf85a-e32e-4fc3-8522-65139b11b91b_2.jpg/406x228bb.jpg"
+    ],
+    "summary": "Get ready to drive high speed formula cars on impossible tracks. Welcome to the latest formula car speed games 2021 in this stunt world.You must have played a lot of formula speed games and impossible car stunt games. These ultimate formula car games are best to practice speed and stunt driving. You need to be a skillful and professional driver to drive on these impossible and crazy stunts on air tracks for fast speed formula racing. Sharpen your driving and racing skills. Formula Car Stunts Racing game provides you with a real driving environment and exciting drifting sights.\n\nIn Formula Car Stunts Racing game 2021, you will burn tire rubbers by drifting cars with real drift cars. There will be stunt jumps and drift races in realistic and intense traffic on impossible racing and driving tracks with impossible stunts with random driving. There will be multiple formula sports cars, formula speed cars and high performance cars. Drive carefully, avoid bumps and take proper turns so that you will get more points and clear all levels successfully. Formula Car Stunts game is a high-end racing game including velocity racers and racing skills.\n\nProfessional drivers drive high performance cars and get boosters by driving formula car stunts on curvy roads like real stunt master game.Perform epic drift stunts and drifting skills like a professional formula stunt car speed drivers. Play all levels with high-end efficiency and professional driving skills. Download and play this amazing stunt car racing game.\n\nFeatures of Formula Car Stunts Racing game:\n\nVarious number of cars with multiple colors\nFormula cars and sports cars\nRealistic features in gameplay\nAmazing sound effects.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/formula-car-stunts/id1561376741?uo=4",
+    "description": "Get ready to drive high speed formula cars on impossible tracks. Welcome to the latest formula car speed games 2021 in this stunt world.You must have played a lot of formula speed games and impossible car stunt games. These ultimate formula car games are best to practice speed and stunt driving. You need to be a skillful and professional driver to drive on these impossible and crazy stunts on air tracks for fast speed formula racing. Sharpen your driving and racing skills. Formula Car Stunts Racing game provides you with a real driving environment and exciting drifting sights.\n\nIn Formula Car Stunts Racing game 2021, you will burn tire rubbers by drifting cars with real drift cars. There will be stunt jumps and drift races in realistic and intense traffic on impossible racing and driving tracks with impossible stunts with random driving. There will be multiple formula sports cars, formula speed cars and high performance cars. Drive carefully, avoid bumps and take proper turns so that you will get more points and clear all levels successfully. Formula Car Stunts game is a high-end racing game including velocity racers and racing skills.\n\nProfessional drivers drive high performance cars and get boosters by driving formula car stunts on curvy roads like real stunt master game.Perform epic drift stunts and drifting skills like a professional formula stunt car speed drivers. Play all levels with high-end efficiency and professional driving skills. Download and play this amazing stunt car racing game.\n\nFeatures of Formula Car Stunts Racing game:\n\nVarious number of cars with multiple colors\nFormula cars and sports cars\nRealistic features in gameplay\nAmazing sound effects.",
+    "version": "1.2",
+    "price": "Gratis",
+    "release_notes": "- Minor Bug Fixed",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:36.670Z",
+    "updated_at": "2026-12-04T00:24:36.670Z",
+    "id": "ios-1508391912",
+    "title": "Stunt Race",
+    "developer": "Maciej Grabowski",
+    "category": "Terbaru",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/67/c8/ce/67c8ce77-5198-a2d0-5de6-2f2d716c1ee2/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/71/8e/cf/718ecfc0-ed47-1a92-4852-23ae7dc6a03f/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/27/7d/35/277d3567-72f1-5af6-70b2-3cd318481e0d/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/7f/93/dc/7f93dc80-26ea-cdc4-1eba-e3933654805a/pr_source.png/392x696bb.png"
+    ],
+    "summary": "Tap to drive and avoid all obstacles!\n\nCatatan Pembaruan Terbaru:\n- Added leaderboards",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/stunt-race/id1508391912?uo=4",
+    "description": "Tap to drive and avoid all obstacles!\n\nCatatan Pembaruan Terbaru:\n- Added leaderboards",
+    "version": "1.2",
+    "price": "Gratis",
+    "rating": "4.6/5 (14 ulasan)",
+    "release_notes": "- Added leaderboards",
+    "lookup_checked": true
+  },
+  {
+    "added_at": "2026-12-04T00:24:35.670Z",
+    "updated_at": "2026-12-04T00:24:35.670Z",
+    "id": "ios-1065474197",
+    "title": "City Car Stunts 2016",
+    "developer": "Tap2Play, LLC (Ticker: TAPM)",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple2/v4/4b/f1/f1/4bf1f1c0-949f-94b5-6959-548a5a743451/pr_source.jpg/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple49/v4/e5/a0/ef/e5a0ef1a-565e-99ea-603e-73336424d1b7/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple49/v4/2b/72/a8/2b72a83d-7e50-3fa7-c3d3-dfb944337941/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/9a/3f/21/9a3f2113-8f3e-2bd4-e63d-dec2acb42306/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Are you ready for the next generation of Car Stunts? Fasten your seat belt and rev the engine: 3D environments present the most challenging stunts! \n\nThis game is a sequel to your previous favorite game Car Stunts 3D, now with new and captivating cars, tricks, and smooth controls! Use nitrous to take huge leaps; ricochet through treacherous loops! You will race through blazing fires, broken bridges, curving pipes, ridiculous ascends, dangerous tunnels and more. Remember, this game requires driving finesse and steel nerves to maneuver the car at blazing speeds! A fun action packed adventure lies ahead. Do not forget to upgrade your ride to help get through the difficult levels.\n\nCity Car Stunts 2016 Features:\n\n•Variety Of Amazing Sport And Stunt Cars\n•Amazingly Beautiful 3D Environments\n•Extremely Precise Driving Simulation\n•Responsive and Intuitive Driving Experience\n•Smooth Controls\n•Engine, Brake and Boost Updates\n•Guaranteed Fun Through Carefully Designed Levels\n•Cool visual and sound effects\n\nLet's see if you can master Car Stunts all over again...this time with a hook!\n\nAbout Tapinator\nTapinator (Ticker: TAPM) designs, develops, and publishes games on mobile platforms. The Company’s portfolio includes over 300 mobile gaming titles that, collectively, have achieved over 400 million downloads. Tapinator is headquartered in New York. For more info, visit Tapinator.com.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/city-car-stunts-2016/id1065474197?uo=4",
+    "description": "Are you ready for the next generation of Car Stunts? Fasten your seat belt and rev the engine: 3D environments present the most challenging stunts! \n\nThis game is a sequel to your previous favorite game Car Stunts 3D, now with new and captivating cars, tricks, and smooth controls! Use nitrous to take huge leaps; ricochet through treacherous loops! You will race through blazing fires, broken bridges, curving pipes, ridiculous ascends, dangerous tunnels and more. Remember, this game requires driving finesse and steel nerves to maneuver the car at blazing speeds! A fun action packed adventure lies ahead. Do not forget to upgrade your ride to help get through the difficult levels.\n\nCity Car Stunts 2016 Features:\n\n•Variety Of Amazing Sport And Stunt Cars\n•Amazingly Beautiful 3D Environments\n•Extremely Precise Driving Simulation\n•Responsive and Intuitive Driving Experience\n•Smooth Controls\n•Engine, Brake and Boost Updates\n•Guaranteed Fun Through Carefully Designed Levels\n•Cool visual and sound effects\n\nLet's see if you can master Car Stunts all over again...this time with a hook!\n\nAbout Tapinator\nTapinator (Ticker: TAPM) designs, develops, and publishes games on mobile platforms. The Company’s portfolio includes over 300 mobile gaming titles that, collectively, have achieved over 400 million downloads. Tapinator is headquartered in New York. For more info, visit Tapinator.com.",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "4.4/5 (92 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:30.670Z",
+    "updated_at": "2026-12-04T00:24:30.670Z",
+    "id": "ios-1129703934",
+    "title": "Offroad Stunt Car Drive 3d",
+    "developer": "Aqeel Anjum",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple18/v4/39/eb/39/39eb3974-33e6-3766-57ca-8f0629749df6/pr_source.jpg/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple18/v4/a6/15/4c/a6154c74-1303-a5db-6d0c-2e8b77fd682b/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple18/v4/2f/1f/32/2f1f3238-ce3b-5b0e-022e-fa45a1e53098/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple30/v4/0a/1a/f0/0a1af01f-7ebd-8f59-3065-6e8968a0ad2c/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Try to survive in the most stimulating stunt arena! Try stunt racing with Offroad Stunt Car Drive 3d. Get ready for an adrenaline rush stunt driving. Take massive jumps, mid-air hoops and 360 flips over the spiral roadways and outlandish maneuvers. Do crazy car stunts and Master the stuntman skills. Rev the autocar engine and blow your mind with crazy fantasy stunts.\nUse Nitro to take huge leaps; ricochet through treacherous loops. Let’s do a lot in sports car racing. Show top skills of steering control in Offroad car stunt. Slide, flip and Jump over the Off-road tracks! Meet this stunt car challenge.\n\nInitiate your stunt car and go for crazy car stunts. An essential requirement to win this title is to control car balance completely. Pick N2O powerups to boost your extreme car driving. Tap nitro button, make nitro flames and take a fast & furious offroad drive.\nExperience stunt car simulation with roll-overs, 360 twists and turns and Boost air race using nitro power.\nInstall car racing simulator and live the real 3d stunt life of a crazy driver. With high fidelity graphics and one of stunt race addictive gameplay, enjoy endless fun. Enjoy cool slow-motion jump cinematic animations.\nIn Offroad Stunt Car Drive 3d, Make your history at astonishing tracks, perilous landscapes, and spectacular loops.\n\nInstall Offroad Stunt Car Drive 3d and take insane jumps on outlandish courses with ludicrous speed.\n\n+ Join the world of crazy car stunts to perform risky extreme stunts.\n+ Manic car handling with outrageous jet physics.\n+ Easy to learn physics controls and mechanics.\n+ Use reset button in case of collision and overturn.\n+ Pick & tap nitro to get a fast & furious off road drive.\n+ Responsive and Intuitive crazy car stunts experience.\n+ Cool slow-motion jump cinematic animations.\n+ Easy and smooth drive controls (steering wheel, tilt, arrows).\n+ Golden chance to become stunt driving expert and master each game mode.\n+ Avoid swerve at the car racing tracks and reach the target line.\n\nGrant your precious time and rate our game. Report any bug/issue. You can visit us on\n- Website | www.thegameobject.com\n- Facebook | www.facebook.com/gameobject\n- Twitter | www.twitter.com/thegameobject\n- Pinterest | www.pinterest.com/gameobject",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/offroad-stunt-car-drive-3d/id1129703934?uo=4",
+    "description": "Try to survive in the most stimulating stunt arena! Try stunt racing with Offroad Stunt Car Drive 3d. Get ready for an adrenaline rush stunt driving. Take massive jumps, mid-air hoops and 360 flips over the spiral roadways and outlandish maneuvers. Do crazy car stunts and Master the stuntman skills. Rev the autocar engine and blow your mind with crazy fantasy stunts.\nUse Nitro to take huge leaps; ricochet through treacherous loops. Let’s do a lot in sports car racing. Show top skills of steering control in Offroad car stunt. Slide, flip and Jump over the Off-road tracks! Meet this stunt car challenge.\n\nInitiate your stunt car and go for crazy car stunts. An essential requirement to win this title is to control car balance completely. Pick N2O powerups to boost your extreme car driving. Tap nitro button, make nitro flames and take a fast & furious offroad drive.\nExperience stunt car simulation with roll-overs, 360 twists and turns and Boost air race using nitro power.\nInstall car racing simulator and live the real 3d stunt life of a crazy driver. With high fidelity graphics and one of stunt race addictive gameplay, enjoy endless fun. Enjoy cool slow-motion jump cinematic animations.\nIn Offroad Stunt Car Drive 3d, Make your history at astonishing tracks, perilous landscapes, and spectacular loops.\n\nInstall Offroad Stunt Car Drive 3d and take insane jumps on outlandish courses with ludicrous speed.\n\n+ Join the world of crazy car stunts to perform risky extreme stunts.\n+ Manic car handling with outrageous jet physics.\n+ Easy to learn physics controls and mechanics.\n+ Use reset button in case of collision and overturn.\n+ Pick & tap nitro to get a fast & furious off road drive.\n+ Responsive and Intuitive crazy car stunts experience.\n+ Cool slow-motion jump cinematic animations.\n+ Easy and smooth drive controls (steering wheel, tilt, arrows).\n+ Golden chance to become stunt driving expert and master each game mode.\n+ Avoid swerve at the car racing tracks and reach the target line.\n\nGrant your precious time and rate our game. Report any bug/issue. You can visit us on\n- Website | www.thegameobject.com\n- Facebook | www.facebook.com/gameobject\n- Twitter | www.twitter.com/thegameobject\n- Pinterest | www.pinterest.com/gameobject",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "3.8/5 (4 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:29.670Z",
+    "updated_at": "2026-12-04T00:24:29.670Z",
+    "id": "ios-1239395492",
+    "title": "Impossible Mega Ramp Drive",
+    "developer": "Timuz",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/9d/63/1a9d63a1-b74e-d55a-becd-904f1df9a07d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/d0/bd/97d0bdef-73d3-ebae-4265-57cafdfa8348/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/bd/f1/73bdf1d4-c547-4ca7-6501-daa21f438227/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/25/d2/5225d2dc-3a94-d22e-d143-6c00a44324bf/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Get ready for extreme stunt action in Impossible Mega Ramp Car Driving Simulator! Experience the thrill of racing across sky-high impossible tracks with powerful cars, daring jumps, and gravity-defying mega ramp stunts. This is not just another racing game — it’s a true test of your driving skills and reflexes.\n\nTake control of supercars, sports cars, and muscle cars as you perform impossible stunts on narrow paths, sharp turns, and mega ramps suspended high in the sky. Every level is designed to push your limits with dangerous tracks, multiple missions, and adrenaline-filled challenges.\n\nWith realistic car physics, smooth controls, and stunning graphics, this mega ramp car game gives you the most immersive stunt driving experience. Complete missions, unlock new cars, and prove you are the ultimate stunt driver.\n\nGame Features:\n\n- Ultra-realistic car driving simulator.\n- Impossible mega ramp stunt tracks.\n- Unlock and drive powerful supercars & muscle cars.\n- Smooth controls with addictive stunt gameplay.\n- Multiple challenging missions & levels.\n- Play offline anytime, anywhere.\n\nDownload Impossible Mega Ramp Car Driving Simulator now and experience the most exciting stunt car racing game. Buckle up, hit the ramp, and dominate the sky roads!\n\nCatatan Pembaruan Terbaru:\nBug Fix\nUI Improved\nAds Update",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/impossible-mega-ramp-drive/id1239395492?uo=4",
+    "description": "Get ready for extreme stunt action in Impossible Mega Ramp Car Driving Simulator! Experience the thrill of racing across sky-high impossible tracks with powerful cars, daring jumps, and gravity-defying mega ramp stunts. This is not just another racing game — it’s a true test of your driving skills and reflexes.\n\nTake control of supercars, sports cars, and muscle cars as you perform impossible stunts on narrow paths, sharp turns, and mega ramps suspended high in the sky. Every level is designed to push your limits with dangerous tracks, multiple missions, and adrenaline-filled challenges.\n\nWith realistic car physics, smooth controls, and stunning graphics, this mega ramp car game gives you the most immersive stunt driving experience. Complete missions, unlock new cars, and prove you are the ultimate stunt driver.\n\nGame Features:\n\n- Ultra-realistic car driving simulator.\n- Impossible mega ramp stunt tracks.\n- Unlock and drive powerful supercars & muscle cars.\n- Smooth controls with addictive stunt gameplay.\n- Multiple challenging missions & levels.\n- Play offline anytime, anywhere.\n\nDownload Impossible Mega Ramp Car Driving Simulator now and experience the most exciting stunt car racing game. Buckle up, hit the ramp, and dominate the sky roads!\n\nCatatan Pembaruan Terbaru:\nBug Fix\nUI Improved\nAds Update",
+    "version": "1.6",
+    "price": "Gratis",
+    "rating": "5.0/5 (3 ulasan)",
+    "release_notes": "Bug Fix\nUI Improved\nAds Update",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:28.670Z",
+    "updated_at": "2026-12-04T00:24:28.670Z",
+    "id": "ios-1498033743",
+    "title": "ATV Quad Bike Stunt Games",
+    "developer": "InfoSoft NI Ltd.",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/ec/4f/c0/ec4fc0ca-cde5-f5aa-3bba-36a1448b1c23/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/78/08/9e/78089e67-722c-7368-9ae5-767944598988/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/8a/09/dd/8a09dd48-be42-c308-4127-e8ec1c84645b/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/da/fd/00/dafd001d-10f6-8429-0904-4d4fe74ea6cc/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "BE THE KING OF EXTREME BMX QUAD BIKE RACING! TRY YOUR MTB MADNES SKILLS ON 4X4 ATV QUAD BIKE RIDING GAMES. As a Quad Bike simulator Moto Rider test, MTB Downhill Freestyle pro impossible stunts and crazy tricks waiting for you in Offroad Mania ATV 4X4 Quad Bike Racing Games 3D drift Motorcycle games! Get ready for ride, jumps on super 4X4 ATV quad bikes on offroad dusty trail blazing through the desert bike racing! Infosoft brings a new brand driving car racing game of 4wd 4X4 ATV Quad Bike Driving on offroad and Dirt mountain tracks with adventurous challenging missions.\n\nATV Quad Bike Race Stunt Rider Features:\n\n• Addictive & fun quad games for pro endless bike riders\n• Console HD & 3D Graphics with smooth Monster Quad Bike Controls\n• Advanced 4X4 ATV 4 wheels drive ATV Physics\n• Multiple quad biking levels for driving ATV Quad bike racer\n• Xtreme 4X4 offroad tracks\n• Beautiful hill environments\n\nCatatan Pembaruan Terbaru:\nVisuals improved.\nControls Optimization.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/atv-quad-bike-stunt-games/id1498033743?uo=4",
+    "description": "BE THE KING OF EXTREME BMX QUAD BIKE RACING! TRY YOUR MTB MADNES SKILLS ON 4X4 ATV QUAD BIKE RIDING GAMES. As a Quad Bike simulator Moto Rider test, MTB Downhill Freestyle pro impossible stunts and crazy tricks waiting for you in Offroad Mania ATV 4X4 Quad Bike Racing Games 3D drift Motorcycle games! Get ready for ride, jumps on super 4X4 ATV quad bikes on offroad dusty trail blazing through the desert bike racing! Infosoft brings a new brand driving car racing game of 4wd 4X4 ATV Quad Bike Driving on offroad and Dirt mountain tracks with adventurous challenging missions.\n\nATV Quad Bike Race Stunt Rider Features:\n\n• Addictive & fun quad games for pro endless bike riders\n• Console HD & 3D Graphics with smooth Monster Quad Bike Controls\n• Advanced 4X4 ATV 4 wheels drive ATV Physics\n• Multiple quad biking levels for driving ATV Quad bike racer\n• Xtreme 4X4 offroad tracks\n• Beautiful hill environments\n\nCatatan Pembaruan Terbaru:\nVisuals improved.\nControls Optimization.",
+    "version": "1.4",
+    "price": "Gratis",
+    "rating": "4.2/5 (9 ulasan)",
+    "release_notes": "Visuals improved.\nControls Optimization.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:27.670Z",
+    "updated_at": "2026-12-04T00:24:27.670Z",
+    "id": "ios-1592481371",
+    "title": "Super Hero Driving School",
+    "developer": "BoomBit, Inc.",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/2f/82/94/2f82945c-6669-43e1-a002-fd30df8c20ed/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ac/45/8c/ac458c27-f732-a871-3be4-a9912c2eef40/f8925a33-83a7-4006-923b-20a4eb9b8256_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a7/0a/9c/a70a9c49-72b8-de1e-98ea-cf3a1805f3b4/f559d218-a9a2-4bd6-a7c2-53dadd733c8c_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/6f/eb/e6/6febe6d6-dc9c-8379-99a9-492ec26005e1/7c546a5d-1fce-4ae4-82ec-b5ab3475ebac_4.png/392x696bb.png"
+    ],
+    "summary": "It’s a bird! No, it’s a plane! Or maybe a car? What the hell is that thing? I want to drive this right now! \n\nIf you ever feel this way when seeing some of your favourite super hero vehicles, you’re in the right place! \n\nSo buckle up and prepare for super fun times in Super Hero Driving School. Because even heroes need a driving licence, you know! \n\nDrive, and fly unique super hero vehicles and perform stunts like never before. Unlock multiple crazy and colorful tracks that will put your driving skills to the test, believe me. And be careful, because super heroes can have super crashes! :D\n\nCatatan Pembaruan Terbaru:\nCheck out NEW Amazing Levels and Vehicles!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/super-hero-driving-school/id1592481371?uo=4",
+    "description": "It’s a bird! No, it’s a plane! Or maybe a car? What the hell is that thing? I want to drive this right now! \n\nIf you ever feel this way when seeing some of your favourite super hero vehicles, you’re in the right place! \n\nSo buckle up and prepare for super fun times in Super Hero Driving School. Because even heroes need a driving licence, you know! \n\nDrive, and fly unique super hero vehicles and perform stunts like never before. Unlock multiple crazy and colorful tracks that will put your driving skills to the test, believe me. And be careful, because super heroes can have super crashes! :D\n\nCatatan Pembaruan Terbaru:\nCheck out NEW Amazing Levels and Vehicles!",
+    "version": "0.7.0",
+    "price": "Gratis",
+    "rating": "4.1/5 (791 ulasan)",
+    "release_notes": "Check out NEW Amazing Levels and Vehicles!",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:25.670Z",
+    "updated_at": "2026-12-04T00:24:25.670Z",
+    "id": "ios-1587321298",
+    "title": "Jump into the Plane",
+    "developer": "BoomBit, Inc.",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/45/93/824593e4-20f6-977f-d7ab-c68d9b86c7b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/e1/75/70/e1757015-c9d0-7c60-4c87-e66ed6e60eff/5ec52ced-0c98-4ac1-a291-409eafcf19f7_2208x1242_next_ios.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/ac/21/51/ac215161-9409-0c63-186a-91e68920f33f/51e3f905-30c3-4d1c-895b-0060a7979ff1_2208x1242_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/4f/e9/3f/4fe93fbf-c028-63ec-e527-7c6a3d691ea4/623922a5-da2c-480a-8e63-d5c8ade3f08c_2208x1242_1.jpg/392x696bb.jpg"
+    ],
+    "summary": "Have you ever wanted to feel like a super agent performing spectacular stunts? Have you ever been late on a plane and had no time left to park your car and run for the check in? And you were wandering: Why can’t I just park my car inside a plane? Are you a little bit insane? \n\nWhatever your answers are, we don’t care… We just want you to play our game because it’s just freakin awesome. It’s so awesome it should be pointed out as a definition of the term “AWESOME” in all dictionaries around the world. Because let’s be honest. Point one crazier or more fun thing to do in a car than driving it with a rocket booster directly into a cargo hold of a flying plane! Ok, there might be a few better things to do in a car, but! This is for sure one of the best! Trust us! \n\nAnyway! Buckle up and put the pedal to the metal because it’s gonna get nasty! Dozens of cars, planes and crazy locations to explore. And remember, timing is crucial here! One second less and you're gone! So hurry! You’ve got a plane to catch!\n\nCatatan Pembaruan Terbaru:\nImprovements and minor fixes.\nMore updates coming soon.\n\nThanks for playing!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/jump-into-the-plane/id1587321298?uo=4",
+    "description": "Have you ever wanted to feel like a super agent performing spectacular stunts? Have you ever been late on a plane and had no time left to park your car and run for the check in? And you were wandering: Why can’t I just park my car inside a plane? Are you a little bit insane? \n\nWhatever your answers are, we don’t care… We just want you to play our game because it’s just freakin awesome. It’s so awesome it should be pointed out as a definition of the term “AWESOME” in all dictionaries around the world. Because let’s be honest. Point one crazier or more fun thing to do in a car than driving it with a rocket booster directly into a cargo hold of a flying plane! Ok, there might be a few better things to do in a car, but! This is for sure one of the best! Trust us! \n\nAnyway! Buckle up and put the pedal to the metal because it’s gonna get nasty! Dozens of cars, planes and crazy locations to explore. And remember, timing is crucial here! One second less and you're gone! So hurry! You’ve got a plane to catch!\n\nCatatan Pembaruan Terbaru:\nImprovements and minor fixes.\nMore updates coming soon.\n\nThanks for playing!",
+    "version": "0.13.0",
+    "price": "Gratis",
+    "rating": "4.3/5 (1,740 ulasan)",
+    "release_notes": "Improvements and minor fixes.\nMore updates coming soon.\n\nThanks for playing!",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:24.670Z",
+    "updated_at": "2026-12-04T00:24:24.670Z",
+    "id": "ios-6447238927",
+    "title": "Prado Off Road 4x4 Driving Sim",
+    "developer": "Gul Hassan",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/73/28/96732861-373d-246f-021b-a8ce69939e16/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/13/69/f41369e6-73c5-a5db-c52b-fec66f0c155b/352a0650-3f06-4ec3-84fe-cece2a287d85_1.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/51/63/6b5163b5-827f-e1f8-319a-fe45a0688e26/4f1250db-21da-42de-a753-02d48d9d150a_2.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/d6/14/17d6144a-9367-087e-7700-f2b99a4882ed/1a5a1611-5cf8-46cd-af8d-106ddf126113_2208.jpg/406x228bb.jpg"
+    ],
+    "summary": "Prado Off Road 4x4 Driving Simulator is very addictive and an ultimate SUV truck driving and stunt game with realistic car racing stunts simulator. So are you ready for the race in rugged muddy environments and test your driving skills\n\nAmazing detailed HD graphics, a huge selection of 4x4 SUV trucks, real driving tested physics, endless upgrades & customization, and a lot of off-road racing stunt challenges! Get the maximum realistic off-road racing stunt experience now.\n\nPrado Off Road 4x4 Driving Stunt Racing Simulator features:\n- High-Definition HD graphics & Realistic Car Driving Racing Stunt experience\n- Big Choice of 4x4 SUV trucks & other vehicles with different driving mechanics\n- Endless upgrades & car customization\n- Real world cars, SUV & trucks to choose from\n- User Friendly & Easy to use in-game features\n- A lot of off-road stunt and racing challenges\n- Various extreme obstacles in the best 4x4 SUV off road game Simulator.\n\nPrado Off Road 4x4 Driving Simulator is an amazing driving and racing open road Mud SUV truck Off Road simulator for fans of Off-Road Extreme Driving Games, 4x4 Stunts, Off-road Challenges, Prado Driving Games, and other off road mudding games. Extreme dirt SUV off road racing awaits you in this epic off-roading car simulator truck Prado Off road game!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/prado-off-road-4x4-driving-sim/id6447238927?uo=4",
+    "description": "Prado Off Road 4x4 Driving Simulator is very addictive and an ultimate SUV truck driving and stunt game with realistic car racing stunts simulator. So are you ready for the race in rugged muddy environments and test your driving skills\n\nAmazing detailed HD graphics, a huge selection of 4x4 SUV trucks, real driving tested physics, endless upgrades & customization, and a lot of off-road racing stunt challenges! Get the maximum realistic off-road racing stunt experience now.\n\nPrado Off Road 4x4 Driving Stunt Racing Simulator features:\n- High-Definition HD graphics & Realistic Car Driving Racing Stunt experience\n- Big Choice of 4x4 SUV trucks & other vehicles with different driving mechanics\n- Endless upgrades & car customization\n- Real world cars, SUV & trucks to choose from\n- User Friendly & Easy to use in-game features\n- A lot of off-road stunt and racing challenges\n- Various extreme obstacles in the best 4x4 SUV off road game Simulator.\n\nPrado Off Road 4x4 Driving Simulator is an amazing driving and racing open road Mud SUV truck Off Road simulator for fans of Off-Road Extreme Driving Games, 4x4 Stunts, Off-road Challenges, Prado Driving Games, and other off road mudding games. Extreme dirt SUV off road racing awaits you in this epic off-roading car simulator truck Prado Off road game!",
+    "version": "31",
+    "price": "Gratis",
+    "rating": "4.3/5 (16 ulasan)",
+    "release_notes": "Bugs Fixes",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:23.670Z",
+    "updated_at": "2026-12-04T00:24:23.670Z",
+    "id": "ios-6476513356",
+    "title": "Extreme Formula Car Stunt Game",
+    "developer": "Faiza Dilawar Dilawar Hussain",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1c/6c/e5/1c6ce558-4a00-e30c-df4d-792dc8282e51/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/b0/45/54/b0455431-77ec-33dd-7db4-e283e97d892b/0bf5e9f9-cd3c-467d-b46c-9d41be50ca86_5.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/37/25/83/37258384-0beb-a2a6-a115-b7cd36bb9a1e/1e493f34-01d0-47b7-a211-7618c4137d04_1.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/3f/ec/e4/3fece49a-0624-16a7-6717-97287b3183e3/7165eb96-6729-4f2f-8a40-19008861fcff_3.jpg/406x228bb.jpg"
+    ],
+    "summary": "Choose your favorite formula car and control the speed behind your wheel to dive into the extreme fun of ultimate stunts on impossible mega ramps tracks. Complete the interesting and different challenging missions to hone your skills in car games 2024. Boost up your powers by completing the stunt challenges on impossible tracks with different environments and winning the different titles of mega ramp stunt driving games. Hurry to beat the finish line with dangerous stunts to win the exciting rewards and to qualify for the next challenging missions.\n\nChallenge the impossible in the mega ramp formula car stunt game. Launch off dizzying ramps, showcase your audacious moves, and rewrite the rulebook of driving stunts. Buckle up for a pulse-pounding adventure in an extreme formula car stunt game. Race, jump, flip, and challenge your limits in a quest for extreme supremacy. Elevate your driving skills to epic proportions with an extreme formula car stunt game. Soar through the skies, perform intricate tricks, and immerse yourself in the world of extreme stunts.\n\nOur new car stunts game with impossible stunts challenges will fulfill your gt car stunt game needs. These games are very small in size and take very less memory on your phone.\n\nIf you want to play free formula car stunts game with very less ads and very small in size then Download Now !",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/extreme-formula-car-stunt-game/id6476513356?uo=4",
+    "description": "Choose your favorite formula car and control the speed behind your wheel to dive into the extreme fun of ultimate stunts on impossible mega ramps tracks. Complete the interesting and different challenging missions to hone your skills in car games 2024. Boost up your powers by completing the stunt challenges on impossible tracks with different environments and winning the different titles of mega ramp stunt driving games. Hurry to beat the finish line with dangerous stunts to win the exciting rewards and to qualify for the next challenging missions.\n\nChallenge the impossible in the mega ramp formula car stunt game. Launch off dizzying ramps, showcase your audacious moves, and rewrite the rulebook of driving stunts. Buckle up for a pulse-pounding adventure in an extreme formula car stunt game. Race, jump, flip, and challenge your limits in a quest for extreme supremacy. Elevate your driving skills to epic proportions with an extreme formula car stunt game. Soar through the skies, perform intricate tricks, and immerse yourself in the world of extreme stunts.\n\nOur new car stunts game with impossible stunts challenges will fulfill your gt car stunt game needs. These games are very small in size and take very less memory on your phone.\n\nIf you want to play free formula car stunts game with very less ads and very small in size then Download Now !",
+    "version": "1.0",
+    "price": "Gratis",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:20.670Z",
+    "updated_at": "2026-12-04T00:24:20.670Z",
+    "id": "ios-1495949121",
+    "title": "GT Car Racing Stunt Drive",
+    "developer": "Abid Nadeem",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/18/5b/00/185b00f5-b1bd-2fd6-71cb-3efd011a4bfa/AppIcon-0-0-1x_U007emarketing-0-0-0-9-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e6/35/35/e63535b0-0a48-2996-bada-359a4bfb2bb5/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/8d/ee/51/8dee5130-6a6b-89de-8b67-ea8548577dd6/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/03/ae/7d/03ae7d5a-65d0-8d2f-ad1b-a1ef92af92f7/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Drive the exciting GT cars in this stunt racing GT games 2020. Each of GT Racing car is equipped with unique specifications and speed to dispense the best car racing games experience. Complete each level to earn some points and unlock all the exciting with cool GT Stunt Racing cars to have endless GT drive fun. Sharpen your Sports car racing game expertise and Impossible stunts skills on Sky High Tracks. Drive Fearlessly and perform Extreme speed stunts and car drifting with impossible stunt race. Get the Extreme Gt car racing experience and set new racing stunts record to show the racing world you are the real boss of car racing simulator games.  Drive Impossible stunt cars and GT Car Racing stunt game through the extreme racing track and reach to the finish line in given time to win the level and earn points to unlock other sports racing cars. Nitro boosters are placed at various places to help you drive fast on impossible stunts and impossible tracks.  \nGT Car Racing Stunt Driving Adventure Game 2020 Features:  \n• Amazing High-Resolution graphics \n• Complete range of Extreme GT Stunts Racing cars for fast racing \n• Different Tracks and levels with Impossible Stunts, Impossible tracks, High Jumps levels, Sky High Tracks with Mega ramps and strong Curves \n• Challenging missions to test your Extreme GT Car Racing expertise \n• Realistic and high physics car controls \n• Attractive Sounds\n\nCatatan Pembaruan Terbaru:\n- Bugs Fixing\n- Ads Updation",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/gt-car-racing-stunt-drive/id1495949121?uo=4",
+    "description": "Drive the exciting GT cars in this stunt racing GT games 2020. Each of GT Racing car is equipped with unique specifications and speed to dispense the best car racing games experience. Complete each level to earn some points and unlock all the exciting with cool GT Stunt Racing cars to have endless GT drive fun. Sharpen your Sports car racing game expertise and Impossible stunts skills on Sky High Tracks. Drive Fearlessly and perform Extreme speed stunts and car drifting with impossible stunt race. Get the Extreme Gt car racing experience and set new racing stunts record to show the racing world you are the real boss of car racing simulator games.  Drive Impossible stunt cars and GT Car Racing stunt game through the extreme racing track and reach to the finish line in given time to win the level and earn points to unlock other sports racing cars. Nitro boosters are placed at various places to help you drive fast on impossible stunts and impossible tracks.  \nGT Car Racing Stunt Driving Adventure Game 2020 Features:  \n• Amazing High-Resolution graphics \n• Complete range of Extreme GT Stunts Racing cars for fast racing \n• Different Tracks and levels with Impossible Stunts, Impossible tracks, High Jumps levels, Sky High Tracks with Mega ramps and strong Curves \n• Challenging missions to test your Extreme GT Car Racing expertise \n• Realistic and high physics car controls \n• Attractive Sounds\n\nCatatan Pembaruan Terbaru:\n- Bugs Fixing\n- Ads Updation",
+    "version": "1.0.1",
+    "price": "Gratis",
+    "rating": "5.0/5 (2 ulasan)",
+    "release_notes": "- Bugs Fixing\n- Ads Updation",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:19.670Z",
+    "updated_at": "2026-12-04T00:24:19.670Z",
+    "id": "ios-1349201807",
+    "title": "Police Drift Car Driving",
+    "developer": "MH Production",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/eb/e6/c2/ebe6c237-65b1-ad56-3c38-c43040aade85/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/48/fb/d8/48fbd859-30b6-0d20-0e71-2e0e97f6ccf7/3c2317ac-8177-4e13-baea-055cb529f891_1.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/76/3d/38/763d3897-55ac-41a9-a703-91dfd58c1441/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/6e/79/86/6e7986a0-a851-2c1e-acb9-862e3d340561/pr_source.png/406x228bb.png"
+    ],
+    "summary": "Take control of some amazing police drift cars (speed car, SUV and 4x4) in a huge driving environment ready to explore, with a big city, forests, canyons, hills and mountains : more than 16 km² of area and 30 km of roads !\nDrive fast and drift hard on 8 amazing different tracks.\n\n!! Police Drift Car Driving Simulator contains 24 free levels !!\nIt is the latest and one of the best police car drifting simulators!\n\nMake your choice between city cars, offroad cars, and speed cars.\nCustomize them with brush and decals, then change tire, wheel, smoke colors, and more...\nDrift in a whole city with realistic and intense traffic, and try 8 tracks to pull off super long drifts.\nComplete tons of missions to become a professional drifter and a good cop !\n\nThe city is very big with real traffic cars, buildings, houses, bridges and traffic lights.\nDrive around and see the sights like rivers and lakes, an ancient Japanese temple, airport with other aircrafts and planes, secluded houses and farms, ruins, a camping place, and more...\nThe road system are also very dense, from highways and 2x2 lanes, to very small road of mountains, with hill climb.\n\nFeatures :\n- Hugely open world driving simulator with city, construction, dockyard environments... filled with wide open roads, mountains, hills and forests\n- Miles of roads to drift and drive on and do stunt jumps\n- Full customization for police cop cars\n- Dynamic traffic with real and intense traffic AI \n- Realistic driving simulator, ultimate driving experience\n- Realistic drifting physics\n- High quality vehicles\n- Dynamic camera angles\n- Easy to play driving controls, use touch, wheel and tilt controls!\n\nYou can adjust the quality button to play without lag.\n\nShow off your amazing drifting and car driving skills, perform awesome car stunts in one of the best free car driving simulators available!\n\nThis game offers massive open world for the best car driving simulator game experience! Race, drift, crash, jump, and flip around huge detailed open city, perform tricks and stunts, and have fun! The most realistic and extreme car driving game you'll ever experience, Police Drift Car Driving Simulator !\n\nCatatan Pembaruan Terbaru:\n- Added new vehicles\n- Added new tracks\n- Minor bug fixes\n- Game balancing",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/police-drift-car-driving/id1349201807?uo=4",
+    "description": "Take control of some amazing police drift cars (speed car, SUV and 4x4) in a huge driving environment ready to explore, with a big city, forests, canyons, hills and mountains : more than 16 km² of area and 30 km of roads !\nDrive fast and drift hard on 8 amazing different tracks.\n\n!! Police Drift Car Driving Simulator contains 24 free levels !!\nIt is the latest and one of the best police car drifting simulators!\n\nMake your choice between city cars, offroad cars, and speed cars.\nCustomize them with brush and decals, then change tire, wheel, smoke colors, and more...\nDrift in a whole city with realistic and intense traffic, and try 8 tracks to pull off super long drifts.\nComplete tons of missions to become a professional drifter and a good cop !\n\nThe city is very big with real traffic cars, buildings, houses, bridges and traffic lights.\nDrive around and see the sights like rivers and lakes, an ancient Japanese temple, airport with other aircrafts and planes, secluded houses and farms, ruins, a camping place, and more...\nThe road system are also very dense, from highways and 2x2 lanes, to very small road of mountains, with hill climb.\n\nFeatures :\n- Hugely open world driving simulator with city, construction, dockyard environments... filled with wide open roads, mountains, hills and forests\n- Miles of roads to drift and drive on and do stunt jumps\n- Full customization for police cop cars\n- Dynamic traffic with real and intense traffic AI \n- Realistic driving simulator, ultimate driving experience\n- Realistic drifting physics\n- High quality vehicles\n- Dynamic camera angles\n- Easy to play driving controls, use touch, wheel and tilt controls!\n\nYou can adjust the quality button to play without lag.\n\nShow off your amazing drifting and car driving skills, perform awesome car stunts in one of the best free car driving simulators available!\n\nThis game offers massive open world for the best car driving simulator game experience! Race, drift, crash, jump, and flip around huge detailed open city, perform tricks and stunts, and have fun! The most realistic and extreme car driving game you'll ever experience, Police Drift Car Driving Simulator !\n\nCatatan Pembaruan Terbaru:\n- Added new vehicles\n- Added new tracks\n- Minor bug fixes\n- Game balancing",
+    "version": "1.1",
+    "price": "Gratis",
+    "rating": "4.0/5 (1,087 ulasan)",
+    "release_notes": "- Added new vehicles\n- Added new tracks\n- Minor bug fixes\n- Game balancing",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:17.670Z",
+    "updated_at": "2026-12-04T00:24:17.670Z",
+    "id": "ios-1455306398",
+    "title": "Mini Car Racing Stunt Game Rc",
+    "developer": "Monster Games Productions",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b3/df/2a/b3df2a8b-37ea-f24d-b29b-0f24e8da4528/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/93/56/01935633-aebe-99f0-a81c-5bad1bebf70f/1.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/d3/63/d3d36350-25a7-2d4d-4ce0-a217f81c5881/2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/25/6e/fa256e70-9c5f-27f9-65d4-fe207014fc25/3.jpg/320x480bb.jpg"
+    ],
+    "summary": "Are you a big fan of mini car racing games? Then wait no more, mini car racer: extreme traffic adventure racing 3d is the best game for you where you can drive your toy mini car beneath the city highway traffic like a crazy racer. So prepare yourself to get behind the steering wheel of mini car and literally enjoy the ultimate highway racing in extreme conditions. This RC car racing will give you the amazing and most satisfying traffic race experience which you would never learn in any mini toy car games. So take control of your rc car and prove yourself to be the king of mini car racing.\n\nThis rc car racing game is starting on the endless and busy city roads, so you will have to be very careful while driving your toy car and make sure not to collide high-speed racing cars. Because heavy traffic vehicles may hit you. Only experienced and professional crazy racer can perfectly avoid all the vehicles on the road. Show yourself to be experienced enough to face all exciting challenges in this rc car racing fever of traffic race. This is the most stunning city car racing of highway traffic racers on asphalt roads of endless tracks. Every mode of this rc car game would be a new experience and each mode has its own attraction, feeling and atmosphere. Drive rc cars among complex heavy traffic vehicles on the roads to be a real rc racer in this real highway racing.\n\nMini Car Racing: RC Car Games Features:\n-Breathtaking visuals and amazing cars\n-More coins to unlock and upgrade \n-Customize your cars \n-More racing scence to choose \n-HD graphics\n-Realistic car racing feeling\n-Super fast speed\n\nCatatan Pembaruan Terbaru:\n- New Garage Look\n- New Stunt Mode added\n- Car Controls improved\n- Game Graphics improved \n- Performance improved\n- Gameplay issues resolved",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/mini-car-racing-stunt-game-rc/id1455306398?uo=4",
+    "description": "Are you a big fan of mini car racing games? Then wait no more, mini car racer: extreme traffic adventure racing 3d is the best game for you where you can drive your toy mini car beneath the city highway traffic like a crazy racer. So prepare yourself to get behind the steering wheel of mini car and literally enjoy the ultimate highway racing in extreme conditions. This RC car racing will give you the amazing and most satisfying traffic race experience which you would never learn in any mini toy car games. So take control of your rc car and prove yourself to be the king of mini car racing.\n\nThis rc car racing game is starting on the endless and busy city roads, so you will have to be very careful while driving your toy car and make sure not to collide high-speed racing cars. Because heavy traffic vehicles may hit you. Only experienced and professional crazy racer can perfectly avoid all the vehicles on the road. Show yourself to be experienced enough to face all exciting challenges in this rc car racing fever of traffic race. This is the most stunning city car racing of highway traffic racers on asphalt roads of endless tracks. Every mode of this rc car game would be a new experience and each mode has its own attraction, feeling and atmosphere. Drive rc cars among complex heavy traffic vehicles on the roads to be a real rc racer in this real highway racing.\n\nMini Car Racing: RC Car Games Features:\n-Breathtaking visuals and amazing cars\n-More coins to unlock and upgrade \n-Customize your cars \n-More racing scence to choose \n-HD graphics\n-Realistic car racing feeling\n-Super fast speed\n\nCatatan Pembaruan Terbaru:\n- New Garage Look\n- New Stunt Mode added\n- Car Controls improved\n- Game Graphics improved \n- Performance improved\n- Gameplay issues resolved",
+    "version": "1.3",
+    "price": "Gratis",
+    "rating": "4.5/5 (43 ulasan)",
+    "release_notes": "- New Garage Look\n- New Stunt Mode added\n- Car Controls improved\n- Game Graphics improved \n- Performance improved\n- Gameplay issues resolved",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:16.670Z",
+    "updated_at": "2026-12-04T00:24:16.670Z",
+    "id": "ios-1594578745",
+    "title": "Stunt Car Racing: Car Games",
+    "developer": "IT Giants",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d6/a6/43/d6a6431a-2a55-0459-dfd2-84744f4924b2/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/11/7a/59/117a5984-821b-ac2c-201c-2a6e6963d78d/34b5686c-3418-4200-885c-b354a9681a25_1.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/58/c9/e7/58c9e799-a872-25b6-b6f4-9f474dfa110c/f20daba9-23be-4e2a-adf4-b50cd3020bfa_8.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/db/e8/77/dbe8778f-b368-e303-914d-f2473087280a/f1ba17b4-e8bc-4d15-b4cf-f6ff5ae77f57_5.jpg/406x228bb.jpg"
+    ],
+    "summary": "Get into the joy, madness, craze and entertainment by playing this sky roads stunts game. Put your inner driver on the tracks and have sizzling fun on the stunt tracks!\nThis Stunt Car Racing: Car Games will giving you some awesome features like:\n- Extreme Stunt Roads.\n- Sky Stunt Driving.\n- Impossible Tracks tricks.\n- More then 5 cars to drive.\n- Attractive Ui.\n- Eye-catchy surroundings.\n- Upgrades and unlocks!\nYour feedbacks will be appreciated.\ninfo@itgiant.com.pk\n\nCatatan Pembaruan Terbaru:\nGraphics improved with some Ui changes!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/stunt-car-racing-car-games/id1594578745?uo=4",
+    "description": "Get into the joy, madness, craze and entertainment by playing this sky roads stunts game. Put your inner driver on the tracks and have sizzling fun on the stunt tracks!\nThis Stunt Car Racing: Car Games will giving you some awesome features like:\n- Extreme Stunt Roads.\n- Sky Stunt Driving.\n- Impossible Tracks tricks.\n- More then 5 cars to drive.\n- Attractive Ui.\n- Eye-catchy surroundings.\n- Upgrades and unlocks!\nYour feedbacks will be appreciated.\ninfo@itgiant.com.pk\n\nCatatan Pembaruan Terbaru:\nGraphics improved with some Ui changes!",
+    "version": "1.1",
+    "price": "Gratis",
+    "rating": "4.0/5 (1 ulasan)",
+    "release_notes": "Graphics improved with some Ui changes!",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:12.670Z",
+    "updated_at": "2026-12-04T00:24:12.670Z",
+    "id": "ios-1489628632",
+    "title": "Sky Flying Real 3D Car Stunts",
+    "developer": "Yahya Akhtar",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c8/b5/ae/c8b5ae33-1db5-c261-fe35-380ede5f0dd7/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/88/d6/57/88d657dc-0dfe-4243-70d0-5202177feb54/1e37d5c0-1e8b-47a8-b5b6-3dfc4c87b51c_4.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/54/b4/86/54b4869e-dd6a-a143-8a0c-4b939b020d91/e7a4950a-b7fd-4798-8271-f0d4ea304ac3_3.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0b/4a/ef/0b4aef3c-e33b-d862-5c79-23793f3a26ce/2d42a9e2-5867-49c7-9762-41e18f7df981_2.jpg/406x228bb.jpg"
+    ],
+    "summary": "We bring you the finest Sky High Stunt Game where you can perform Amazing Mega Ramp Ultimate Stunts on your extreme tremendous cars.\n\nFeatures:\n- Realistic car stunts with amazing graphics.\n- Different Cars with awesome speed to perform stunts.\n- Multiple Ramps to perform stunts and get crazy.\n- Nitros for performing stunts at a very high speed.\n- Flying, and performing stunts is the main goal.\n- Earn coins and unlock different cars to perform stunts in.\n- Challenging and stunning stunts to enrich the feel of stunts.\n\nCatatan Pembaruan Terbaru:\n- Minor Bug Fixes\n- Gameplay Improved",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/sky-flying-real-3d-car-stunts/id1489628632?uo=4",
+    "description": "We bring you the finest Sky High Stunt Game where you can perform Amazing Mega Ramp Ultimate Stunts on your extreme tremendous cars.\n\nFeatures:\n- Realistic car stunts with amazing graphics.\n- Different Cars with awesome speed to perform stunts.\n- Multiple Ramps to perform stunts and get crazy.\n- Nitros for performing stunts at a very high speed.\n- Flying, and performing stunts is the main goal.\n- Earn coins and unlock different cars to perform stunts in.\n- Challenging and stunning stunts to enrich the feel of stunts.\n\nCatatan Pembaruan Terbaru:\n- Minor Bug Fixes\n- Gameplay Improved",
+    "version": "1.6",
+    "price": "Gratis",
+    "rating": "5.0/5 (2 ulasan)",
+    "release_notes": "- Minor Bug Fixes\n- Gameplay Improved",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:11.670Z",
+    "updated_at": "2026-12-04T00:24:11.670Z",
+    "id": "ios-1001503215",
+    "title": "Monster Truck Fever Driving",
+    "developer": "Peter Bazso",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ab/34/14ab345b-1c47-ceb4-3ddd-24fa91cef2d4/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/ac/c1/33acc10e-e32f-b941-77d7-60801f2c55a9/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/cb/c5/67cbc5fa-611d-7b42-ae28-3ee4f0e6b294/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/a9/ab/6ca9ab6c-732c-d774-57b9-5cc2a49fd53a/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "MONSTER TRUCK FEVER DRIVING - Ultimate Bigfoot Drift Simulator\n\nUNLEASH THE POWER OF MASSIVE MONSTER TRUCKS!\nExperience heart-pounding monster truck action with realistic physics-based drifting and obstacle crushing gameplay! Master the art of controlling massive bigfoot trucks through challenging trial environments that test your skills and precision.\n\nAUTHENTIC MONSTER TRUCK PHYSICS\nAdvanced physics simulation captures the unique dynamics of massive monster trucks. Feel the weight, power, and suspension characteristics that make bigfoot trucks legendary. Every drift, jump, and crushing maneuver responds authentically.\n\nCRUSHING OBSTACLE CHALLENGES\nDemolish everything in your path with the raw power of monster trucks! Experience satisfying destruction physics as you crush cars, barriers, and obstacles while maintaining control of your massive vehicle through technical trial courses.\n\nDIVERSE TRIAL ENVIRONMENTS\nTrial Mini World Adventures - Navigate through varied terrain challenges\nOff-Road Circuit Racing - Master technical tracks designed for monster trucks\nObstacle Crushing Arenas - Demolish targets while perfecting drift techniques\nChallenging Terrain Types - Conquer mud, rocks, hills, and technical sections\n\nMASSIVE MONSTER TRUCK COLLECTION\nAuthentic Bigfoot Trucks - Experience the power of legendary monster truck designs\nRealistic Truck Physics - Each vehicle handles with authentic weight and suspension\nAdvanced Drift Mechanics - Master controlled slides and precision maneuvering\nCrushing Power Systems - Feel the satisfaction of obstacle demolition\n\nPREMIUM MONSTER FEATURES\n- Advanced Physics Engine optimized for monster truck dynamics\n- Realistic Drift Mechanics requiring skill and precision\n- Obstacle Crushing System with satisfying destruction effects\n- Stunning Full HD Graphics showcasing massive truck details\n- Authentic Monster Truck Audio with powerful engine sounds\n- Intuitive Controls designed for monster truck handling\n- Progressive Trial Challenges increasing in difficulty\n- Multiple Camera Angles highlighting truck scale and action\n- Immersive Environments with realistic terrain physics\n\nMASTER MONSTER TRUCK TECHNIQUES\nLearn to control the massive power and weight of bigfoot trucks while maintaining precision through technical sections. Balance crushing power with delicate control as you navigate challenging trial environments.\n\nTRIAL-BASED GAMEPLAY\nTechnical Precision Challenges - Navigate tight sections requiring careful truck control\nCrushing Objectives - Demolish specific targets while maintaining speed\nDrift Mastery Trials - Perfect controlled slides through marked courses\nTime Attack Challenges - Complete courses within strict time limits\n\nBUILT FOR MONSTER TRUCK ENTHUSIASTS\nWhether you love bigfoot truck culture, crushing action, or technical driving challenges, this simulator delivers authentic monster truck experiences with realistic physics and satisfying destruction gameplay.\n\nDOWNLOAD FREE NOW\nReady to master the ultimate monster truck experience? Download Monster Truck Fever Driving and experience the most authentic bigfoot drift simulator with crushing action!\n\nPerfect for fans of monster trucks, bigfoot vehicles, crushing games, drift simulators, trial challenges, physics games, destruction action.\n\nCatatan Pembaruan Terbaru:\nMONSTER TRUCK FEVER DRIVING UPDATE NOW AVAILABLE!\n\n* Enhanced Crushing Physics\n* Improved Trial Tracks\n* Visual Upgrades\n* Performance Boost\n\nUpdate now and unleash monster 4x4 truck madness!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/monster-truck-fever-driving/id1001503215?uo=4",
+    "description": "MONSTER TRUCK FEVER DRIVING - Ultimate Bigfoot Drift Simulator\n\nUNLEASH THE POWER OF MASSIVE MONSTER TRUCKS!\nExperience heart-pounding monster truck action with realistic physics-based drifting and obstacle crushing gameplay! Master the art of controlling massive bigfoot trucks through challenging trial environments that test your skills and precision.\n\nAUTHENTIC MONSTER TRUCK PHYSICS\nAdvanced physics simulation captures the unique dynamics of massive monster trucks. Feel the weight, power, and suspension characteristics that make bigfoot trucks legendary. Every drift, jump, and crushing maneuver responds authentically.\n\nCRUSHING OBSTACLE CHALLENGES\nDemolish everything in your path with the raw power of monster trucks! Experience satisfying destruction physics as you crush cars, barriers, and obstacles while maintaining control of your massive vehicle through technical trial courses.\n\nDIVERSE TRIAL ENVIRONMENTS\nTrial Mini World Adventures - Navigate through varied terrain challenges\nOff-Road Circuit Racing - Master technical tracks designed for monster trucks\nObstacle Crushing Arenas - Demolish targets while perfecting drift techniques\nChallenging Terrain Types - Conquer mud, rocks, hills, and technical sections\n\nMASSIVE MONSTER TRUCK COLLECTION\nAuthentic Bigfoot Trucks - Experience the power of legendary monster truck designs\nRealistic Truck Physics - Each vehicle handles with authentic weight and suspension\nAdvanced Drift Mechanics - Master controlled slides and precision maneuvering\nCrushing Power Systems - Feel the satisfaction of obstacle demolition\n\nPREMIUM MONSTER FEATURES\n- Advanced Physics Engine optimized for monster truck dynamics\n- Realistic Drift Mechanics requiring skill and precision\n- Obstacle Crushing System with satisfying destruction effects\n- Stunning Full HD Graphics showcasing massive truck details\n- Authentic Monster Truck Audio with powerful engine sounds\n- Intuitive Controls designed for monster truck handling\n- Progressive Trial Challenges increasing in difficulty\n- Multiple Camera Angles highlighting truck scale and action\n- Immersive Environments with realistic terrain physics\n\nMASTER MONSTER TRUCK TECHNIQUES\nLearn to control the massive power and weight of bigfoot trucks while maintaining precision through technical sections. Balance crushing power with delicate control as you navigate challenging trial environments.\n\nTRIAL-BASED GAMEPLAY\nTechnical Precision Challenges - Navigate tight sections requiring careful truck control\nCrushing Objectives - Demolish specific targets while maintaining speed\nDrift Mastery Trials - Perfect controlled slides through marked courses\nTime Attack Challenges - Complete courses within strict time limits\n\nBUILT FOR MONSTER TRUCK ENTHUSIASTS\nWhether you love bigfoot truck culture, crushing action, or technical driving challenges, this simulator delivers authentic monster truck experiences with realistic physics and satisfying destruction gameplay.\n\nDOWNLOAD FREE NOW\nReady to master the ultimate monster truck experience? Download Monster Truck Fever Driving and experience the most authentic bigfoot drift simulator with crushing action!\n\nPerfect for fans of monster trucks, bigfoot vehicles, crushing games, drift simulators, trial challenges, physics games, destruction action.\n\nCatatan Pembaruan Terbaru:\nMONSTER TRUCK FEVER DRIVING UPDATE NOW AVAILABLE!\n\n* Enhanced Crushing Physics\n* Improved Trial Tracks\n* Visual Upgrades\n* Performance Boost\n\nUpdate now and unleash monster 4x4 truck madness!",
+    "version": "5.2",
+    "price": "Gratis",
+    "rating": "4.4/5 (86 ulasan)",
+    "release_notes": "MONSTER TRUCK FEVER DRIVING UPDATE NOW AVAILABLE!\n\n* Enhanced Crushing Physics\n* Improved Trial Tracks\n* Visual Upgrades\n* Performance Boost\n\nUpdate now and unleash monster 4x4 truck madness!",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:10.670Z",
+    "updated_at": "2026-12-04T00:24:10.670Z",
+    "id": "ios-1478222004",
+    "title": "Impossible Ramp Driving Stunts",
+    "developer": "MASH Entertainment",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/41/84/64/4184646b-3ae4-62a4-0567-6c8f34b54d04/AppIcon-0-1x_U007emarketing-0-85-220-9.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/f3/c7/aa/f3c7aa11-ea67-256e-da8f-b93d85ffb89e/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/fd/d0/24/fdd02478-6abb-c7a5-7a5d-b6dce9a27ebf/pr_source.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/65/0c/78/650c7896-7ac7-769f-1d1c-2e67ea063b34/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Enjoy best car stunts on high jumps tracks. Complete all the challenges in given time and unlock heavy luxury cars. Want to be a expert stunt master? If yes, so you can make a new world best record for extreme city car with longest jumps in the air. Drive through loops, perform ultimate mega ramp jumps but be careful avoid to smash with cars, moto bikes and other heavy vehicles and enjoy the fueled stunt jet racing game.\n\nYou like the real impossible rally driving racing tracks? Try this new realistic racing car stunts. This automobile parking and racing stunts 3d game will engage in flying by providing you massive jumps. Drive impossible car stunt game on impossible racing tracks & unlock the more challenging levels. Time is short let's start the impossible mission on level tracks.\n\nFeatures:\n-Midnight stunts on ski tracks.\n-Number of vehicles to choose from.\n-Multiple camera angle with soft control.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/impossible-ramp-driving-stunts/id1478222004?uo=4",
+    "description": "Enjoy best car stunts on high jumps tracks. Complete all the challenges in given time and unlock heavy luxury cars. Want to be a expert stunt master? If yes, so you can make a new world best record for extreme city car with longest jumps in the air. Drive through loops, perform ultimate mega ramp jumps but be careful avoid to smash with cars, moto bikes and other heavy vehicles and enjoy the fueled stunt jet racing game.\n\nYou like the real impossible rally driving racing tracks? Try this new realistic racing car stunts. This automobile parking and racing stunts 3d game will engage in flying by providing you massive jumps. Drive impossible car stunt game on impossible racing tracks & unlock the more challenging levels. Time is short let's start the impossible mission on level tracks.\n\nFeatures:\n-Midnight stunts on ski tracks.\n-Number of vehicles to choose from.\n-Multiple camera angle with soft control.",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "4.4/5 (7 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:08.670Z",
+    "updated_at": "2026-12-04T00:24:08.670Z",
+    "id": "ios-1146099968",
+    "title": "Car Leap: Hot Stunt Rider",
+    "developer": "ENAAYAH Software Development and Services Private Limited",
+    "category": "Aksi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/1d/35/ff1d35e9-8f9b-5a75-4260-4137c58b7220/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/72/85/7a72853d-ec7e-c8ad-0441-c4008ddd5649/01-ring-of-fire.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/ae/b5/71aeb52a-c49a-fd55-0b27-87e5626daf67/02-train-jump.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/54/06/305406a4-7735-f4fd-163b-7a64628fe2f9/03-crash.png/320x480bb.jpg"
+    ],
+    "summary": "One thumb. One speed decision. One leap across the gap.\n\nHold to accelerate. Release to slow down. Hit the ramp inside the yellow speed window and your car flies. Aim for the green to land a bullseye. Too slow and you slam into the far wall and tumble into the river. Too fast and you overshoot.\n\nFIVE JUMPS. MAKE THEM COUNT.\nClear five jumps to finish each level. Learn the timing, chase bullseye stars and plan your speed before every takeoff.\n\nBIGGER STUNTS AS YOU GO\nSimple gaps first, then barriers, dips, weak bridges, vertical loops, crumbling roads, toll stops, floods, rocket ramps and rings of fire. Trains thunder through the gorge beneath you and boats cruise the rivers.\n\nREAL CRASHES\nMiss the jump and physics takes over: sparks, flying wheels and pieces of your car as it bounces off the bridge and splashes down.\n\nBUILD YOUR GARAGE\nWin a new ride as you clear levels, or spend the coins you collect to get one early. 100 vehicles: sports cars, off-roaders, police cars, pickups, buses and trucks.\n\nTEN PLACES TO LEAP\nPine valleys, cherry blossom hills, sunset canyons, lavender fields, palm coasts, autumn ridges, desert dunes, snowy summits, tropical jungle and a neon city.\n\nNo account. No in-app purchases. Progress saves on your device.\n\nHow many bullseyes can you land?\n\nCatatan Pembaruan Terbaru:\nCar Leap: Hot Stunt Rider 3.0 is a brand-new game.\n\nHold to speed up, release to slow down, and hit every ramp at the right speed. Fly over trains, through rings of fire and around vertical loops, land bullseyes, and win a new car with every level you clear. 100 vehicles and ten worlds to leap across.",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/car-leap-hot-stunt-rider/id1146099968?uo=4",
+    "description": "One thumb. One speed decision. One leap across the gap.\n\nHold to accelerate. Release to slow down. Hit the ramp inside the yellow speed window and your car flies. Aim for the green to land a bullseye. Too slow and you slam into the far wall and tumble into the river. Too fast and you overshoot.\n\nFIVE JUMPS. MAKE THEM COUNT.\nClear five jumps to finish each level. Learn the timing, chase bullseye stars and plan your speed before every takeoff.\n\nBIGGER STUNTS AS YOU GO\nSimple gaps first, then barriers, dips, weak bridges, vertical loops, crumbling roads, toll stops, floods, rocket ramps and rings of fire. Trains thunder through the gorge beneath you and boats cruise the rivers.\n\nREAL CRASHES\nMiss the jump and physics takes over: sparks, flying wheels and pieces of your car as it bounces off the bridge and splashes down.\n\nBUILD YOUR GARAGE\nWin a new ride as you clear levels, or spend the coins you collect to get one early. 100 vehicles: sports cars, off-roaders, police cars, pickups, buses and trucks.\n\nTEN PLACES TO LEAP\nPine valleys, cherry blossom hills, sunset canyons, lavender fields, palm coasts, autumn ridges, desert dunes, snowy summits, tropical jungle and a neon city.\n\nNo account. No in-app purchases. Progress saves on your device.\n\nHow many bullseyes can you land?\n\nCatatan Pembaruan Terbaru:\nCar Leap: Hot Stunt Rider 3.0 is a brand-new game.\n\nHold to speed up, release to slow down, and hit every ramp at the right speed. Fly over trains, through rings of fire and around vertical loops, land bullseyes, and win a new car with every level you clear. 100 vehicles and ten worlds to leap across.",
+    "version": "3.0.0",
+    "price": "Gratis",
+    "rating": "4.5/5 (99 ulasan)",
+    "release_notes": "Car Leap: Hot Stunt Rider 3.0 is a brand-new game.\n\nHold to speed up, release to slow down, and hit every ramp at the right speed. Fly over trains, through rings of fire and around vertical loops, land bullseyes, and win a new car with every level you clear. 100 vehicles and ten worlds to leap across.",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:07.670Z",
+    "updated_at": "2026-12-04T00:24:07.670Z",
+    "id": "ios-1440293346",
+    "title": "Smash Car Hit - Hard Stunt",
+    "developer": "MH Production",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/9f/79/66/9f7966a3-9f2c-2db5-cd51-7c0e946e9c57/AppIcon-1x_U007emarketing-0-85-220-0-8.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a1/68/47/a168474b-6f41-58e7-21ab-c41791f33ec4/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/7d/37/03/7d3703b6-e70f-cb6b-0eab-a8c12bbb63ea/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/30/cd/e4/30cde4ce-bac2-a3fb-ba33-3693a55eb438/pr_source.png/406x228bb.png"
+    ],
+    "summary": "Take control of amazing tuning cars and try to complete a mid-air track with 13 impossible checkpoints.\nDrive fast on the top of a big 3D city, jump from the highest building to another one.\nPerform extreme and illegal stunts and get the best time.\n\nComplete the tricky racetrack and become the best professional driver of the world.\nCurrently, only 800 on 500000 players have finished the race in one go (without respawn)\n!Congratulations to them!\nAll the scores are archived in a leaderboard.\n\n!! Smash Car Hit - Impossible Stunt contains 13 impossible checkpoints !!\nIt is the latest and one of the best challenging racing game.\n\nUnlock and make your choice between city cars, offroad cars, speed cars, and police cars.\nCustomize them with brush and decals, then change tires, wheel, smoke colors, car stereo, plate and more...\nChoose your character among 6 amazing drivers.\n\nThe city is very big with real traffic cars, buildings, houses, bridges and traffic lights.\nThe road system is also very dense, from highways and 2x2 lanes to very small road of mountains, with a hill climb.\nThe dangerous track contains extreme vertical ramps, crazy looping, high-speed ramps, actions on sky highs, furious and risky obstacles.\n\nSmash Car Hit Impossible Stunt will test your car driving skills!\n\nFeatures :\n- Ultimate racing challenge game\n- Hugely open-world driving simulator with the city, construction... filled with wide open roads, mountains, hills, and forests\n- Miles of roads to drift and drive on and do stunt jumps\n- Pimp your car: full customization for cars\n- Experience this realistic driving simulator, the ultimate driving gameplay\n- Realistic drift physics\n- High-quality vehicles\n- Dynamic drifting camera angles\n- Easy to play driving controls, use touch, wheel and tilt controls!\n- Leaderboard\n\nYou can adjust the quality button to play without lag.\n\nShow off your amazing car driving skills, perform awesome car stunts in one of the best free car driving simulators available!\n\nThis game offers the massive open world for the best car driving simulator game experience! Race, drift, crash, jump, and flip around a huge detailed open city, perform tricks and stunts, and have fun! The most realistic and extreme car driving game you'll ever experience, Smash Car Hit Impossible Stunt!",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/smash-car-hit-hard-stunt/id1440293346?uo=4",
+    "description": "Take control of amazing tuning cars and try to complete a mid-air track with 13 impossible checkpoints.\nDrive fast on the top of a big 3D city, jump from the highest building to another one.\nPerform extreme and illegal stunts and get the best time.\n\nComplete the tricky racetrack and become the best professional driver of the world.\nCurrently, only 800 on 500000 players have finished the race in one go (without respawn)\n!Congratulations to them!\nAll the scores are archived in a leaderboard.\n\n!! Smash Car Hit - Impossible Stunt contains 13 impossible checkpoints !!\nIt is the latest and one of the best challenging racing game.\n\nUnlock and make your choice between city cars, offroad cars, speed cars, and police cars.\nCustomize them with brush and decals, then change tires, wheel, smoke colors, car stereo, plate and more...\nChoose your character among 6 amazing drivers.\n\nThe city is very big with real traffic cars, buildings, houses, bridges and traffic lights.\nThe road system is also very dense, from highways and 2x2 lanes to very small road of mountains, with a hill climb.\nThe dangerous track contains extreme vertical ramps, crazy looping, high-speed ramps, actions on sky highs, furious and risky obstacles.\n\nSmash Car Hit Impossible Stunt will test your car driving skills!\n\nFeatures :\n- Ultimate racing challenge game\n- Hugely open-world driving simulator with the city, construction... filled with wide open roads, mountains, hills, and forests\n- Miles of roads to drift and drive on and do stunt jumps\n- Pimp your car: full customization for cars\n- Experience this realistic driving simulator, the ultimate driving gameplay\n- Realistic drift physics\n- High-quality vehicles\n- Dynamic drifting camera angles\n- Easy to play driving controls, use touch, wheel and tilt controls!\n- Leaderboard\n\nYou can adjust the quality button to play without lag.\n\nShow off your amazing car driving skills, perform awesome car stunts in one of the best free car driving simulators available!\n\nThis game offers the massive open world for the best car driving simulator game experience! Race, drift, crash, jump, and flip around a huge detailed open city, perform tricks and stunts, and have fun! The most realistic and extreme car driving game you'll ever experience, Smash Car Hit Impossible Stunt!",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "3.6/5 (249 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:06.670Z",
+    "updated_at": "2026-12-04T00:24:06.670Z",
+    "id": "ios-6462660329",
+    "title": "Stunt Car Parking: Stunt Game",
+    "developer": "Wahab Ahmad",
+    "category": "Strategi",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/f9/3a/b4f93a49-6b67-38b7-1432-ec1ae8cb8c58/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/58/5b/f7/585bf7b9-82a6-e052-861f-c0b18a9c3b55/6638d565-760b-4086-9864-ce289091b0b9_6.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/22/12/64/221264fe-4208-b877-55d4-866bd0b5caac/2c13c65e-fd23-474e-8ec5-c619f43b374e_7.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/7f/93/41/7f93418d-613c-87d7-06d9-2d3955c5b8b2/3c95d8f1-5e90-44e4-9abe-53cf2c70d8d0_1.png/406x228bb.png"
+    ],
+    "summary": "Get ready for an adrenaline-fueled joyride with Mega Ramp Stunt Car Parking 3D! Push your limits and embark on a heart-pounding adventure of precision driving and gravity-defying stunts.\n\nNavigate a mesmerizing array of challenging mega ramps suspended in the sky, showcasing breathtaking cityscapes. Show off your driving prowess as you leap through hoops, conquer dizzying loops, and defy gravity with death-defying jumps. With a fleet of customizable high-performance stunt cars at your disposal, master the art of precise parking on narrow platforms at the end of each daring stunt.\n\nTest your reflexes, timing, and nerve as you tackle increasingly intricate levels, unlocking new vehicles and ramp designs along the way. Immerse yourself in stunning visuals, realistic physics, and an exhilarating soundtrack that amplifies the intensity. Mega Ramp Stunt Car Parking 3D is the ultimate test of skill and courage, offering an unforgettable gaming experience that will keep you on the edge of your seat.\n\nMega Ramp Stunt Parking Car 3d Game Features\nMega ramp stunts\nCar Parking Challenges \n3D graphics\nExciting game play\nSkill-based challenges\nMultiple Car Options\nThrilling stunt arenas\n\nCatatan Pembaruan Terbaru:\nImprove Game Play\nFix Minor Issues",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/stunt-car-parking-stunt-game/id6462660329?uo=4",
+    "description": "Get ready for an adrenaline-fueled joyride with Mega Ramp Stunt Car Parking 3D! Push your limits and embark on a heart-pounding adventure of precision driving and gravity-defying stunts.\n\nNavigate a mesmerizing array of challenging mega ramps suspended in the sky, showcasing breathtaking cityscapes. Show off your driving prowess as you leap through hoops, conquer dizzying loops, and defy gravity with death-defying jumps. With a fleet of customizable high-performance stunt cars at your disposal, master the art of precise parking on narrow platforms at the end of each daring stunt.\n\nTest your reflexes, timing, and nerve as you tackle increasingly intricate levels, unlocking new vehicles and ramp designs along the way. Immerse yourself in stunning visuals, realistic physics, and an exhilarating soundtrack that amplifies the intensity. Mega Ramp Stunt Car Parking 3D is the ultimate test of skill and courage, offering an unforgettable gaming experience that will keep you on the edge of your seat.\n\nMega Ramp Stunt Parking Car 3d Game Features\nMega ramp stunts\nCar Parking Challenges \n3D graphics\nExciting game play\nSkill-based challenges\nMultiple Car Options\nThrilling stunt arenas\n\nCatatan Pembaruan Terbaru:\nImprove Game Play\nFix Minor Issues",
+    "version": "1.8",
+    "price": "Gratis",
+    "release_notes": "Improve Game Play\nFix Minor Issues",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:04.670Z",
+    "updated_at": "2026-12-04T00:24:04.670Z",
+    "id": "ios-1553458145",
+    "title": "City Car Racer & Stunt Driver",
+    "developer": "MASH Entertainment",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/76/6c/8b/766c8b43-c21a-12ce-325e-d9156d02462f/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/81/fe/ad/81fead25-2ad2-2ee9-9744-55741ca4aaba/96167a36-3bad-4d27-a89d-60fa35d23b90_2.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/58/08/a3/5808a312-7319-0012-caea-bef06a93ae98/dfa82cd3-8538-453f-8ae6-142d361f922e_4.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/c2/fa/2a/c2fa2ac9-d886-6750-68f7-fb5c519e9a35/848e4684-c3e3-425a-bd07-20af4bcaac15_3.jpg/406x228bb.jpg"
+    ],
+    "summary": "Welcome to multiple car driving modes! But first learn all driving road sings & try to complete in one attempt to unlock heavy modes. Like real car drifting & racing, car racing against rivals & real city car parking. Just open garage & select best vehicle for heavy mission. Drive in city & follow the driving rules.\n\nIn this ultimate car stunt game first experience the parking missions the take long jumps for heavy stunt. But be careful while driving car on impossible track. Before driving in stunt mod first upgrade your vehicle with modern engine. And experience the best stunt in this city car parking & stunt driver game 2021. Sure its dangerous stunt is hard to complete but after experience school driving & parking mission you can complete it. Just focus on zig zag ramps track & take long jump for next ramp.\n\nFeatures:\n\n- Multiple vehicles choose from garage\n- Drive with your extreme driving skills\n- A unique game with multiple modes\n- Challenging crash with city parking",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/city-car-racer-stunt-driver/id1553458145?uo=4",
+    "description": "Welcome to multiple car driving modes! But first learn all driving road sings & try to complete in one attempt to unlock heavy modes. Like real car drifting & racing, car racing against rivals & real city car parking. Just open garage & select best vehicle for heavy mission. Drive in city & follow the driving rules.\n\nIn this ultimate car stunt game first experience the parking missions the take long jumps for heavy stunt. But be careful while driving car on impossible track. Before driving in stunt mod first upgrade your vehicle with modern engine. And experience the best stunt in this city car parking & stunt driver game 2021. Sure its dangerous stunt is hard to complete but after experience school driving & parking mission you can complete it. Just focus on zig zag ramps track & take long jump for next ramp.\n\nFeatures:\n\n- Multiple vehicles choose from garage\n- Drive with your extreme driving skills\n- A unique game with multiple modes\n- Challenging crash with city parking",
+    "version": "1.0",
+    "price": "Gratis",
+    "rating": "5.0/5 (1 ulasan)",
+    "lookup_checked": false
+  },
+  {
+    "added_at": "2026-12-04T00:24:02.670Z",
+    "updated_at": "2026-12-04T00:24:02.670Z",
+    "id": "ios-1487850824",
+    "title": "GT Car Stunt 3D - Mega Ramp",
+    "developer": "Ulfat Parveen",
+    "category": "Balapan",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/44/6e/79446e7a-870a-31a4-24ca-de130d3b07bb/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+    "youtube_id": "",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/55/a1/48/55a148d3-51cc-76ab-5b24-a3de683885b8/7600fd7f-cd7f-434f-8fd0-494716f767bd_5.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/f7/b7/16/f7b71666-5ac8-1be0-a154-26a5663fa5e5/5b84e014-6cb6-48fc-bd6b-a2910b6f5a7b_2.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/04/40/91/0440919c-320e-76a6-ffcd-fb39e18bdfdd/pr_source.jpg/406x228bb.jpg"
+    ],
+    "summary": "Are you ready to enjoy impossible car stunts on high sky tracks in Impossible Car Stunts Game?\nWelcome to new impossible car stunts track 3D simulator racing game where you can drive on high sky tracks and perform Crazy Stunts with Super Muscle Sports Cars.\nBe careful while stunts driving to avoid impossible tracks fall.\nYou will get the experience of a real stunt car rider by playing impossible tracks simulation game. Choose from 4x4 car among multiple Grand Luxuries Sports cars with realistic car physics and Smooth controller.\nTo perform crazy stunts, tighten your seatbelt and get ready to drive unique Sports cars with realistic physics on impossible high sky tracks by performing different mid-air stunts.\nDriving on such tracks requires special sports car training and care as you are going to perform amazing stunts.\n\nCar Stunt Track Driving 3D features:\n- Amazing stunts and dangerous sharp turns to avoid \n- Nitro to boost and speed while performing stunts.\n- Tough and impossible tracks and dangerous turns.\n- High-Quality graphics and realistic environment.\n- Driving experience on tough roads\n- Realistic physics and handling",
+    "playstore_url": "",
+    "appstore_url": "https://apps.apple.com/us/app/gt-car-stunt-3d-mega-ramp/id1487850824?uo=4",
+    "description": "Are you ready to enjoy impossible car stunts on high sky tracks in Impossible Car Stunts Game?\nWelcome to new impossible car stunts track 3D simulator racing game where you can drive on high sky tracks and perform Crazy Stunts with Super Muscle Sports Cars.\nBe careful while stunts driving to avoid impossible tracks fall.\nYou will get the experience of a real stunt car rider by playing impossible tracks simulation game. Choose from 4x4 car among multiple Grand Luxuries Sports cars with realistic car physics and Smooth controller.\nTo perform crazy stunts, tighten your seatbelt and get ready to drive unique Sports cars with realistic physics on impossible high sky tracks by performing different mid-air stunts.\nDriving on such tracks requires special sports car training and care as you are going to perform amazing stunts.\n\nCar Stunt Track Driving 3D features:\n- Amazing stunts and dangerous sharp turns to avoid \n- Nitro to boost and speed while performing stunts.\n- Tough and impossible tracks and dangerous turns.\n- High-Quality graphics and realistic environment.\n- Driving experience on tough roads\n- Realistic physics and handling",
+    "version": "4.5",
+    "price": "Gratis",
+    "rating": "5.0/5 (2 ulasan)",
+    "release_notes": "bugs solved.",
+    "lookup_checked": false
+  },
+  {
     "added_at": "2026-12-04T00:23:59.670Z",
     "updated_at": "2026-12-04T00:23:59.670Z",
     "id": "ios-1610908768",
